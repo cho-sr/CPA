@@ -1,0 +1,20 @@
+{
+  "task_id": "CPA_SIGNED_STAGE_DIAGNOSTIC_V2_20260915",
+  "stage": "diagnostic",
+  "wait_pid": 24344,
+  "process_created_ms": 1789464327474,
+  "notification_thread": "01a09e4d-51f3-7121-84e2-03a7a9ac3039",
+  "execution_record": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\execution-results\\CPA_SIGNED_STAGE_DIAGNOSTIC_V2_20260915\\diagnostic_execution.json",
+  "registered_at": "2026-09-15T09:25:28.356760+00:00",
+  "state": "NOTIFICATION_QUEUED",
+  "model_calls_while_waiting": 0,
+  "process_exit_code": 1,
+  "ended_at": "2026-09-15T09:25:33.532540+00:00",
+  "recorded_stage_status": "COMPLETED",
+  "recorded_exit_status": 0,
+  "receipt": {
+    "queued": true,
+    "receipt": "Queued message 01a0a462-ce61-7e33-ac39-cecdbe4efddf for thread 01a09e4d-51f3-7121-84e2-03a7a9ac3039."
+  },
+  "notified_at": "2026-09-15T09:25:33.975653+00:00"
+}

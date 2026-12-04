@@ -1,0 +1,17 @@
+{
+  "identity": {
+    "registration_sha256": "675f8ad66b533ee4f92a469f9cf1ccda6de4586dbfd46ed25896a5be0544b9fe",
+    "bits": 4,
+    "candidate_id": 24,
+    "kind": "random",
+    "sample_seed": 23001303,
+    "cpa_seed": 0,
+    "fia_seed": 42,
+    "cpa_steps": 25000,
+    "fia_steps": 25000,
+    "fia_horizon": 25000,
+    "smoke": false
+  },
+  "sha256": "b69d556afa710ad0b9e4a43492b47205f5d3802a6f307365817848b7cca374a5",
+  "completed_iterations": 25000
+}

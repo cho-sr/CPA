@@ -1,0 +1,21 @@
+
+Using Pretrained model for vgg16
+
+
+
+Wandb: disabled
+
+exp_path: ./exp/imagenet/vgg16/attack/cp_direct/nodef/fp32_B32_gi_only
+
+Reading gradient data from ./exp/imagenet/vgg16/grads/nodef/32.pickle
+
+===Starting Cocktail Party Attack on batch: 0 with batch_size: 32 and n_iter=25000===
+
+batch: 0  iter: 0  loss: 374.437  loss_ne: 0.0  loss_decor: 68.98  loss_nv: 52.184  loss_l1: 0.412  cs: 0.7540000081062317  time: 2
+batch: 0  iter: 5000  loss: 367.911  loss_ne: 0.0  loss_decor: 69.148  loss_nv: 0.911  loss_l1: 0.261  cs: 0.9440000057220459  time: 7
+batch: 0  iter: 10000  loss: 367.911  loss_ne: 0.0  loss_decor: 69.149  loss_nv: 0.897  loss_l1: 0.261  cs: 0.9440000057220459  time: 7
+batch: 0  iter: 15000  loss: 367.91  loss_ne: 0.0  loss_decor: 69.148  loss_nv: 0.899  loss_l1: 0.261  cs: 0.9440000057220459  time: 8
+batch: 0  iter: 20000  loss: 367.91  loss_ne: 0.0  loss_decor: 69.148  loss_nv: 0.893  loss_l1: 0.261  cs: 0.9440000057220459  time: 8
+batch: 0  iter: 24999  loss: 367.909  loss_ne: 0.0  loss_decor: 69.148  loss_nv: 0.891  loss_l1: 0.261  cs: 0.9440000057220459  time: 7
+
+Runtime: 42.81 s

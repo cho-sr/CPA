@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($p = @\\(\"C:\\\\Program Files\\\\Git\\\\cmd\\\\git.exe\",\"C:\\\\Program Files \\(x86\\)\\\\Git\\\\cmd\\\\git.exe\",\"$env:LOCALAPPDATA\\\\Programs\\\\Git\\\\cmd\\\\git.exe\"\\); foreach\\($x in $p\\){ if\\(Test-Path $x\\){ Write-Output \"FOUND: $x\" } }; Get-Command git.exe -ErrorAction SilentlyContinue | Select-Object Source)",
+      "PowerShell(foreach\\($d in @\\(\"C:\\\\Program Files\\\\Git\",\"C:\\\\Program Files \\(x86\\)\\\\Git\",\"$env:LOCALAPPDATA\\\\Programs\\\\Git\",\"C:\\\\Git\"\\)\\){ if\\(Test-Path $d\\){ Write-Output \"DIR $d\" } }; Write-Output \"--- where ---\"; cmd /c \"where git\" ; Write-Output \"--- python ---\"; cmd /c \"where python\"; cmd /c \"where conda\")",
+      "PowerShell(& C:\\\\miniconda\\\\Scripts\\\\conda.exe env list)",
+      "PowerShell(foreach\\($e in @\\(\"base\",\"DLG\",\"env_name\"\\)\\){ Write-Output \"=== $e ===\"; & C:\\\\miniconda\\\\Scripts\\\\conda.exe run -n $e python -c \"import torch,sys;print\\('py',sys.version.split\\(\\)[0]\\);print\\('torch',torch.__version__\\);print\\('cuda',torch.cuda.is_available\\(\\), torch.cuda.get_device_name\\(0\\) if torch.cuda.is_available\\(\\) else ''\\)\" })",
+      "PowerShell(Get-ChildItem .\\\\exp -Recurse -File | Where-Object {$_.Extension -in @\\('.pickle','.pt','.pkl'\\)} | Select-Object @{n='Rel';e={$_.FullName.Replace\\(\"$PWD\\\\\",\"\"\\)}},@{n='MB';e={[math]::Round\\($_.Length/1MB,1\\)}} | Format-Table -AutoSize)",
+      "PowerShell(& \"C:\\\\miniconda\\\\envs\\\\DLG\\\\python.exe\" -m pip install lpips 2>&1)"
+    ]
+  }
+}

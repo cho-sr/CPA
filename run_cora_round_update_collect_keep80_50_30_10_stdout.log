@@ -1,0 +1,124 @@
+[round-collect] keep=0.8 FedAvg sparse trajectory start rounds=20 clients=3 spc=8
+[round-collect] keep=0.8 round 1/20 loss=0.1721 l2=0.039776 time=87.2s
+[round-collect] keep=0.8 round 2/20 loss=0.0812 l2=0.0262994 time=51.9s
+[round-collect] keep=0.8 round 3/20 loss=0.0463 l2=0.0178566 time=54.2s
+[round-collect] keep=0.8 round 4/20 loss=0.0308 l2=0.0125732 time=53.5s
+[round-collect] keep=0.8 round 5/20 loss=0.0223 l2=0.00931752 time=48.8s
+[round-collect] keep=0.8 round 6/20 loss=0.0170 l2=0.00724069 time=46.5s
+[round-collect] keep=0.8 round 7/20 loss=0.0135 l2=0.00585165 time=48.7s
+[round-collect] keep=0.8 round 8/20 loss=0.0111 l2=0.00486891 time=49.1s
+[round-collect] keep=0.8 round 9/20 loss=0.0094 l2=0.00415485 time=46.4s
+[round-collect] keep=0.8 round 10/20 loss=0.0081 l2=0.00360353 time=47.8s
+[round-collect] keep=0.8 round 11/20 loss=0.0070 l2=0.00317967 time=48.8s
+[round-collect] keep=0.8 round 12/20 loss=0.0062 l2=0.00283703 time=60.7s
+[round-collect] keep=0.8 round 13/20 loss=0.0055 l2=0.0025545 time=63.7s
+[round-collect] keep=0.8 round 14/20 loss=0.0050 l2=0.00232053 time=50.3s
+[round-collect] keep=0.8 round 15/20 loss=0.0045 l2=0.00212387 time=49.3s
+[round-collect] keep=0.8 round 16/20 loss=0.0041 l2=0.00195316 time=46.2s
+[round-collect] keep=0.8 round 17/20 loss=0.0038 l2=0.00181024 time=48.8s
+[round-collect] keep=0.8 round 18/20 loss=0.0035 l2=0.00168512 time=50.2s
+[round-collect] keep=0.8 round 19/20 loss=0.0033 l2=0.00157265 time=49.2s
+[round-collect] keep=0.8 round 20/20 loss=0.0030 l2=0.00147365 time=49.9s
+[round-collect] wrote keep=0.8: C:\Users\조상제\Desktop\CPA\cora_round_update_cpa\outputs_v1\imagenet\vgg16\round_updates\round_observed_clients3_rounds20_spc8_local10_d2939b71f2f9d327\client_topk_then_aggregate_observed_only\global_topk\keep_0p8.pickle
+[round-member] keep=0.8 member 1 batch 1/1 observed=0.5142 tau=1.0842e-19
+[round-member] keep=0.8 member 2 batch 1/1 observed=0.5142 tau=1.0842e-19
+[round-member] keep=0.8 member 3 batch 1/1 observed=0.5142 tau=1.0842e-19
+[round-member] keep=0.8 member 4 batch 1/1 observed=0.5142 tau=1.0842e-19
+[round-member] keep=0.8 member 5 batch 1/1 observed=0.5142 tau=1.0842e-19
+[round-member] keep=0.8 member 6 batch 1/1 observed=0.5142 tau=1.0842e-19
+[round-member] keep=0.8 member 7 batch 1/1 observed=0.5142 tau=1.0842e-19
+[round-member] keep=0.8 member 8 batch 1/1 observed=0.5142 tau=1.0842e-19
+[round-cora] artifact ready: C:\Users\조상제\Desktop\CPA\cora_round_update_cpa\outputs_v1\imagenet\vgg16\round_updates\round_observed_clients3_rounds20_spc8_local10_d2939b71f2f9d327\client_topk_then_aggregate_observed_only\global_topk\keep_0p8.pickle
+[round-collect] keep=0.5 FedAvg sparse trajectory start rounds=20 clients=3 spc=8
+[round-collect] keep=0.5 round 1/20 loss=0.0030 l2=0.0014737 time=61.8s
+[round-collect] keep=0.5 round 2/20 loss=0.0028 l2=0.00138691 time=43.7s
+[round-collect] keep=0.5 round 3/20 loss=0.0027 l2=0.0013096 time=42.4s
+[round-collect] keep=0.5 round 4/20 loss=0.0025 l2=0.00123991 time=47.4s
+[round-collect] keep=0.5 round 5/20 loss=0.0024 l2=0.0011756 time=53.0s
+[round-collect] keep=0.5 round 6/20 loss=0.0022 l2=0.00111795 time=49.9s
+[round-collect] keep=0.5 round 7/20 loss=0.0021 l2=0.00106585 time=72.3s
+[round-collect] keep=0.5 round 8/20 loss=0.0020 l2=0.00101689 time=86.4s
+[round-collect] keep=0.5 round 9/20 loss=0.0019 l2=0.000971826 time=86.7s
+[round-collect] keep=0.5 round 10/20 loss=0.0018 l2=0.00093115 time=97.9s
+[round-collect] keep=0.5 round 11/20 loss=0.0018 l2=0.000894333 time=81.7s
+[round-collect] keep=0.5 round 12/20 loss=0.0017 l2=0.000859158 time=54.4s
+[round-collect] keep=0.5 round 13/20 loss=0.0016 l2=0.000826663 time=46.2s
+[round-collect] keep=0.5 round 14/20 loss=0.0015 l2=0.000796197 time=51.0s
+[round-collect] keep=0.5 round 15/20 loss=0.0015 l2=0.000768201 time=47.9s
+[round-collect] keep=0.5 round 16/20 loss=0.0014 l2=0.000742016 time=45.9s
+[round-collect] keep=0.5 round 17/20 loss=0.0014 l2=0.00071696 time=46.0s
+[round-collect] keep=0.5 round 18/20 loss=0.0013 l2=0.000693843 time=46.8s
+[round-collect] keep=0.5 round 19/20 loss=0.0013 l2=0.000672757 time=43.6s
+[round-collect] keep=0.5 round 20/20 loss=0.0012 l2=0.000651695 time=51.9s
+[round-collect] wrote keep=0.5: C:\Users\조상제\Desktop\CPA\cora_round_update_cpa\outputs_v1\imagenet\vgg16\round_updates\round_observed_clients3_rounds20_spc8_local10_a0c971bbb531f01b\client_topk_then_aggregate_observed_only\global_topk\keep_0p5.pickle
+[round-member] keep=0.5 member 1 batch 1/1 observed=0.4928 tau=8.13152e-20
+[round-member] keep=0.5 member 2 batch 1/1 observed=0.4928 tau=8.13152e-20
+[round-member] keep=0.5 member 3 batch 1/1 observed=0.4928 tau=8.13152e-20
+[round-member] keep=0.5 member 4 batch 1/1 observed=0.4928 tau=8.13152e-20
+[round-member] keep=0.5 member 5 batch 1/1 observed=0.4928 tau=8.13152e-20
+[round-member] keep=0.5 member 6 batch 1/1 observed=0.4928 tau=8.13152e-20
+[round-member] keep=0.5 member 7 batch 1/1 observed=0.4928 tau=8.13152e-20
+[round-member] keep=0.5 member 8 batch 1/1 observed=0.4928 tau=8.13152e-20
+[round-cora] artifact ready: C:\Users\조상제\Desktop\CPA\cora_round_update_cpa\outputs_v1\imagenet\vgg16\round_updates\round_observed_clients3_rounds20_spc8_local10_a0c971bbb531f01b\client_topk_then_aggregate_observed_only\global_topk\keep_0p5.pickle
+[round-collect] keep=0.3 FedAvg sparse trajectory start rounds=20 clients=3 spc=8
+[round-collect] keep=0.3 round 1/20 loss=0.0030 l2=0.00147369 time=72.8s
+[round-collect] keep=0.3 round 2/20 loss=0.0028 l2=0.00138688 time=43.1s
+[round-collect] keep=0.3 round 3/20 loss=0.0027 l2=0.00130971 time=42.5s
+[round-collect] keep=0.3 round 4/20 loss=0.0025 l2=0.00123998 time=43.2s
+[round-collect] keep=0.3 round 5/20 loss=0.0024 l2=0.00117545 time=42.1s
+[round-collect] keep=0.3 round 6/20 loss=0.0022 l2=0.00111797 time=41.5s
+[round-collect] keep=0.3 round 7/20 loss=0.0021 l2=0.00106574 time=40.6s
+[round-collect] keep=0.3 round 8/20 loss=0.0020 l2=0.00101679 time=43.5s
+[round-collect] keep=0.3 round 9/20 loss=0.0019 l2=0.000971849 time=42.1s
+[round-collect] keep=0.3 round 10/20 loss=0.0018 l2=0.000931103 time=41.2s
+[round-collect] keep=0.3 round 11/20 loss=0.0018 l2=0.000894456 time=40.3s
+[round-collect] keep=0.3 round 12/20 loss=0.0017 l2=0.000859135 time=40.2s
+[round-collect] keep=0.3 round 13/20 loss=0.0016 l2=0.000826751 time=42.5s
+[round-collect] keep=0.3 round 14/20 loss=0.0015 l2=0.000796195 time=42.5s
+[round-collect] keep=0.3 round 15/20 loss=0.0015 l2=0.00076798 time=43.3s
+[round-collect] keep=0.3 round 16/20 loss=0.0014 l2=0.000742011 time=41.8s
+[round-collect] keep=0.3 round 17/20 loss=0.0014 l2=0.000717134 time=41.8s
+[round-collect] keep=0.3 round 18/20 loss=0.0013 l2=0.00069385 time=41.1s
+[round-collect] keep=0.3 round 19/20 loss=0.0013 l2=0.00067271 time=41.1s
+[round-collect] keep=0.3 round 20/20 loss=0.0012 l2=0.000651717 time=45.3s
+[round-collect] wrote keep=0.3: C:\Users\조상제\Desktop\CPA\cora_round_update_cpa\outputs_v1\imagenet\vgg16\round_updates\round_observed_clients3_rounds20_spc8_local10_a0c971bbb531f01b\client_topk_then_aggregate_observed_only\global_topk\keep_0p3.pickle
+[round-member] keep=0.3 member 1 batch 1/1 observed=0.4787 tau=8.67362e-19
+[round-member] keep=0.3 member 2 batch 1/1 observed=0.4787 tau=8.67362e-19
+[round-member] keep=0.3 member 3 batch 1/1 observed=0.4787 tau=8.67362e-19
+[round-member] keep=0.3 member 4 batch 1/1 observed=0.4787 tau=8.67362e-19
+[round-member] keep=0.3 member 5 batch 1/1 observed=0.4787 tau=8.67362e-19
+[round-member] keep=0.3 member 6 batch 1/1 observed=0.4787 tau=8.67362e-19
+[round-member] keep=0.3 member 7 batch 1/1 observed=0.4787 tau=8.67362e-19
+[round-member] keep=0.3 member 8 batch 1/1 observed=0.4787 tau=8.67362e-19
+[round-cora] artifact ready: C:\Users\조상제\Desktop\CPA\cora_round_update_cpa\outputs_v1\imagenet\vgg16\round_updates\round_observed_clients3_rounds20_spc8_local10_a0c971bbb531f01b\client_topk_then_aggregate_observed_only\global_topk\keep_0p3.pickle
+[round-collect] keep=0.1 FedAvg sparse trajectory start rounds=20 clients=3 spc=8
+[round-collect] keep=0.1 round 1/20 loss=0.0030 l2=0.00145733 time=63.7s
+[round-collect] keep=0.1 round 2/20 loss=0.0028 l2=0.00137312 time=46.7s
+[round-collect] keep=0.1 round 3/20 loss=0.0027 l2=0.00129824 time=42.3s
+[round-collect] keep=0.1 round 4/20 loss=0.0025 l2=0.00123011 time=45.2s
+[round-collect] keep=0.1 round 5/20 loss=0.0024 l2=0.00116716 time=42.9s
+[round-collect] keep=0.1 round 6/20 loss=0.0022 l2=0.00111106 time=42.0s
+[round-collect] keep=0.1 round 7/20 loss=0.0021 l2=0.00105989 time=40.9s
+[round-collect] keep=0.1 round 8/20 loss=0.0020 l2=0.00101178 time=41.8s
+[round-collect] keep=0.1 round 9/20 loss=0.0019 l2=0.000967815 time=41.0s
+[round-collect] keep=0.1 round 10/20 loss=0.0018 l2=0.000927861 time=41.8s
+[round-collect] keep=0.1 round 11/20 loss=0.0018 l2=0.000891709 time=42.3s
+[round-collect] keep=0.1 round 12/20 loss=0.0017 l2=0.000856912 time=40.8s
+[round-collect] keep=0.1 round 13/20 loss=0.0016 l2=0.000824813 time=52.8s
+[round-collect] keep=0.1 round 14/20 loss=0.0016 l2=0.000794891 time=42.9s
+[round-collect] keep=0.1 round 15/20 loss=0.0015 l2=0.000767031 time=42.7s
+[round-collect] keep=0.1 round 16/20 loss=0.0014 l2=0.000741241 time=46.3s
+[round-collect] keep=0.1 round 17/20 loss=0.0014 l2=0.000716489 time=47.5s
+[round-collect] keep=0.1 round 18/20 loss=0.0013 l2=0.00069385 time=49.1s
+[round-collect] keep=0.1 round 19/20 loss=0.0013 l2=0.000672651 time=44.5s
+[round-collect] keep=0.1 round 20/20 loss=0.0013 l2=0.000652085 time=47.8s
+[round-collect] wrote keep=0.1: C:\Users\조상제\Desktop\CPA\cora_round_update_cpa\outputs_v1\imagenet\vgg16\round_updates\round_observed_clients3_rounds20_spc8_local10_a0c971bbb531f01b\client_topk_then_aggregate_observed_only\global_topk\keep_0p1.pickle
+[round-member] keep=0.1 member 1 batch 1/1 observed=0.1204 tau=6.93889e-18
+[round-member] keep=0.1 member 2 batch 1/1 observed=0.1204 tau=6.93889e-18
+[round-member] keep=0.1 member 3 batch 1/1 observed=0.1204 tau=6.93889e-18
+[round-member] keep=0.1 member 4 batch 1/1 observed=0.1204 tau=6.93889e-18
+[round-member] keep=0.1 member 5 batch 1/1 observed=0.1204 tau=6.93889e-18
+[round-member] keep=0.1 member 6 batch 1/1 observed=0.1204 tau=6.93889e-18
+[round-member] keep=0.1 member 7 batch 1/1 observed=0.1204 tau=6.93889e-18
+[round-member] keep=0.1 member 8 batch 1/1 observed=0.1204 tau=6.93889e-18
+[round-cora] artifact ready: C:\Users\조상제\Desktop\CPA\cora_round_update_cpa\outputs_v1\imagenet\vgg16\round_updates\round_observed_clients3_rounds20_spc8_local10_a0c971bbb531f01b\client_topk_then_aggregate_observed_only\global_topk\keep_0p1.pickle

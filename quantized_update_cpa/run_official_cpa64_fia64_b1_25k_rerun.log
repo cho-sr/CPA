@@ -1,0 +1,154 @@
+[2026-07-25 21:30:36.31] Starting official CPA64/FIA64 25k run, n_batch=1.
+[2026-07-25 21:30:36.31] Collecting official FedSGD gradients batch_size=64 n_batch=1.
+Reusing existing gradient pickle: exp\imagenet\vgg16\grads\nodef\64.pickle
+[2026-07-25 21:30:45.75] Running official attack.py CPA+FIA, n_batch=1.
+
+Using Pretrained model for vgg16
+
+
+
+Wandb: disabled
+
+exp_path: ./exp/imagenet/vgg16/attack/cp_direct/nodef/official_cpa64_fia64_b1_25k
+
+Reading gradient data from ./exp/imagenet/vgg16/grads/nodef/64.pickle
+Traceback (most recent call last):
+  File "C:\Users\조상제\Desktop\CPA\scripts\run_official_cpa.py", line 100, in <module>
+    main()
+  File "C:\Users\조상제\Desktop\CPA\scripts\run_official_cpa.py", line 96, in main
+    runpy.run_path(str(official_src / f"{args.script}.py"), run_name="__main__")
+  File "<frozen runpy>", line 291, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\조상제\Desktop\CPA\official_cpa\src\attack.py", line 387, in <module>
+    attack(args)
+  File "C:\Users\조상제\Desktop\CPA\official_cpa\src\attack.py", line 86, in attack
+    attack_log.update_batch(batch, inp, emb, grads)
+  File "C:\Users\조상제\Desktop\CPA\official_cpa\src\log_utils.py", line 228, in update_batch
+    d["S"] = wandb.Image(get_pil_plot(inp, ds=self.ds))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\official_cpa\src\log_utils.py", line 52, in get_pil_plot
+    "RGB", fig.canvas.get_width_height(), fig.canvas.tostring_rgb()
+                                          ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'FigureCanvasTkAgg' object has no attribute 'tostring_rgb'. Did you mean: 'tostring_argb'?
+[2026-07-25 21:31:03.33] Official CPA64/FIA64 b1 25k run finished with exit code 1.
+[2026-07-25 21:32:14.21] Starting official CPA64/FIA64 25k run, n_batch=1.
+[2026-07-25 21:32:14.21] Collecting official FedSGD gradients batch_size=64 n_batch=1.
+Reusing existing gradient pickle: exp\imagenet\vgg16\grads\nodef\64.pickle
+[2026-07-25 21:32:23.31] Running official attack.py CPA+FIA, n_batch=1.
+
+Using Pretrained model for vgg16
+
+
+
+Wandb: disabled
+
+exp_path: ./exp/imagenet/vgg16/attack/cp_direct/nodef/official_cpa64_fia64_b1_25k
+
+Reading gradient data from ./exp/imagenet/vgg16/grads/nodef/64.pickle
+
+===Starting Cocktail Party Attack on batch: 0 with batch_size: 64 and n_iter=25000===
+
+Traceback (most recent call last):
+  File "C:\Users\조상제\Desktop\CPA\scripts\run_official_cpa.py", line 127, in <module>
+    main()
+  File "C:\Users\조상제\Desktop\CPA\scripts\run_official_cpa.py", line 123, in main
+    runpy.run_path(str(official_src / f"{args.script}.py"), run_name="__main__")
+  File "<frozen runpy>", line 291, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\조상제\Desktop\CPA\official_cpa\src\attack.py", line 387, in <module>
+    attack(args)
+  File "C:\Users\조상제\Desktop\CPA\official_cpa\src\attack.py", line 100, in attack
+    eval_avg, eval_batch, rec_gi_reord = eval(rec_gi)
+                                         ^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\official_cpa\src\eval_utils.py", line 178, in __call__
+    S_hat = self.fix_order(S_hat)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\official_cpa\src\eval_utils.py", line 38, in fix_order
+    assert S_hat.shape[0] == self.n
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+[2026-07-25 21:32:47.47] Official CPA64/FIA64 b1 25k run finished with exit code 1.
+[2026-07-25 21:34:08.02] Starting official CPA64/FIA64 25k run, n_batch=1.
+[2026-07-25 21:34:08.02] Collecting official FedSGD gradients batch_size=64 n_batch=1.
+Reusing existing gradient pickle: exp\imagenet\vgg16\grads\nodef\64.pickle
+[2026-07-25 21:34:16.98] Running official attack.py CPA+FIA, n_batch=1.
+[2026-07-25 21:34:54.27] Starting official CPA64/FIA64 25k run, n_batch=1.
+[2026-07-25 21:34:54.27] Collecting official FedSGD gradients batch_size=64 n_batch=1.
+07/25/2026 21:35:01:INFO:Collecting official gradients with vgg16 model on imagenet batch_size=64 n_batch=1
+Collecting official gradients with vgg16 model on imagenet batch_size=64 n_batch=1
+C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+07/25/2026 21:35:04:INFO:
+Using Pretrained model for vgg16
+
+Using Pretrained model for vgg16
+07/25/2026 21:36:16:INFO:Collecting batch 1/1
+Collecting batch 1/1
+07/25/2026 21:36:32:INFO:Done. Data saved in exp\imagenet\vgg16\grads\nodef\64.pickle
+Done. Data saved in exp\imagenet\vgg16\grads\nodef\64.pickle
+Saved gradient pickle: exp\imagenet\vgg16\grads\nodef\64.pickle
+[2026-07-25 21:36:33.47] Running official attack.py CPA+FIA, n_batch=1.
+
+Using Pretrained model for vgg16
+
+
+
+Wandb: disabled
+
+exp_path: ./exp/imagenet/vgg16/attack/cp_direct/nodef/official_cpa64_fia64_b1_25k
+
+Reading gradient data from ./exp/imagenet/vgg16/grads/nodef/64.pickle
+
+===Starting Cocktail Party Attack on batch: 0 with batch_size: 64 and n_iter=25000===
+
+loaded w data from ./exp/imagenet/vgg16/attack/cp_direct/nodef/official_cpa64_fia64_b1_25k/w_64_0.pkl
+batch: 0  iter: 0  loss: 192.581  loss_ne: 0.0  loss_decor: 34.49  loss_nv: 58.456  loss_l1: 0.437  cs: 0.6980000138282776  time: 5
+batch: 0  iter: 1000  loss: 185.039  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.789  loss_l1: 0.251  cs: 0.9200000166893005  time: 5
+batch: 0  iter: 2000  loss: 185.038  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.784  loss_l1: 0.251  cs: 0.9240000247955322  time: 4
+batch: 0  iter: 3000  loss: 185.036  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.777  loss_l1: 0.251  cs: 0.9259999990463257  time: 4
+batch: 0  iter: 4000  loss: 185.036  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.776  loss_l1: 0.251  cs: 0.9269999861717224  time: 4
+batch: 0  iter: 5000  loss: 185.035  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.773  loss_l1: 0.251  cs: 0.9279999732971191  time: 4
+batch: 0  iter: 6000  loss: 185.034  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.768  loss_l1: 0.25  cs: 0.9290000200271606  time: 4
+batch: 0  iter: 7000  loss: 185.033  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.769  loss_l1: 0.25  cs: 0.9300000071525574  time: 4
+batch: 0  iter: 8000  loss: 185.032  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.766  loss_l1: 0.25  cs: 0.9300000071525574  time: 4
+batch: 0  iter: 9000  loss: 185.032  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.765  loss_l1: 0.25  cs: 0.9300000071525574  time: 4
+batch: 0  iter: 10000  loss: 185.031  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.765  loss_l1: 0.25  cs: 0.9309999942779541  time: 4
+batch: 0  iter: 11000  loss: 185.031  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.766  loss_l1: 0.25  cs: 0.9319999814033508  time: 4
+batch: 0  iter: 12000  loss: 185.03  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.762  loss_l1: 0.25  cs: 0.9319999814033508  time: 4
+batch: 0  iter: 13000  loss: 185.03  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.758  loss_l1: 0.25  cs: 0.9319999814033508  time: 4
+batch: 0  iter: 14000  loss: 185.03  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.76  loss_l1: 0.25  cs: 0.9330000281333923  time: 4
+batch: 0  iter: 15000  loss: 185.03  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.763  loss_l1: 0.25  cs: 0.9330000281333923  time: 5
+batch: 0  iter: 16000  loss: 185.03  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.754  loss_l1: 0.25  cs: 0.9340000152587891  time: 4
+batch: 0  iter: 17000  loss: 185.03  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.757  loss_l1: 0.25  cs: 0.9350000023841858  time: 4
+batch: 0  iter: 18000  loss: 185.029  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.759  loss_l1: 0.25  cs: 0.9350000023841858  time: 4
+batch: 0  iter: 19000  loss: 185.029  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.752  loss_l1: 0.25  cs: 0.9350000023841858  time: 4
+batch: 0  iter: 20000  loss: 185.029  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.763  loss_l1: 0.25  cs: 0.9350000023841858  time: 4
+batch: 0  iter: 21000  loss: 185.029  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.757  loss_l1: 0.25  cs: 0.9359999895095825  time: 4
+batch: 0  iter: 22000  loss: 185.029  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.76  loss_l1: 0.25  cs: 0.9359999895095825  time: 4
+batch: 0  iter: 23000  loss: 185.029  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.76  loss_l1: 0.25  cs: 0.9359999895095825  time: 4
+batch: 0  iter: 24000  loss: 185.029  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.755  loss_l1: 0.25  cs: 0.9369999766349792  time: 4
+batch: 0  iter: 24999  loss: 185.029  loss_ne: 0.0  loss_decor: 34.657  loss_nv: 0.755  loss_l1: 0.25  cs: 0.9369999766349792  time: 5
+
+===Starting Feature Inversion on batch: 0 with batch_size: 64 and n_iter=25000===
+
+batch: 0  iter: 0  loss: 1.133  loss_fi: 0.912  loss_tv: 2.209  loss_gm: 0.0  psnr: 19.49  ssim: 0.016  lpips: 0.804  time: 19
+batch: 0  iter: 2000  loss: 0.053  loss_fi: 0.022  loss_tv: 0.308  loss_gm: 0.0  psnr: 22.02  ssim: 0.195  lpips: 0.531  time: 604
+batch: 0  iter: 4000  loss: 0.047  loss_fi: 0.019  loss_tv: 0.279  loss_gm: 0.0  psnr: 22.229  ssim: 0.217  lpips: 0.513  time: 601
+batch: 0  iter: 6000  loss: 0.045  loss_fi: 0.019  loss_tv: 0.263  loss_gm: 0.0  psnr: 22.401  ssim: 0.23  lpips: 0.505  time: 594
+batch: 0  iter: 8000  loss: 0.041  loss_fi: 0.017  loss_tv: 0.238  loss_gm: 0.0  psnr: 22.567  ssim: 0.247  lpips: 0.497  time: 599
+batch: 0  iter: 10000  loss: 0.038  loss_fi: 0.016  loss_tv: 0.213  loss_gm: 0.0  psnr: 22.71  ssim: 0.263  lpips: 0.491  time: 610
+batch: 0  iter: 12000  loss: 0.033  loss_fi: 0.016  loss_tv: 0.175  loss_gm: 0.0  psnr: 22.843  ssim: 0.284  lpips: 0.486  time: 632
+batch: 0  iter: 14000  loss: 0.03  loss_fi: 0.015  loss_tv: 0.142  loss_gm: 0.0  psnr: 22.944  ssim: 0.301  lpips: 0.479  time: 625
+batch: 0  iter: 16000  loss: 0.025  loss_fi: 0.014  loss_tv: 0.108  loss_gm: 0.0  psnr: 23.011  ssim: 0.318  lpips: 0.474  time: 637
+batch: 0  iter: 18000  loss: 0.021  loss_fi: 0.013  loss_tv: 0.079  loss_gm: 0.0  psnr: 23.048  ssim: 0.34  lpips: 0.468  time: 632
+batch: 0  iter: 20000  loss: 0.017  loss_fi: 0.012  loss_tv: 0.053  loss_gm: 0.0  psnr: 23.056  ssim: 0.359  lpips: 0.467  time: 625
+batch: 0  iter: 22000  loss: 0.015  loss_fi: 0.011  loss_tv: 0.038  loss_gm: 0.0  psnr: 23.044  ssim: 0.37  lpips: 0.466  time: 629
+batch: 0  iter: 24000  loss: 0.015  loss_fi: 0.011  loss_tv: 0.036  loss_gm: 0.0  psnr: 23.034  ssim: 0.371  lpips: 0.467  time: 640
+batch: 0  iter: 24999  loss: 0.015  loss_fi: 0.011  loss_tv: 0.036  loss_gm: 0.0  psnr: 23.033  ssim: 0.371  lpips: 0.467  time: 342
+
+Runtime: 7925.92 s
+[2026-07-25 23:48:56.86] Official CPA64/FIA64 b1 25k run finished with exit code 0.

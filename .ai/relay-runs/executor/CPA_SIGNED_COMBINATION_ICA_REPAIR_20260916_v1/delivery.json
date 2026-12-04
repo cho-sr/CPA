@@ -1,0 +1,23 @@
+{
+  "task_id": "CPA_SIGNED_COMBINATION_ICA_REPAIR_20260916",
+  "plan_version": 1,
+  "to": "01a0a799-f1ce-7b31-8c46-b4ddef40aeab",
+  "pid": 14236,
+  "started": "/Date(1789518279030)/",
+  "sha256": "204427a082d6fb35579e9345298e9dc6090f2a9166414d76e0956952307f293c",
+  "state": "QUEUED",
+  "time": "2026-09-16T13:23:58.087692+00:00",
+  "folder": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\relay-runs\\executor\\CPA_SIGNED_COMBINATION_ICA_REPAIR_20260916_v1",
+  "runtime": {
+    "model": "gpt-5.6-luna",
+    "reasoning_effort": "xhigh",
+    "queue_ready": true,
+    "evidence": "logs_2.sqlite row 6025696; exact state/rollout/explicit execution role and live PID/start"
+  },
+  "transport": "codex queue exact existing Luna; scoped model-aware dispatch matching prior Luna deliveries; no model/binding changes",
+  "role_instruction": "astra가 넘겨준 내용 코딩하면 돼 너",
+  "exit_code": 0,
+  "receipt": "Queued message 01a0aa63-6f38-73c0-9008-9a1aa644949f for thread 01a0a799-f1ce-7b31-8c46-b4ddef40aeab.",
+  "error": "",
+  "finished_at": "2026-09-16T13:23:58.447384+00:00"
+}

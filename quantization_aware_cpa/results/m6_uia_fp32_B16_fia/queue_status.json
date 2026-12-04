@@ -1,0 +1,16 @@
+﻿{
+    "state":  "failed",
+    "worker_pid":  10652,
+    "predecessor_pid":  14056,
+    "predecessor_created_at_utc":  "2026-09-08T20:49:42.7507660Z",
+    "queued_at_utc":  "2026-09-08T21:15:21.9095588Z",
+    "run_tag":  "m6_uia_fp32_B16_fia",
+    "config_sha256":  "deaf2865732e28d02351b40cd1920f3561b1ea7088805fa00b6c3030fec3ff4e",
+    "command":  "python -u -m qacpa.run_m6_uia_fp32_fia --phase run",
+    "automatic_4bit":  false,
+    "updated_at_utc":  "2026-09-09T03:21:07.1664994Z",
+    "predecessor_completed_at_utc":  "2026-09-09T00:37:57.7440264Z",
+    "runner_pid":  2076,
+    "runner_created_at_utc":  "2026-09-09T00:37:57.7533301Z",
+    "error":  "UIA fp32 runner failed (exit code ); inspect run.stderr.log. No later experiment will run."
+}

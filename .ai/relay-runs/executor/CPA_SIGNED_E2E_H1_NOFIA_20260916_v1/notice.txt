@@ -1,0 +1,11 @@
+[CPA authorized execution handoff | CPA_SIGNED_E2E_H1_NOFIA_20260916 v1]
+Recipient: existing user-initialized Luna/xhigh Executor 01a0a799-f1ce-7b31-8c46-b4ddef40aeab, PID 14236.
+The user explicitly replied ?? to the proposed H1 FIA-weight 1-versus-0 comparison after the completed result analysis.
+Active handoff: C:\Users\조상제\Desktop\CPA\.ai\EXECUTION_HANDOFF.md
+Immutable snapshot: C:\Users\조상제\Desktop\CPA\.ai\relay-runs\executor\CPA_SIGNED_E2E_H1_NOFIA_20260916_v1\handoff.md
+SHA256 before claim: 5cd9cf0eb3512b05511a917c1e0c6f72ec75f9e258c7bace2969ed9b48531fe6
+Verify your actual identity, user-assigned execution role, Luna/xhigh settings, hash and READY/unclaimed task. Claim with your thread ID and mark RUNNING.
+Read the WHOLE handoff and referenced analysis. Implement, validate and execute exactly ONE new 100-step C_H1_high_noFIA arm from the same naive x0. Reuse the completed B_H1_high as the FIA=1 control; do not retrain it. Keep H1, cell weight, TV, optimizer, observation and training fixed. The only changed objective coefficient is FIA=0. Frozen FIA can be measured but must contribute no optimizer gradient. No new label search, feature-norm penalty, arm, seed or long continuation.
+The task includes final public replay, offline all16 image evaluation and reporting after candidate freeze. No private labels or true updates in attack. This is not an implementation-only task. User authorization covers this bounded work and ordinary implementation repairs; do not ask for duplicate approval.
+Do not poll experiments with repeated model calls. Register one non-model process-exit callback, preserve launched work, and end your turn. On completion finish the authorized evaluation/reporting. Ensure report files exist before notification.
+Send ONE final completed/failed/partial result notice to the verified existing Planner thread 01a0a799-d62c-7ab0-9c2a-628acf6d2c95 (currently PID24972) with report path. Do not start another AI session or take Planner relay turns.

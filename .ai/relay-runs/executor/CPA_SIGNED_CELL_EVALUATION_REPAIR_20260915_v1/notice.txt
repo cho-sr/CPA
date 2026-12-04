@@ -1,0 +1,10 @@
+[CPA user-authorized evaluator repair and stored-result evaluation-only continuation]
+SESSION_ROLE: CODEX_EXECUTOR
+TASK_ID: CPA_SIGNED_CELL_EVALUATION_REPAIR_20260915
+PLAN_VERSION: 1
+Recipient: 01a09e4d-51f3-7121-84e2-03a7a9ac3039; PID18272; existing Luna/xhigh
+Handoff: C:\Users\조상제\Desktop\CPA\.ai\EXECUTION_HANDOFF.md
+Snapshot SHA256: 7dbb5e5da4b6b1b81b021e5dbcb7ca088641aa3876d5d81981367b391e27191c
+The user explicitly said '????' in response to the concrete proposal to repair the undefined legacy_naive variable, test that branch, and run ONLY final offline evaluation on saved results. Read the full current handoff and required docs, verify identity/runtime/pre-claim hash and READY/unclaimed, then claim RUNNING and complete this authorized scope. Fix _check_arm's erroneous legacy_naive reference using its existing naive flag without changing codec/scientific semantics; add meaningful compatibility and rejection regression tests, then run the command below. AP5/CPA25000/FIA25000 already completed and must NOT be rerun. Preserve existing naive/cell artifacts and original CPA/whitening/FIA. Private true-G/images/embeddings only after final offline provenance validation; no labels, no scale constraint, no ranking/tuning/new arm/seed. Do not substitute a review-only task or ask for this same scope again. Minimal further evaluator defects are repairable within scope with tests; do not weaken real provenance checks. No new AI sessions or model polling. Follow the full handoff's completion policy and send final numerical results or failure once to the existing Planner.
+
+C:/miniconda/envs/DLG/python.exe -m quantization_aware_cpa.qacpa.signed_cell_rank_evaluation --naive quantization_aware_cpa/results/signed_int4_baseline_B16_T10/naive --cell-rank quantization_aware_cpa/results/signed_cell_rank_B16_T10/cell_rank_ap5 --public-observation quantization_aware_cpa/results/signed_int4_baseline_B16_T10/observation --private-observation quantization_aware_cpa/results_private/signed_int4_baseline_B16_T10/observation --output quantization_aware_cpa/results_private/signed_cell_rank_B16_T10/evaluation_ap5

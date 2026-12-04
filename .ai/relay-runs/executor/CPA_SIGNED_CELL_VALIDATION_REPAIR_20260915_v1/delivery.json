@@ -1,0 +1,30 @@
+{
+  "task_id": "CPA_SIGNED_CELL_VALIDATION_REPAIR_20260915",
+  "plan_version": 1,
+  "to": "01a09e4d-51f3-7121-84e2-03a7a9ac3039",
+  "pid": 18272,
+  "sha256": "87e761304331f456c79d7e80bd47c57ddd621dea901eb446672f8ece33141678",
+  "state": "QUEUED",
+  "time": "2026-09-14T18:59:27.653955+00:00",
+  "runtime": {
+    "model": "gpt-5.6-luna",
+    "reasoning_effort": "xhigh",
+    "evidence": "matching state_5.sqlite and latest persisted CLI turn_context",
+    "turn_context_timestamp": "2026-09-14T16:56:04.106Z",
+    "live_process_identity_verified": true,
+    "checked_at": "2026-09-14T18:59:27.639479+00:00",
+    "queue_ready": true,
+    "latest_threadsettings_row": 5810598,
+    "threadsettings_note": "partial event without model override; persisted context used"
+  },
+  "folder": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\relay-runs\\executor\\CPA_SIGNED_CELL_VALIDATION_REPAIR_20260915_v1",
+  "scope": "THREE_VALIDATION_HOLES_AND_SMALL_CPU_TESTS",
+  "user_approved_model_exception": true,
+  "full_experiment_authorized": false,
+  "real_private_tensor_loads_authorized_in_this_task": false,
+  "delivery_method": "codex queue to pinned existing Luna; historical Astra-only bridge and peer bindings unchanged",
+  "exit_code": 0,
+  "receipt": "Queued message 01a0a149-de4b-7ab0-a209-556ad76ffbf7 for thread 01a09e4d-51f3-7121-84e2-03a7a9ac3039.",
+  "error": "",
+  "finished_at": "2026-09-14T18:59:28.015544+00:00"
+}

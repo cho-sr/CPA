@@ -1,0 +1,72 @@
+{
+  "test_id": "CPA_LINK_20260926_1929",
+  "checked_at": "2026-09-26T10:34:39.160724+00:00",
+  "state": "TRANSPORT_AND_PEER_RECEIPTS_VERIFIED",
+  "planner_inbound": "4 ACKs verified in exact current thread queue; conversation consumption deferred until active turn ends",
+  "planner": {
+    "id": "01a0dcd0-1857-7f93-840e-fe277062fa63",
+    "pid": 5888,
+    "started": "/Date(1790411019503)/"
+  },
+  "reviewer": {
+    "id": "3eeec073-d5ff-48c3-abf2-216b91414fbd",
+    "pid": 14884,
+    "started": "/Date(1790411042788)/",
+    "name": "cpa-41",
+    "model": "claude-opus-5-5"
+  },
+  "executor": {
+    "id": "01a0dcd1-66a4-7b52-a6c7-0e9d0a5c096e",
+    "pid": 3140,
+    "started": "/Date(1790411101818)/",
+    "role": "CODEX_EXECUTOR",
+    "cwd": "C:\\Users\\조상제\\Desktop\\CPA",
+    "model": "gpt-6-luna",
+    "reasoning_effort": "xhigh",
+    "evidence": "logs_2.sqlite row 6794137",
+    "checked_at": "2026-09-26T10:28:40.295344+00:00",
+    "queue_ready": true,
+    "runtime_process": {
+      "pid": 2588,
+      "started": "/Date(1790411104928)/"
+    },
+    "session_originator": "codex-tui",
+    "stored_source": "vscode",
+    "current_runtime": {
+      "model": "gpt-6-luna",
+      "reasoning_effort": "xhigh",
+      "evidence": "logs_2.sqlite row 6800431",
+      "checked_at": "2026-09-26T10:34:38.934046+00:00",
+      "queue_ready": true,
+      "runtime_process": {
+        "pid": 2588,
+        "started": "/Date(1790411104928)/"
+      },
+      "session_originator": "codex-tui",
+      "stored_source": "vscode"
+    }
+  },
+  "tests_passed": 21,
+  "directions": {
+    "ASTRA_TO_LUNA": "RECEIVED_AND_ACKNOWLEDGED",
+    "ASTRA_TO_OPUS": "RECEIVED_AND_ACKNOWLEDGED",
+    "LUNA_TO_OPUS": "RECEIVED_AND_ACKNOWLEDGED",
+    "OPUS_TO_LUNA": "RECEIVED_AND_ACKNOWLEDGED",
+    "LUNA_TO_ASTRA": "ACK_CONTENT_VERIFIED_IN_RECIPIENT_QUEUE",
+    "OPUS_TO_ASTRA": "ACK_CONTENT_VERIFIED_IN_RECIPIENT_QUEUE"
+  },
+  "queue_receipts": [
+    "01a0dd44-8df0-7be0-830f-6798e0cc12c3",
+    "01a0dd44-a897-7941-b0af-bd443d43d713",
+    "01a0dd44-e2a3-7432-bc9d-afbb60bfda77",
+    "01a0dd45-651f-7ef0-be88-f2f71e6674e0"
+  ],
+  "research_worker_started": false,
+  "repairs": [
+    "Verified managed-daemon TUI despite stored source=vscode",
+    "Updated stale Planner/Reviewer/Executor bindings",
+    "Recognized updater-renamed live Claude executable with matching installed directory and agent identity",
+    "Added reviewer and UTF-8 message-file targets to explicit peer messaging"
+  ],
+  "initial_test_failure": "First Luna replies failed before submission because old Planner and Reviewer PIDs were exited. Corrected bindings, then one deliberate retest; no uncertain delivery retry."
+}

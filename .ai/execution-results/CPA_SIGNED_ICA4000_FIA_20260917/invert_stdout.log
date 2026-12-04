@@ -1,0 +1,10 @@
+Command argv: ["C:/miniconda/envs/DLG/python.exe", "-m", "qacpa.signed_ica4000_fia_runner", "invert", "--device", "cuda", "--source-root", "C:/Users/조상제/Desktop/CPA/quantization_aware_cpa/results/signed_ica4000_fia_B16_T10_20260917", "--output", "C:/Users/조상제/Desktop/CPA/quantization_aware_cpa/results/signed_ica4000_fia_B16_T10_20260917/direct_fia"]
+C:\miniconda\envs\DLG\Lib\site-packages\torch\autograd\graph.py:979: UserWarning: adaptive_avg_pool2d_backward_cuda does not have a deterministic implementation, but you set 'torch.use_deterministic_algorithms(True, warn_only=True)'. You can file an issue at https://github.com/pytorch/pytorch/issues to help us prioritize adding deterministic support for this operation. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:190.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+upstream fia iter=1/25000 loss=1.18071 time=4.1s
+upstream fia iter=5000/25000 loss=0.142728 time=407.1s
+upstream fia iter=10000/25000 loss=0.116252 time=804.5s
+upstream fia iter=15000/25000 loss=0.104985 time=1200.7s
+upstream fia iter=20000/25000 loss=0.0800561 time=1596.8s
+upstream fia iter=25000/25000 loss=0.074669 time=1993.0s
+{"task_id": "CPA_SIGNED_ICA4000_FIA_20260917", "stage": "INVERT", "status": "COMPLETED", "quality": "NOT_EVALUATED"}

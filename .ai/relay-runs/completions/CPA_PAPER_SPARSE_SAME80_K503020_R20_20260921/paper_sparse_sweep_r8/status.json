@@ -1,0 +1,28 @@
+{
+  "task_id": "CPA_PAPER_SPARSE_SAME80_K503020_R20_20260921",
+  "stage": "paper_sparse_sweep_r8",
+  "wait_pid": 11696,
+  "process_created_ms": 1789946314801,
+  "notification_thread": "01a0c0c3-d687-7d92-824c-7499758967d5",
+  "execution_record": "C:\\Users\\조상제\\Desktop\\CPA\\quantization_aware_cpa\\results\\paper_sparse_same80_keep50_30_20_R8_20260921\\stage_execution.json",
+  "registered_at": "2026-09-20T23:19:00.331357+00:00",
+  "state": "NOTIFICATION_QUEUED",
+  "model_calls_while_waiting": 0,
+  "process_exit_code": 15,
+  "ended_at": "2026-09-20T23:22:50.091273+00:00",
+  "recorded_stage_status": "RUNNING",
+  "recorded_exit_status": null,
+  "receipt": {
+    "queued": true,
+    "transport": "host-queue",
+    "receipt": {
+      "id": "797580f5-25bc-45d3-ab80-f67e6c813c6c",
+      "state": "accepted",
+      "finished_ms": 1789946570208,
+      "stdout": "Queued message 01a0c121-28c2-7081-8830-574846a1e1a5 for thread 01a0c0c3-d687-7d92-824c-7499758967d5.\n",
+      "stderr": "",
+      "exit_code": 0
+    }
+  },
+  "notified_at": "2026-09-20T23:22:51.127868+00:00"
+}

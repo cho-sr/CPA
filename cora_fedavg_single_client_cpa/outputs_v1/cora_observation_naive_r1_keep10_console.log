@@ -1,0 +1,26 @@
+[fedavg-single-collect] reuse keep=0.1: C:\Users\조상제\Desktop\CPA\cora_fedavg_single_client_cpa\outputs_v1\fedavg_single_client_updates\imagenet\vgg16\fedavg_single_client_clients3_round20of20_spc24_target0_local1_5441531bedd12a66\global_topk\keep_0p1.pickle
+[single-member] keep=0.1 member 1 batch 1/1 observed=0.0403 tau=4.04194e-07
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+[attack] start exp=cora_fedavg_single_client_cpa_cora_obs_naive_r1_keep10_keep0p1_n24_steps1_trials1_R1_seed1234_m000_uia batches=1 cpa_iter=25000 fia_iter=25000 fia_stop_iter=25000
+[attack] exp=cora_fedavg_single_client_cpa_cora_obs_naive_r1_keep10_keep0p1_n24_steps1_trials1_R1_seed1234_m000_uia batch 1/1 CPA start
+C:\Users\조상제\Desktop\CPA\official_cpa\src\gradient_inversion.py:116: UserWarning: Casting complex values to real discards the imaginary part (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\native\Copy.cpp:307.)
+  topk_indices = torch.topk(eig_vals.float().abs(), self.n_comp)[1]
+[attack] exp=cora_fedavg_single_client_cpa_cora_obs_naive_r1_keep10_keep0p1_n24_steps1_trials1_R1_seed1234_m000_uia batch 1/1 CPA iter 1/25000 loss=498.5379943847656
+[attack] exp=cora_fedavg_single_client_cpa_cora_obs_naive_r1_keep10_keep0p1_n24_steps1_trials1_R1_seed1234_m000_uia batch 1/1 CPA iter 5001/25000 loss=491.08197021484375
+[attack] exp=cora_fedavg_single_client_cpa_cora_obs_naive_r1_keep10_keep0p1_n24_steps1_trials1_R1_seed1234_m000_uia batch 1/1 CPA iter 10001/25000 loss=491.0823669433594
+[attack] exp=cora_fedavg_single_client_cpa_cora_obs_naive_r1_keep10_keep0p1_n24_steps1_trials1_R1_seed1234_m000_uia batch 1/1 CPA iter 15001/25000 loss=491.0812683105469
+[attack] exp=cora_fedavg_single_client_cpa_cora_obs_naive_r1_keep10_keep0p1_n24_steps1_trials1_R1_seed1234_m000_uia batch 1/1 CPA iter 20001/25000 loss=491.0816955566406
+[attack] exp=cora_fedavg_single_client_cpa_cora_obs_naive_r1_keep10_keep0p1_n24_steps1_trials1_R1_seed1234_m000_uia batch 1/1 CPA iter 25000/25000 loss=491.0818176269531
+[attack] exp=cora_fedavg_single_client_cpa_cora_obs_naive_r1_keep10_keep0p1_n24_steps1_trials1_R1_seed1234_m000_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_fedavg_single_client_cpa_cora_obs_naive_r1_keep10_keep0p1_n24_steps1_trials1_R1_seed1234_m000_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.1456096172332764
+[attack] exp=cora_fedavg_single_client_cpa_cora_obs_naive_r1_keep10_keep0p1_n24_steps1_trials1_R1_seed1234_m000_uia batch 1/1 Direct-FIA iter 5001/25000 loss=0.08358675241470337
+[attack] exp=cora_fedavg_single_client_cpa_cora_obs_naive_r1_keep10_keep0p1_n24_steps1_trials1_R1_seed1234_m000_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.07032379508018494
+[attack] exp=cora_fedavg_single_client_cpa_cora_obs_naive_r1_keep10_keep0p1_n24_steps1_trials1_R1_seed1234_m000_uia batch 1/1 Direct-FIA iter 15001/25000 loss=0.052084870636463165
+[attack] exp=cora_fedavg_single_client_cpa_cora_obs_naive_r1_keep10_keep0p1_n24_steps1_trials1_R1_seed1234_m000_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.03688816726207733
+[attack] exp=cora_fedavg_single_client_cpa_cora_obs_naive_r1_keep10_keep0p1_n24_steps1_trials1_R1_seed1234_m000_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.03309224918484688
+C:\miniconda\envs\DLG\Lib\site-packages\torchmetrics\utilities\prints.py:70: FutureWarning: Importing `spectral_angle_mapper` from `torchmetrics.functional` was deprecated and will be removed in 2.0. Import `spectral_angle_mapper` from `torchmetrics.image` instead.
+  _future_warning(
+[fedavg-single-rank] skipped

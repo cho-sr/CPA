@@ -1,0 +1,97 @@
+[naive-r1] Reusing shared FP32 artifacts: C:\Users\조상제\Desktop\CPA\cora_fedavg_single_client_cpa\outputs_v1\shared_fp32_controls\imagenet_vgg16_round20_target0_spc24_sharedfp32_from_keep50\global_topk
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+[attack] start exp=cora_shared_naive_desparse_r1_k1_R1_s1234_m000_uia batches=1 cpa_iter=25000 fia_iter=25000 fia_stop_iter=25000
+[attack] exp=cora_shared_naive_desparse_r1_k1_R1_s1234_m000_uia batch 1/1 CPA start
+C:\Users\조상제\Desktop\CPA\official_cpa\src\gradient_inversion.py:116: UserWarning: Casting complex values to real discards the imaginary part (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\native\Copy.cpp:307.)
+  topk_indices = torch.topk(eig_vals.float().abs(), self.n_comp)[1]
+[attack] exp=cora_shared_naive_desparse_r1_k1_R1_s1234_m000_uia batch 1/1 CPA iter 1/25000 loss=495.4755554199219
+[attack] exp=cora_shared_naive_desparse_r1_k1_R1_s1234_m000_uia batch 1/1 CPA iter 5001/25000 loss=489.3660583496094
+[attack] exp=cora_shared_naive_desparse_r1_k1_R1_s1234_m000_uia batch 1/1 CPA iter 10001/25000 loss=489.36474609375
+[attack] exp=cora_shared_naive_desparse_r1_k1_R1_s1234_m000_uia batch 1/1 CPA iter 15001/25000 loss=489.36517333984375
+[attack] exp=cora_shared_naive_desparse_r1_k1_R1_s1234_m000_uia batch 1/1 CPA iter 20001/25000 loss=489.364013671875
+[attack] exp=cora_shared_naive_desparse_r1_k1_R1_s1234_m000_uia batch 1/1 CPA iter 25000/25000 loss=489.3642883300781
+[attack] exp=cora_shared_naive_desparse_r1_k1_R1_s1234_m000_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_shared_naive_desparse_r1_k1_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.10260009765625
+[attack] exp=cora_shared_naive_desparse_r1_k1_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 5001/25000 loss=0.07578544318675995
+[attack] exp=cora_shared_naive_desparse_r1_k1_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.06592586636543274
+[attack] exp=cora_shared_naive_desparse_r1_k1_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 15001/25000 loss=0.0515606589615345
+[attack] exp=cora_shared_naive_desparse_r1_k1_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.04172975569963455
+[attack] exp=cora_shared_naive_desparse_r1_k1_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.039497848600149155
+C:\miniconda\envs\DLG\Lib\site-packages\torchmetrics\utilities\prints.py:70: FutureWarning: Importing `spectral_angle_mapper` from `torchmetrics.functional` was deprecated and will be removed in 2.0. Import `spectral_angle_mapper` from `torchmetrics.image` instead.
+  _future_warning(
+[fedavg-single-rank] skipped
+[single-member] keep=0.8 member 1 batch 1/1 observed=0.7309 tau=0
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+[attack] start exp=cora_shared_naive_desparse_r1_k0p8_R1_s1234_m000_uia batches=1 cpa_iter=25000 fia_iter=25000 fia_stop_iter=25000
+[attack] exp=cora_shared_naive_desparse_r1_k0p8_R1_s1234_m000_uia batch 1/1 CPA start
+[attack] exp=cora_shared_naive_desparse_r1_k0p8_R1_s1234_m000_uia batch 1/1 CPA iter 1/25000 loss=495.4755554199219
+[attack] exp=cora_shared_naive_desparse_r1_k0p8_R1_s1234_m000_uia batch 1/1 CPA iter 5001/25000 loss=489.3660583496094
+[attack] exp=cora_shared_naive_desparse_r1_k0p8_R1_s1234_m000_uia batch 1/1 CPA iter 10001/25000 loss=489.36474609375
+[attack] exp=cora_shared_naive_desparse_r1_k0p8_R1_s1234_m000_uia batch 1/1 CPA iter 15001/25000 loss=489.36517333984375
+[attack] exp=cora_shared_naive_desparse_r1_k0p8_R1_s1234_m000_uia batch 1/1 CPA iter 20001/25000 loss=489.364013671875
+[attack] exp=cora_shared_naive_desparse_r1_k0p8_R1_s1234_m000_uia batch 1/1 CPA iter 25000/25000 loss=489.3642883300781
+[attack] exp=cora_shared_naive_desparse_r1_k0p8_R1_s1234_m000_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_shared_naive_desparse_r1_k0p8_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.10260009765625
+[attack] exp=cora_shared_naive_desparse_r1_k0p8_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 5001/25000 loss=0.07523372769355774
+[attack] exp=cora_shared_naive_desparse_r1_k0p8_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.06594336777925491
+[attack] exp=cora_shared_naive_desparse_r1_k0p8_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 15001/25000 loss=0.053427569568157196
+[attack] exp=cora_shared_naive_desparse_r1_k0p8_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.04164411872625351
+[attack] exp=cora_shared_naive_desparse_r1_k0p8_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.039488498121500015
+[fedavg-single-rank] skipped
+[single-member] keep=0.5 member 1 batch 1/1 observed=0.4349 tau=3.72529e-09
+[attack] start exp=cora_shared_naive_desparse_r1_k0p5_R1_s1234_m000_uia batches=1 cpa_iter=25000 fia_iter=25000 fia_stop_iter=25000
+[attack] exp=cora_shared_naive_desparse_r1_k0p5_R1_s1234_m000_uia batch 1/1 CPA start
+[attack] exp=cora_shared_naive_desparse_r1_k0p5_R1_s1234_m000_uia batch 1/1 CPA iter 1/25000 loss=495.5197448730469
+[attack] exp=cora_shared_naive_desparse_r1_k0p5_R1_s1234_m000_uia batch 1/1 CPA iter 5001/25000 loss=489.3996276855469
+[attack] exp=cora_shared_naive_desparse_r1_k0p5_R1_s1234_m000_uia batch 1/1 CPA iter 10001/25000 loss=489.3983154296875
+[attack] exp=cora_shared_naive_desparse_r1_k0p5_R1_s1234_m000_uia batch 1/1 CPA iter 15001/25000 loss=489.3980407714844
+[attack] exp=cora_shared_naive_desparse_r1_k0p5_R1_s1234_m000_uia batch 1/1 CPA iter 20001/25000 loss=489.39703369140625
+[attack] exp=cora_shared_naive_desparse_r1_k0p5_R1_s1234_m000_uia batch 1/1 CPA iter 25000/25000 loss=489.39678955078125
+[attack] exp=cora_shared_naive_desparse_r1_k0p5_R1_s1234_m000_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_shared_naive_desparse_r1_k0p5_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.0990216732025146
+[attack] exp=cora_shared_naive_desparse_r1_k0p5_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 5001/25000 loss=0.09010910242795944
+[attack] exp=cora_shared_naive_desparse_r1_k0p5_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.0816587433218956
+[attack] exp=cora_shared_naive_desparse_r1_k0p5_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 15001/25000 loss=0.06953074038028717
+[attack] exp=cora_shared_naive_desparse_r1_k0p5_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.05882679298520088
+[attack] exp=cora_shared_naive_desparse_r1_k0p5_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.056719932705163956
+[fedavg-single-rank] skipped
+[single-member] keep=0.3 member 1 batch 1/1 observed=0.2151 tau=6.68224e-08
+[attack] start exp=cora_shared_naive_desparse_r1_k0p3_R1_s1234_m000_uia batches=1 cpa_iter=25000 fia_iter=25000 fia_stop_iter=25000
+[attack] exp=cora_shared_naive_desparse_r1_k0p3_R1_s1234_m000_uia batch 1/1 CPA start
+[attack] exp=cora_shared_naive_desparse_r1_k0p3_R1_s1234_m000_uia batch 1/1 CPA iter 1/25000 loss=498.4697265625
+[attack] exp=cora_shared_naive_desparse_r1_k0p3_R1_s1234_m000_uia batch 1/1 CPA iter 5001/25000 loss=491.034912109375
+[attack] exp=cora_shared_naive_desparse_r1_k0p3_R1_s1234_m000_uia batch 1/1 CPA iter 10001/25000 loss=491.033935546875
+[attack] exp=cora_shared_naive_desparse_r1_k0p3_R1_s1234_m000_uia batch 1/1 CPA iter 15001/25000 loss=491.03314208984375
+[attack] exp=cora_shared_naive_desparse_r1_k0p3_R1_s1234_m000_uia batch 1/1 CPA iter 20001/25000 loss=491.03271484375
+[attack] exp=cora_shared_naive_desparse_r1_k0p3_R1_s1234_m000_uia batch 1/1 CPA iter 25000/25000 loss=491.03277587890625
+[attack] exp=cora_shared_naive_desparse_r1_k0p3_R1_s1234_m000_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_shared_naive_desparse_r1_k0p3_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.1194937229156494
+[attack] exp=cora_shared_naive_desparse_r1_k0p3_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 5001/25000 loss=0.08842818439006805
+[attack] exp=cora_shared_naive_desparse_r1_k0p3_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.07501718401908875
+[attack] exp=cora_shared_naive_desparse_r1_k0p3_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 15001/25000 loss=0.06112402677536011
+[attack] exp=cora_shared_naive_desparse_r1_k0p3_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.04906529188156128
+[attack] exp=cora_shared_naive_desparse_r1_k0p3_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.04629132151603699
+[fedavg-single-rank] skipped
+[single-member] keep=0.1 member 1 batch 1/1 observed=0.0403 tau=3.84636e-07
+[attack] start exp=cora_shared_naive_desparse_r1_k0p1_R1_s1234_m000_uia batches=1 cpa_iter=25000 fia_iter=25000 fia_stop_iter=25000
+[attack] exp=cora_shared_naive_desparse_r1_k0p1_R1_s1234_m000_uia batch 1/1 CPA start
+[attack] exp=cora_shared_naive_desparse_r1_k0p1_R1_s1234_m000_uia batch 1/1 CPA iter 1/25000 loss=498.8376159667969
+[attack] exp=cora_shared_naive_desparse_r1_k0p1_R1_s1234_m000_uia batch 1/1 CPA iter 5001/25000 loss=491.15338134765625
+[attack] exp=cora_shared_naive_desparse_r1_k0p1_R1_s1234_m000_uia batch 1/1 CPA iter 10001/25000 loss=491.1531677246094
+[attack] exp=cora_shared_naive_desparse_r1_k0p1_R1_s1234_m000_uia batch 1/1 CPA iter 15001/25000 loss=491.1531066894531
+[attack] exp=cora_shared_naive_desparse_r1_k0p1_R1_s1234_m000_uia batch 1/1 CPA iter 20001/25000 loss=491.1522521972656
+[attack] exp=cora_shared_naive_desparse_r1_k0p1_R1_s1234_m000_uia batch 1/1 CPA iter 25000/25000 loss=491.1520690917969
+[attack] exp=cora_shared_naive_desparse_r1_k0p1_R1_s1234_m000_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_shared_naive_desparse_r1_k0p1_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.1445115804672241
+[attack] exp=cora_shared_naive_desparse_r1_k0p1_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 5001/25000 loss=0.08257541805505753
+[attack] exp=cora_shared_naive_desparse_r1_k0p1_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.06883475929498672
+[attack] exp=cora_shared_naive_desparse_r1_k0p1_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 15001/25000 loss=0.05280423164367676
+[attack] exp=cora_shared_naive_desparse_r1_k0p1_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.037432532757520676
+[attack] exp=cora_shared_naive_desparse_r1_k0p1_R1_s1234_m000_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.034238051623106
+[fedavg-single-rank] skipped

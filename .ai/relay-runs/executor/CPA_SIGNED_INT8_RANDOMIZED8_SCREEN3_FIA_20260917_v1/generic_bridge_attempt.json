@@ -1,0 +1,7 @@
+{
+  "command": "C:/miniconda/python.exe .ai/executor_bridge.py --send --task-id CPA_SIGNED_INT8_RANDOMIZED8_SCREEN3_FIA_20260917 --plan-version 1",
+  "exit_code": 1,
+  "stderr": "Executor bridge: ??? CLI ???? 18272? ????. ?? ???? ???.",
+  "failure_phase": "before_reservation_and_queue",
+  "next": "Previously used exact-thread Luna dispatcher verifies process start, saved role, state, rollout and live model/effort; leaves active parent handoff and shared bindings unchanged"
+}

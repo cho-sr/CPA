@@ -1,0 +1,25 @@
+{
+  "task_id": "CPA_SIGNED_IMPROVEMENT_CODE_REVIEW_20260914",
+  "plan_version": 1,
+  "to": "01a09e4d-51f3-7121-84e2-03a7a9ac3039",
+  "pid": 18272,
+  "sha256": "b1ede028689e09be8404c9c3fb843b3483b1911991689049bec5423a5c1c011c",
+  "state": "QUEUED",
+  "time": "2026-09-14T12:56:45.807235+00:00",
+  "runtime": {
+    "model": "gpt-5.6-luna",
+    "reasoning_effort": "xhigh",
+    "evidence": "logs_2.sqlite row 5741830",
+    "checked_at": "2026-09-14T12:56:45.804258+00:00",
+    "queue_ready": true
+  },
+  "folder": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\relay-runs\\executor\\CPA_SIGNED_IMPROVEMENT_CODE_REVIEW_20260914_v1",
+  "scope": "READ_ONLY_CODE_AND_MATH_REVIEW",
+  "user_approved_model_exception": true,
+  "research_execution_authorized": false,
+  "delivery_method": "codex queue; one scoped model exception; standard bridge unchanged",
+  "exit_code": 0,
+  "receipt": "Queued message 01a09ffd-ce6e-76b2-931e-36f4dc08e902 for thread 01a09e4d-51f3-7121-84e2-03a7a9ac3039.",
+  "error": "",
+  "finished_at": "2026-09-14T12:56:45.985010+00:00"
+}

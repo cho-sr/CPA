@@ -1,0 +1,7 @@
+Command argv: ["C:\\miniconda\\envs\\DLG\\python.exe", "-B", "-m", "qacpa.signed_baseline", "evaluate", "--naive", "C:\\Users\\\uc870\uc0c1\uc81c\\Desktop\\CPA\\quantization_aware_cpa\\results\\signed_int4_baseline_B16_T10\\naive", "--reference", "C:\\Users\\\uc870\uc0c1\uc81c\\Desktop\\CPA\\quantization_aware_cpa\\results_private\\signed_int4_baseline_B16_T10\\reference", "--private-observation", "C:\\Users\\\uc870\uc0c1\uc81c\\Desktop\\CPA\\quantization_aware_cpa\\results_private\\signed_int4_baseline_B16_T10\\observation", "--public-observation", "C:\\Users\\\uc870\uc0c1\uc81c\\Desktop\\CPA\\quantization_aware_cpa\\results\\signed_int4_baseline_B16_T10\\observation", "--output", "C:\\Users\\\uc870\uc0c1\uc81c\\Desktop\\CPA\\quantization_aware_cpa\\results_private\\signed_int4_baseline_B16_T10\\evaluation"]
+offline reference: PSNR=12.391145, SSIM=0.346884, LPIPS=0.459648
+offline naive: PSNR=11.517332, SSIM=0.284894, LPIPS=0.822925
+{"command": "evaluate", "status": "COMPLETED"}
+
+EXIT_STATUS: 0
+WALL_SECONDS: 17.968184600002132

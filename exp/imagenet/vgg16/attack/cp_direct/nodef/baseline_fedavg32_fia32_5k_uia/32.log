@@ -1,0 +1,28 @@
+
+Using Pretrained model for vgg16
+
+
+
+Wandb: None
+
+exp_path: ./exp/imagenet/vgg16/attack/cp_direct/nodef/baseline_fedavg32_fia32_5k_uia
+
+Reading gradient data from ./exp/imagenet/vgg16/updates/nodef/32.pickle
+
+===Starting Cocktail Party Attack on batch: 0 with batch_size: 32 and n_iter=5000===
+
+batch: 0  iter: 0  loss: 4.545  loss_ne: -0.061  loss_decor: 4.607  loss_nv: 0.0  loss_l1: 0.0  cs: 0.7120000123977661  time: 17
+batch: 0  iter: 1000  loss: 4.537  loss_ne: -0.071  loss_decor: 4.608  loss_nv: 0.0  loss_l1: 0.0  cs: 0.6389999985694885  time: 7
+batch: 0  iter: 2000  loss: 4.522  loss_ne: -0.087  loss_decor: 4.608  loss_nv: 0.0  loss_l1: 0.0  cs: 0.5139999985694885  time: 6
+batch: 0  iter: 3000  loss: 4.509  loss_ne: -0.099  loss_decor: 4.609  loss_nv: 0.0  loss_l1: 0.0  cs: 0.39899998903274536  time: 9
+batch: 0  iter: 4000  loss: 4.503  loss_ne: -0.105  loss_decor: 4.608  loss_nv: 0.0  loss_l1: 0.0  cs: 0.3370000123977661  time: 9
+batch: 0  iter: 4999  loss: 4.501  loss_ne: -0.108  loss_decor: 4.609  loss_nv: 0.0  loss_l1: 0.0  cs: 0.3070000112056732  time: 23
+
+===Starting Feature Inversion on batch: 0 with batch_size: 32 and n_iter=5000===
+
+batch: 0  iter: 0  loss: 0.821  loss_fi: 0.821  loss_tv: 0.0  loss_gm: 0.0  psnr: 19.69  ssim: 0.017  lpips: 0.829  time: 42
+batch: 0  iter: 2000  loss: 0.217  loss_fi: 0.217  loss_tv: 0.0  loss_gm: 0.0  psnr: 17.606  ssim: 0.009  lpips: 0.803  time: 344
+batch: 0  iter: 4000  loss: 0.21  loss_fi: 0.21  loss_tv: 0.0  loss_gm: 0.0  psnr: 17.38  ssim: 0.009  lpips: 0.801  time: 358
+batch: 0  iter: 4999  loss: 0.21  loss_fi: 0.21  loss_tv: 0.0  loss_gm: 0.0  psnr: 17.364  ssim: 0.009  lpips: 0.801  time: 181
+
+Runtime: 1014.78 s

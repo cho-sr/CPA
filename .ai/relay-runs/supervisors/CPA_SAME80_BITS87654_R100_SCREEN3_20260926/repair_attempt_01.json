@@ -1,0 +1,10 @@
+{
+  "schema": "CPA_SAME80_REPAIR_ATTEMPT_RECORD_V1",
+  "attempt": 1,
+  "status": "SUPERSEDED_BEFORE_RESTART",
+  "cause": "integration verification exposed a code-identity adapter argument-shape defect in the reviewed repair path",
+  "validation_report_sha256": "71f9ff211ce95756447556c68697056bc5b1a7818f834dd57ad91a87b9482555",
+  "transition_sha256": "5fea30df9b4b5d8f891816d3a9acb9d1f434343a252c92dca6602a83245ecef1",
+  "research_worker_started": false,
+  "original_failure_evidence_preserved": true
+}

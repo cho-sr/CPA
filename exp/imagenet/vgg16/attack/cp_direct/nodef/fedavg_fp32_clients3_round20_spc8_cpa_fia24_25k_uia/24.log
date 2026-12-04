@@ -1,0 +1,58 @@
+
+Using Pretrained model for vgg16
+
+
+
+Wandb: None
+
+exp_path: ./exp/imagenet/vgg16/attack/cp_direct/nodef/fedavg_fp32_clients3_round20_spc8_cpa_fia24_25k_uia
+
+Reading gradient data from ./exp/imagenet/vgg16/updates/nodef/24.pickle
+
+===Starting Cocktail Party Attack on batch: 0 with batch_size: 24 and n_iter=25000===
+
+batch: 0  iter: 0  loss: 500.609  loss_ne: -0.052  loss_decor: 91.973  loss_nv: 86.452  loss_l1: 0.393  cs: 0.4729999899864197  time: 19
+batch: 0  iter: 1000  loss: 490.966  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.98  loss_l1: 0.221  cs: 0.6759999990463257  time: 5
+batch: 0  iter: 2000  loss: 490.966  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.951  loss_l1: 0.221  cs: 0.6759999990463257  time: 4
+batch: 0  iter: 3000  loss: 490.965  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.955  loss_l1: 0.221  cs: 0.6759999990463257  time: 5
+batch: 0  iter: 4000  loss: 490.966  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.956  loss_l1: 0.221  cs: 0.6759999990463257  time: 5
+batch: 0  iter: 5000  loss: 490.966  loss_ne: -0.023  loss_decor: 92.065  loss_nv: 14.951  loss_l1: 0.221  cs: 0.6759999990463257  time: 4
+batch: 0  iter: 6000  loss: 490.965  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.945  loss_l1: 0.221  cs: 0.6759999990463257  time: 4
+batch: 0  iter: 7000  loss: 490.965  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.959  loss_l1: 0.221  cs: 0.6759999990463257  time: 4
+batch: 0  iter: 8000  loss: 490.966  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.965  loss_l1: 0.221  cs: 0.6759999990463257  time: 4
+batch: 0  iter: 9000  loss: 490.965  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.951  loss_l1: 0.221  cs: 0.6759999990463257  time: 4
+batch: 0  iter: 10000  loss: 490.965  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.963  loss_l1: 0.221  cs: 0.6759999990463257  time: 4
+batch: 0  iter: 11000  loss: 490.965  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.972  loss_l1: 0.221  cs: 0.6759999990463257  time: 4
+batch: 0  iter: 12000  loss: 490.966  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.956  loss_l1: 0.221  cs: 0.6759999990463257  time: 4
+batch: 0  iter: 13000  loss: 490.966  loss_ne: -0.023  loss_decor: 92.065  loss_nv: 14.946  loss_l1: 0.221  cs: 0.6759999990463257  time: 4
+batch: 0  iter: 14000  loss: 490.966  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.949  loss_l1: 0.221  cs: 0.6759999990463257  time: 4
+batch: 0  iter: 15000  loss: 490.966  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.953  loss_l1: 0.221  cs: 0.6759999990463257  time: 4
+batch: 0  iter: 16000  loss: 490.965  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.968  loss_l1: 0.221  cs: 0.6759999990463257  time: 4
+batch: 0  iter: 17000  loss: 490.965  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.956  loss_l1: 0.221  cs: 0.6759999990463257  time: 4
+batch: 0  iter: 18000  loss: 490.965  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.96  loss_l1: 0.221  cs: 0.6759999990463257  time: 4
+batch: 0  iter: 19000  loss: 490.965  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.957  loss_l1: 0.221  cs: 0.6759999990463257  time: 5
+batch: 0  iter: 20000  loss: 490.965  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.955  loss_l1: 0.221  cs: 0.6759999990463257  time: 4
+batch: 0  iter: 21000  loss: 490.966  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.962  loss_l1: 0.221  cs: 0.6759999990463257  time: 4
+batch: 0  iter: 22000  loss: 490.965  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.953  loss_l1: 0.221  cs: 0.6759999990463257  time: 4
+batch: 0  iter: 23000  loss: 490.965  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.96  loss_l1: 0.221  cs: 0.6759999990463257  time: 4
+batch: 0  iter: 24000  loss: 490.965  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.955  loss_l1: 0.221  cs: 0.6759999990463257  time: 4
+batch: 0  iter: 24999  loss: 490.965  loss_ne: -0.023  loss_decor: 92.064  loss_nv: 14.953  loss_l1: 0.221  cs: 0.6759999990463257  time: 4
+
+===Starting Feature Inversion on batch: 0 with batch_size: 24 and n_iter=25000===
+
+batch: 0  iter: 0  loss: 1.164  loss_fi: 0.943  loss_tv: 2.208  loss_gm: 0.0  psnr: 19.629  ssim: 0.017  lpips: 0.819  time: 13
+batch: 0  iter: 2000  loss: 0.097  loss_fi: 0.047  loss_tv: 0.499  loss_gm: 0.0  psnr: 21.383  ssim: 0.138  lpips: 0.756  time: 238
+batch: 0  iter: 4000  loss: 0.089  loss_fi: 0.043  loss_tv: 0.464  loss_gm: 0.0  psnr: 21.319  ssim: 0.149  lpips: 0.766  time: 238
+batch: 0  iter: 6000  loss: 0.083  loss_fi: 0.038  loss_tv: 0.441  loss_gm: 0.0  psnr: 21.415  ssim: 0.161  lpips: 0.749  time: 239
+batch: 0  iter: 8000  loss: 0.077  loss_fi: 0.037  loss_tv: 0.392  loss_gm: 0.0  psnr: 21.478  ssim: 0.176  lpips: 0.764  time: 238
+batch: 0  iter: 10000  loss: 0.07  loss_fi: 0.036  loss_tv: 0.344  loss_gm: 0.0  psnr: 21.629  ssim: 0.202  lpips: 0.761  time: 238
+batch: 0  iter: 12000  loss: 0.061  loss_fi: 0.033  loss_tv: 0.283  loss_gm: 0.0  psnr: 21.741  ssim: 0.228  lpips: 0.774  time: 236
+batch: 0  iter: 14000  loss: 0.055  loss_fi: 0.031  loss_tv: 0.239  loss_gm: 0.0  psnr: 22.005  ssim: 0.257  lpips: 0.735  time: 236
+batch: 0  iter: 16000  loss: 0.05  loss_fi: 0.031  loss_tv: 0.193  loss_gm: 0.0  psnr: 22.191  ssim: 0.279  lpips: 0.736  time: 236
+batch: 0  iter: 18000  loss: 0.042  loss_fi: 0.028  loss_tv: 0.138  loss_gm: 0.0  psnr: 22.359  ssim: 0.305  lpips: 0.739  time: 236
+batch: 0  iter: 20000  loss: 0.036  loss_fi: 0.027  loss_tv: 0.092  loss_gm: 0.0  psnr: 22.441  ssim: 0.339  lpips: 0.729  time: 236
+batch: 0  iter: 22000  loss: 0.033  loss_fi: 0.026  loss_tv: 0.07  loss_gm: 0.0  psnr: 22.512  ssim: 0.359  lpips: 0.723  time: 239
+batch: 0  iter: 24000  loss: 0.033  loss_fi: 0.026  loss_tv: 0.064  loss_gm: 0.0  psnr: 22.533  ssim: 0.365  lpips: 0.723  time: 238
+batch: 0  iter: 24999  loss: 0.033  loss_fi: 0.026  loss_tv: 0.064  loss_gm: 0.0  psnr: 22.534  ssim: 0.365  lpips: 0.723  time: 121
+
+Runtime: 3140.74 s

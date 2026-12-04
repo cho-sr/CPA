@@ -1,0 +1,15 @@
+usage: signed_combination_ica_runner.py [-h] {separate,invert,refine} ...
+
+Public-only CLI adapters for the isolated INT4 combination ICA method. The
+commands are intentionally separate: ``separate`` creates signed public
+features, ``invert`` calls the unchanged Direct FIA adapter, and ``refine``
+connects the new target to the unchanged actual-image signed-cell path. This
+module does not accept private truth or labels. No command is executed by the
+implementation handoff; the CLI below is for a future explicitly authorized
+research run.
+
+positional arguments:
+  {separate,invert,refine}
+
+options:
+  -h, --help            show this help message and exit

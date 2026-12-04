@@ -1,0 +1,27 @@
+{
+  "latest": {
+    "agg_consistency": "client_bin_sum",
+    "agg_cosine_to_center": -0.0011736013693735003,
+    "agg_max_abs_error_to_center": 0.00011594570969464257,
+    "agg_mean_abs_error_to_center": 3.550142935182521e-07,
+    "agg_mse_to_center": 2.404605594502618e-12,
+    "agg_rel_l2_to_center": 25.56412696838379,
+    "bin_satisfaction": 0.8759971261024475,
+    "edge_code_ratio": 3.892548230229591e-08,
+    "iter": 499,
+    "loss": 6.848702469142154e-05,
+    "loss_q": 2.125950240502994e-12,
+    "loss_tv": 0.6636108160018921,
+    "mean_bin_violation": 2.7873920771526173e-07,
+    "outside_bin_l2": 0.0018475642427802086,
+    "q_weight": 1000000.0,
+    "sampled_rows": 64.0,
+    "seconds_since_last_log": 38.391443490982056,
+    "seconds_total": 377.45147156715393,
+    "source_elements": 102760448.0,
+    "total_q_elements": 1605632.0,
+    "tv_weight": 0.0001,
+    "within_bin_elements": 1406529.0
+  },
+  "status": "running"
+}

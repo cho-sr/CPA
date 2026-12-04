@@ -1,0 +1,40 @@
+CPU cache audit complete: batch=0, n=16
+CPU cache audit complete: batch=1, n=16
+CPU cache audit complete: batch=2, n=16
+CPU cache audit complete: batch=3, n=16
+CPU cache audit complete: batch=4, n=16
+UIA_fp32_B16_batch0 iter=0 loss=1.142 loss_fi=0.921 loss_tv=2.207 time=3.9s
+UIA_fp32_B16_batch0 iter=4999 loss=0.03427 loss_fi=0.007465 loss_tv=0.268 time=383.0s
+UIA_fp32_B16_batch0 iter=9999 loss=0.02618 loss_fi=0.006309 loss_tv=0.1987 time=762.3s
+UIA_fp32_B16_batch0 iter=14999 loss=0.0169 loss_fi=0.004058 loss_tv=0.1284 time=1141.7s
+UIA_fp32_B16_batch0 iter=19999 loss=0.005848 loss_fi=0.001422 loss_tv=0.04427 time=1521.1s
+UIA_fp32_B16_batch0 iter=24999 loss=0.003788 loss_fi=0.001037 loss_tv=0.0275 time=1900.5s
+COMPLETE UIA fp32 batch=0: LPIPS=0.44967329, measured B_eff=16/16
+UIA_fp32_B16_batch1 iter=0 loss=1.133 loss_fi=0.9125 loss_tv=2.207 time=1.7s
+UIA_fp32_B16_batch1 iter=4999 loss=0.05177 loss_fi=0.0216 loss_tv=0.3017 time=384.2s
+UIA_fp32_B16_batch1 iter=9999 loss=0.04279 loss_fi=0.01919 loss_tv=0.236 time=779.2s
+UIA_fp32_B16_batch1 iter=14999 loss=0.03047 loss_fi=0.01569 loss_tv=0.1478 time=1159.8s
+UIA_fp32_B16_batch1 iter=19999 loss=0.01885 loss_fi=0.01312 loss_tv=0.05732 time=1540.8s
+UIA_fp32_B16_batch1 iter=24999 loss=0.01678 loss_fi=0.01251 loss_tv=0.04263 time=1919.5s
+COMPLETE UIA fp32 batch=1: LPIPS=0.47182111, measured B_eff=15/16
+UIA_fp32_B16_batch2 iter=0 loss=1.134 loss_fi=0.9135 loss_tv=2.207 time=1.8s
+UIA_fp32_B16_batch2 iter=4999 loss=0.03434 loss_fi=0.006957 loss_tv=0.2738 time=380.5s
+UIA_fp32_B16_batch2 iter=9999 loss=0.02452 loss_fi=0.005281 loss_tv=0.1924 time=759.9s
+UIA_fp32_B16_batch2 iter=14999 loss=0.01449 loss_fi=0.00356 loss_tv=0.1093 time=1139.1s
+UIA_fp32_B16_batch2 iter=19999 loss=0.005474 loss_fi=0.001271 loss_tv=0.04203 time=1518.2s
+UIA_fp32_B16_batch2 iter=24999 loss=0.003418 loss_fi=0.0008947 loss_tv=0.02524 time=1897.4s
+COMPLETE UIA fp32 batch=2: LPIPS=0.44613541, measured B_eff=16/16
+UIA_fp32_B16_batch3 iter=0 loss=1.137 loss_fi=0.9164 loss_tv=2.207 time=1.8s
+UIA_fp32_B16_batch3 iter=4999 loss=0.03931 loss_fi=0.01027 loss_tv=0.2904 time=380.8s
+UIA_fp32_B16_batch3 iter=9999 loss=0.0294 loss_fi=0.00757 loss_tv=0.2183 time=759.9s
+UIA_fp32_B16_batch3 iter=14999 loss=0.01575 loss_fi=0.003355 loss_tv=0.1239 time=1139.4s
+UIA_fp32_B16_batch3 iter=19999 loss=0.006627 loss_fi=0.002039 loss_tv=0.04588 time=1518.7s
+UIA_fp32_B16_batch3 iter=24999 loss=0.00385 loss_fi=0.001097 loss_tv=0.02753 time=1898.1s
+COMPLETE UIA fp32 batch=3: LPIPS=0.44545574, measured B_eff=16/16
+UIA_fp32_B16_batch4 iter=0 loss=1.13 loss_fi=0.9091 loss_tv=2.207 time=1.7s
+UIA_fp32_B16_batch4 iter=4999 loss=0.03814 loss_fi=0.009113 loss_tv=0.2902 time=380.8s
+UIA_fp32_B16_batch4 iter=9999 loss=0.02577 loss_fi=0.006668 loss_tv=0.191 time=760.1s
+UIA_fp32_B16_batch4 iter=14999 loss=0.01621 loss_fi=0.004622 loss_tv=0.1159 time=1139.5s
+UIA_fp32_B16_batch4 iter=19999 loss=0.006678 loss_fi=0.002587 loss_tv=0.04091 time=1518.8s
+UIA_fp32_B16_batch4 iter=24999 loss=0.004451 loss_fi=0.001755 loss_tv=0.02697 time=1897.9s
+COMPLETE UIA fp32 batch=4: LPIPS=0.45990076, measured B_eff=16/16

@@ -1,0 +1,20 @@
+{
+  "run_tag": "m7_uia_4bit_B16",
+  "worker_pid": 8748,
+  "state": "complete",
+  "started_at_utc": "2026-09-09T08:04:33.337886+00:00",
+  "command": [
+    "C:\\miniconda\\envs\\DLG\\python.exe",
+    "-u",
+    "-m",
+    "qacpa.run_m7_uia_4bit",
+    "--config",
+    "C:\\Users\\조상제\\Desktop\\CPA\\quantization_aware_cpa\\configs\\m7_uia_4bit_B16.json",
+    "--phase",
+    "run"
+  ],
+  "report_generator_sha256_at_launch": "9f38ae11d517562f272f2adcbcef5902b80d4a4ff72fe60ada43bbd441b41284",
+  "runner_pid": 15880,
+  "runner_exit_code": 0,
+  "completed_at_utc": "2026-09-09T10:48:05.628452+00:00"
+}

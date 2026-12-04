@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\run_paper_sparse_same16_r8.py", line 651, in <module>
+    main()
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\run_paper_sparse_same16_r8.py", line 639, in main
+    run_batch(cfg, manifest, int(batch), output, device)
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\run_paper_sparse_same16_r8.py", line 509, in run_batch
+    screens = [run_candidate(cfg=cfg, batch=0, candidate=candidate, packet=packet,
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\run_paper_sparse_same16_r8.py", line 509, in <listcomp>
+    screens = [run_candidate(cfg=cfg, batch=0, candidate=candidate, packet=packet,
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\run_paper_sparse_same16_r8.py", line 484, in run_candidate
+    return r8_adapter.run_candidate(cfg=cfg, batch=batch, candidate=candidate, packet=packet,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\run_paper_sparse_same80_r8.py", line 375, in run_candidate
+    return legacy.run_candidate(cfg=cfg, batch=batch, candidate=candidate, packet=packet,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\run_paper_sparse_same80.py", line 416, in run_candidate
+    fia = run_staged_fia(target_z=sources.abs().contiguous(), device=device,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\staged_fia.py", line 81, in run_staged_fia
+    output, cache_root, hashes = _experiment(output_dir, "fia", target_z, settings)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\upstream_naive.py", line 157, in _experiment
+    raise RuntimeError("Upstream cache must remain within its private output directory")
+RuntimeError: Upstream cache must remain within its private output directory

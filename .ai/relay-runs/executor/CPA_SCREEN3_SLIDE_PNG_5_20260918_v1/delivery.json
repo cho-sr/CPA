@@ -1,0 +1,23 @@
+{
+  "task_id": "CPA_SCREEN3_SLIDE_PNG_5_20260918",
+  "plan_version": 1,
+  "to": "01a0a799-f1ce-7b31-8c46-b4ddef40aeab",
+  "pid": 14236,
+  "started": "/Date(1789518279030)/",
+  "sha256": "2833f748ebfa0a367a9a250b28cc939537a38f7143c97f4b94c7c9d95a27da93",
+  "state": "QUEUED",
+  "time": "2026-09-18T07:10:53.717121+00:00",
+  "folder": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\relay-runs\\executor\\CPA_SCREEN3_SLIDE_PNG_5_20260918_v1",
+  "runtime": {
+    "model": "gpt-5.6-luna",
+    "reasoning_effort": "xhigh",
+    "queue_ready": true,
+    "evidence": "logs_2.sqlite row 6196223; exact state/rollout/explicit execution role and live PID/start"
+  },
+  "transport": "codex queue exact existing Luna; scoped model-aware dispatch matching prior Luna deliveries; no model/binding changes",
+  "role_instruction": "astra가 넘겨준 내용 코딩하면 돼 너",
+  "exit_code": 0,
+  "receipt": "Queued message 01a0b35a-9877-7bf0-ad8d-8de19921f6f3 for thread 01a0a799-f1ce-7b31-8c46-b4ddef40aeab.",
+  "error": "",
+  "finished_at": "2026-09-18T07:10:54.125493+00:00"
+}

@@ -1,0 +1,37 @@
+﻿{
+    "task_id":  "CPA_PAPER_SPARSE_SAME80_K503020_R20_20260921",
+    "callback_stage":  "paper_sparse_sweep_r8",
+    "callback_status_path":  ".ai/relay-runs/completions/CPA_PAPER_SPARSE_SAME80_K503020_R20_20260921/paper_sparse_sweep_r8/status.json",
+    "process":  {
+                    "wrapper_pid":  11696,
+                    "exit_code":  15,
+                    "stage_execution":  "quantization_aware_cpa/results/paper_sparse_same80_keep50_30_20_R8_20260921/stage_execution.json",
+                    "recorded_stage_status":  "SUPERSEDED",
+                    "current_stage":  "run_topk50",
+                    "superseded_by":  "CPA_PAPER_SPARSE_SAME16_R8_AMENDMENT_20260921",
+                    "superseded_by_plan_version":  3
+                },
+    "artifact_review":  {
+                            "prepare_topk50":  "COMPLETED",
+                            "prepare_topk30":  "COMPLETED",
+                            "prepare_topk20":  "COMPLETED",
+                            "migrate_topk50":  "COMPLETED",
+                            "migrate_topk30":  "COMPLETED",
+                            "migrate_topk20":  "COMPLETED",
+                            "run_topk50":  "SUPERSEDED_EXIT15",
+                            "run_topk30":  "NOT_STARTED",
+                            "run_topk20":  "NOT_STARTED",
+                            "combined_report":  "NOT_STARTED",
+                            "v2_selection_reused":  false,
+                            "completed_artifacts_preserved":  true
+                        },
+    "remaining_v2_work":  "NONE; the v2 same80 schedule is superseded and must not be resumed",
+    "active_replacement":  {
+                               "plan_version":  4,
+                               "amendment_id":  "CPA_PAPER_SPARSE_FRESH16_R8_AMENDMENT_20260921",
+                               "status":  "RUNNING",
+                               "handoff":  ".ai/EXECUTION_HANDOFF.md",
+                               "note":  "This callback review does not stop, poll, restart, or alter the active fresh16 worker."
+                           },
+    "reviewed_at_utc":  "2026-09-21T01:40:37.2658975Z"
+}

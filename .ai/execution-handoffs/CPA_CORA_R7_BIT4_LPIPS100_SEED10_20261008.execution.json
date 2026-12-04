@@ -1,0 +1,31 @@
+{
+  "task_id": "CPA_CORA_R7_BIT4_LPIPS100_SEED10_20261008",
+  "status": "COMPLETED",
+  "attempt": 2,
+  "finished_at_utc": "2026-10-08T14:53:25.313525+00:00",
+  "completed_stages": [
+    "candidates",
+    "trial_0",
+    "trial_1",
+    "trial_2",
+    "trial_3",
+    "trial_4",
+    "trial_5",
+    "trial_6",
+    "trial_7",
+    "trial_8",
+    "trial_9",
+    "finish"
+  ],
+  "output_directory": "C:\\Users\\조상제\\Desktop\\fedavg_cora_transfer_20261006\\fedavg_cora_transfer_20261006\\analysis_exports\\cora_round7_bit4_lpips100_seed10_20261008",
+  "candidate_unique_pairs": 4950,
+  "seed_unique_pairs": 45,
+  "candidate_median_lpips": 0.6481128334999084,
+  "seed_median_lpips": 0.6683094501495361,
+  "same_seed_environment_reproduction_mean_lpips": 0.6729429960250854,
+  "plots": [
+    "pairwise_heatmaps.png",
+    "candidate_vs_seed_distribution.png"
+  ],
+  "completion_notification": "one-time completion callback reviewed and reported"
+}

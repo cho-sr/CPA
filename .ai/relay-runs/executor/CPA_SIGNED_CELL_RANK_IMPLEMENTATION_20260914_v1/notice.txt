@@ -1,0 +1,13 @@
+[CPA user-approved Luna implementation handoff | CODEX_PLANNER -> existing CODEX_EXECUTOR]
+TASK_ID: CPA_SIGNED_CELL_RANK_IMPLEMENTATION_20260914
+PLAN_VERSION: 1
+Recipient thread: 01a09e4d-51f3-7121-84e2-03a7a9ac3039; PID: 18272
+Handoff: C:\Users\조상제\Desktop\CPA\.ai\EXECUTION_HANDOFF.md
+Snapshot SHA256: 122962474ac3ad8cd6558c21e32277a6bbb2e92c6b40e502f5cfda4ca8e41393
+Verified runtime: gpt-5.6-luna / xhigh; logs_2.sqlite row 5741830.
+The user explicitly asked the Planner to make the plan and have Luna implement it. This is NEW implementation authorization, not the previous completed read-only task. The exact user instruction and boundaries are recorded in the handoff. The current Luna selection supersedes historical Astra/high wording for THIS task only; do not change model/global roles or request approval already provided.
+Read AGENTS.md and required operating files, then the FULL handoff. Verify task/version/hash/runtime and READY/unclaimed state before claiming with your existing thread ID and marking RUNNING. Preserve the plan and fixed constraints.
+Implement the external signed rank-16/cell preprocessing, original CPA/FIA integration, separate label-free offline comparison, documentation and necessary SMALL CPU unit/mock integration tests. Original CPA/FIA/codec/baseline sources and existing results are protected. No real-observation matrix diagnostics/preprocessing, VGG training/reconstruction, full CPA/FIA runs, GPU experiments/tests, private real tensor loads or downloads are authorized in this task. Implement and document future research commands; do NOT execute them.
+Use the final cell-projected V as candidate input, keep M separate, record fixed-s code/cell consistency and scale as a metric only. Preserve identical CPA25k/FIA25k configurations and abs/order in the future comparison. No label inference/replay, new loss, MP, oracle selection, principal-angle-only no-op gate, or automatic extra experiments.
+Write actual implementation/test results to .ai/execution-results/CPA_SIGNED_CELL_RANK_IMPLEMENTATION_20260914/report.md and results.json with FULL_EXPERIMENT_NOT_RUN, then update only claim/status/result bookkeeping.
+No other AI/worker, polling or automatic monitoring. Send one authorized final completion/failure report to the existing Planner if its binding remains verified, then end your turn. Do not take the Planner RELAY turns. The earlier review is COMPLETED and archived; do not repeat it. QUEUED receipt alone is not a claim.

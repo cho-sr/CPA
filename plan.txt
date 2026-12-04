@@ -1,0 +1,10 @@
+4bit - quantization을 y_q = A_s + e_q 로 보고, e_q를 uniform noise로 근사한다. 
+e_q ~ u(-delta/2, delta/2) 그러면 기존 ICA 목적함수에 noise robustness를 넣을 수 있다. 
+예를 들어 FastICA 전에 여러번 작은 uniform noise를 더해서 dequantizatize, 각 샘플로 ICA 반복, recovered source를 평균/ 정렬 하는 방식
+
+fedavg int 4 quantization
+
+각 client 는 server에 보내기 전에 quantization, server에서 dequantization 후 집계 -> 이거에 대해 CPA 
+
+현 실험은 fedavg 시 quantization 만 진행 후 cpa
+논문에서는 feature extractor 고정 후 fc 에 대해서 만 변화

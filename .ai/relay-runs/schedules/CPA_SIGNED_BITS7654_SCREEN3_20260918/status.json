@@ -1,0 +1,37 @@
+{
+  "task_id": "CPA_SIGNED_BITS7654_SCREEN3_20260918",
+  "state": "NOTIFICATION_QUEUED",
+  "bits": [
+    7,
+    6,
+    5,
+    4
+  ],
+  "depends_on": "CPA_SIGNED_INT8_SCREEN3_REPAIR_CONTINUE_20260918",
+  "wait_pid": 9068,
+  "wait_started_ms": 1789663302825,
+  "plan": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\execution-handoffs\\CPA_SIGNED_BITS7654_SCREEN3_20260918_v1.md",
+  "plan_sha256": "f3f8c60e36f6fd1cece6d30acf6429a15ce0dc14a0ad5bac744f743f6d751612",
+  "script_sha256": "d497f7f9372b4b78ad93e6438b59d8beac5b5dc402c6b392b6ea73ae9376401c",
+  "registered_at": "2026-09-17T17:34:48.900390+00:00",
+  "executor": {
+    "thread": "01a0a799-f1ce-7b31-8c46-b4ddef40aeab",
+    "pid": 14236,
+    "started_ms": 1789518279030,
+    "model": "gpt-5.6-luna",
+    "effort": "xhigh",
+    "cwd": "\\\\?\\C:\\Users\\조상제\\Desktop\\CPA"
+  },
+  "model_calls_while_waiting": 0,
+  "activation_gate": "successful parent completion and report, verified by designated Executor",
+  "callback_pid": 12880,
+  "ready_at": "2026-09-17T17:34:48.964576+00:00",
+  "parent_exit_code": 1,
+  "parent_exited_at": "2026-09-17T17:45:00.765244+00:00",
+  "parent_recorded_status": "FAILED",
+  "queued_at": "2026-09-17T17:45:00.800456+00:00",
+  "queue_exit_code": 0,
+  "receipt": "Queued message 01a0b078-c970-70b2-a592-babec422b861 for thread 01a0a799-f1ce-7b31-8c46-b4ddef40aeab.",
+  "error": "",
+  "delivered_at": "2026-09-17T17:45:01.091625+00:00"
+}

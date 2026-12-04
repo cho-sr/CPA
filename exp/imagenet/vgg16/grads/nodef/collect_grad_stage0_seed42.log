@@ -1,0 +1,163 @@
+[stage0] collect ds=imagenet model=vgg16 batch_sizes=[8] n_batch=1 seed=42 scope=attack_layer
+
+Using Pretrained model for vgg16
+[stage0] model_type=conv attack_index=26 n_params=138357544
+[stage0] batch_size=8 -> exp\imagenet\vgg16\grads\nodef\8.pickle
+[stage0]   batch 1/1  |dW|_F=15.6925
+[stage0] wrote exp\imagenet\vgg16\grads\nodef\8.pickle (0.39 GB) in 13.5 s
+[stage0] done
+[stage0] collect ds=imagenet model=vgg16 batch_sizes=[8, 16, 32, 64, 128, 256] n_batch=10 seed=42 scope=attack_layer
+
+Using Pretrained model for vgg16
+[stage0] model_type=conv attack_index=26 n_params=138357544
+[stage0] batch_size=8 -> exp\imagenet\vgg16\grads\nodef\8.pickle
+[stage0]   batch 1/10  |dW|_F=15.6925
+[stage0]   batch 2/10  |dW|_F=14.6809
+[stage0]   batch 3/10  |dW|_F=13.1198
+[stage0]   batch 4/10  |dW|_F=12.767
+[stage0]   batch 5/10  |dW|_F=6.98079
+[stage0]   batch 6/10  |dW|_F=17.2648
+[stage0]   batch 7/10  |dW|_F=6.75978
+[stage0]   batch 8/10  |dW|_F=14.9963
+[stage0]   batch 9/10  |dW|_F=19.4624
+[stage0]   batch 10/10  |dW|_F=13.0321
+[stage0] wrote exp\imagenet\vgg16\grads\nodef\8.pickle (3.88 GB) in 35.5 s
+[stage0] batch_size=16 -> exp\imagenet\vgg16\grads\nodef\16.pickle
+[stage0]   batch 1/10  |dW|_F=7.52053
+[stage0]   batch 2/10  |dW|_F=8.08753
+[stage0]   batch 3/10  |dW|_F=11.4882
+[stage0]   batch 4/10  |dW|_F=7.73189
+[stage0]   batch 5/10  |dW|_F=9.71122
+[stage0]   batch 6/10  |dW|_F=10.1641
+[stage0]   batch 7/10  |dW|_F=14.281
+[stage0]   batch 8/10  |dW|_F=8.6934
+[stage0]   batch 9/10  |dW|_F=6.5778
+[stage0]   batch 10/10  |dW|_F=10.4277
+[stage0] wrote exp\imagenet\vgg16\grads\nodef\16.pickle (3.93 GB) in 29.1 s
+[stage0] batch_size=32 -> exp\imagenet\vgg16\grads\nodef\32.pickle
+[stage0]   batch 1/10  |dW|_F=6.81281
+[stage0]   batch 2/10  |dW|_F=7.70043
+[stage0]   batch 3/10  |dW|_F=5.60099
+[stage0]   batch 4/10  |dW|_F=4.94523
+[stage0]   batch 5/10  |dW|_F=6.82335
+[stage0]   batch 6/10  |dW|_F=6.05635
+[stage0]   batch 7/10  |dW|_F=9.1962
+[stage0]   batch 8/10  |dW|_F=6.06975
+[stage0]   batch 9/10  |dW|_F=6.20306
+[stage0]   batch 10/10  |dW|_F=4.81178
+[stage0] wrote exp\imagenet\vgg16\grads\nodef\32.pickle (4.04 GB) in 33.4 s
+[stage0] batch_size=64 -> exp\imagenet\vgg16\grads\nodef\64.pickle
+[stage0]   batch 1/10  |dW|_F=4.09872
+[stage0]   batch 2/10  |dW|_F=4.56831
+[stage0]   batch 3/10  |dW|_F=3.97873
+[stage0]   batch 4/10  |dW|_F=4.66784
+[stage0]   batch 5/10  |dW|_F=4.47683
+[stage0]   batch 6/10  |dW|_F=4.99784
+[stage0]   batch 7/10  |dW|_F=4.25158
+[stage0]   batch 8/10  |dW|_F=4.05463
+[stage0]   batch 9/10  |dW|_F=4.93002
+[stage0]   batch 10/10  |dW|_F=5.70581
+[stage0] wrote exp\imagenet\vgg16\grads\nodef\64.pickle (4.25 GB) in 46.9 s
+[stage0] batch_size=128 -> exp\imagenet\vgg16\grads\nodef\128.pickle
+[stage0]   batch 1/10  |dW|_F=3.42088
+[stage0]   batch 2/10  |dW|_F=3.10577
+[stage0]   batch 3/10  |dW|_F=3.22016
+[stage0]   batch 4/10  |dW|_F=3.35064
+[stage0]   batch 5/10  |dW|_F=3.50037
+[stage0]   batch 6/10  |dW|_F=3.15348
+[stage0]   batch 7/10  |dW|_F=2.87642
+[stage0]   batch 8/10  |dW|_F=3.46891
+[stage0]   batch 9/10  |dW|_F=3.03844
+[stage0]   batch 10/10  |dW|_F=3.38201
+[stage0] wrote exp\imagenet\vgg16\grads\nodef\128.pickle (4.67 GB) in 91.2 s
+[stage0] batch_size=256 -> exp\imagenet\vgg16\grads\nodef\256.pickle
+[stage0] collect ds=imagenet model=vgg16 batch_sizes=[8, 16, 32, 64, 128, 256] n_batch=10 seed=42 scope=attack_layer
+[stage0] tf32=False micro_batch=128 cudnn.deterministic=True
+
+Using Pretrained model for vgg16
+[stage0] model_type=conv attack_index=26 n_params=138357544
+[stage0] batch_size=8 -> exp\imagenet\vgg16\grads\nodef\8.pickle
+[stage0]   batch 1/10  |dW|_F=15.6997
+[stage0]   batch 2/10  |dW|_F=14.6957
+[stage0]   batch 3/10  |dW|_F=13.1207
+[stage0]   batch 4/10  |dW|_F=12.7636
+[stage0]   batch 5/10  |dW|_F=6.98126
+[stage0]   batch 6/10  |dW|_F=17.2638
+[stage0]   batch 7/10  |dW|_F=6.76292
+[stage0]   batch 8/10  |dW|_F=14.9904
+[stage0]   batch 9/10  |dW|_F=19.4639
+[stage0]   batch 10/10  |dW|_F=13.047
+[stage0] wrote exp\imagenet\vgg16\grads\nodef\8.pickle (3.88 GB) in 29.0 s
+[stage0] batch_size=16 -> exp\imagenet\vgg16\grads\nodef\16.pickle
+[stage0]   batch 1/10  |dW|_F=7.51608
+[stage0]   batch 2/10  |dW|_F=8.08717
+[stage0]   batch 3/10  |dW|_F=11.4959
+[stage0]   batch 4/10  |dW|_F=7.73327
+[stage0]   batch 5/10  |dW|_F=9.70991
+[stage0]   batch 6/10  |dW|_F=10.1644
+[stage0]   batch 7/10  |dW|_F=14.2758
+[stage0]   batch 8/10  |dW|_F=8.69483
+[stage0]   batch 9/10  |dW|_F=6.57618
+[stage0]   batch 10/10  |dW|_F=10.4274
+[stage0] wrote exp\imagenet\vgg16\grads\nodef\16.pickle (3.93 GB) in 32.6 s
+[stage0] batch_size=32 -> exp\imagenet\vgg16\grads\nodef\32.pickle
+[stage0]   batch 1/10  |dW|_F=6.81183
+[stage0]   batch 2/10  |dW|_F=7.69478
+[stage0]   batch 3/10  |dW|_F=5.60107
+[stage0]   batch 4/10  |dW|_F=4.94475
+[stage0]   batch 5/10  |dW|_F=6.82517
+[stage0]   batch 6/10  |dW|_F=6.05679
+[stage0]   batch 7/10  |dW|_F=9.19481
+[stage0]   batch 8/10  |dW|_F=6.07098
+[stage0]   batch 9/10  |dW|_F=6.20297
+[stage0]   batch 10/10  |dW|_F=4.81217
+[stage0] wrote exp\imagenet\vgg16\grads\nodef\32.pickle (4.04 GB) in 47.1 s
+[stage0] batch_size=64 -> exp\imagenet\vgg16\grads\nodef\64.pickle
+[stage0]   batch 1/10  |dW|_F=4.09945
+[stage0]   batch 2/10  |dW|_F=4.5689
+[stage0]   batch 3/10  |dW|_F=3.9786
+[stage0]   batch 4/10  |dW|_F=4.66721
+[stage0]   batch 5/10  |dW|_F=4.47778
+[stage0]   batch 6/10  |dW|_F=4.99787
+[stage0]   batch 7/10  |dW|_F=4.2541
+[stage0]   batch 8/10  |dW|_F=4.05639
+[stage0]   batch 9/10  |dW|_F=4.93104
+[stage0]   batch 10/10  |dW|_F=5.70504
+[stage0] wrote exp\imagenet\vgg16\grads\nodef\64.pickle (4.25 GB) in 62.6 s
+[stage0] batch_size=128 -> exp\imagenet\vgg16\grads\nodef\128.pickle
+[stage0]   batch 1/10  |dW|_F=3.42254
+[stage0]   batch 2/10  |dW|_F=3.1057
+[stage0]   batch 3/10  |dW|_F=3.22035
+[stage0]   batch 4/10  |dW|_F=3.3502
+[stage0]   batch 5/10  |dW|_F=3.49956
+[stage0]   batch 6/10  |dW|_F=3.15357
+[stage0]   batch 7/10  |dW|_F=2.87658
+[stage0]   batch 8/10  |dW|_F=3.46927
+[stage0]   batch 9/10  |dW|_F=3.03798
+[stage0]   batch 10/10  |dW|_F=3.381
+[stage0] wrote exp\imagenet\vgg16\grads\nodef\128.pickle (4.67 GB) in 123.6 s
+[stage0] batch_size=256 -> exp\imagenet\vgg16\grads\nodef\256.pickle
+[stage0] collect ds=imagenet model=vgg16 batch_sizes=[256] n_batch=10 seed=42 scope=attack_layer
+[stage0] tf32=False micro_batch=128 cudnn.deterministic=True
+
+Using Pretrained model for vgg16
+[stage0] model_type=conv attack_index=26 n_params=138357544
+[stage0] batch_size=256 -> exp\imagenet\vgg16\grads\nodef\256.pickle
+[stage0] collect ds=imagenet model=vgg16 batch_sizes=[256] n_batch=10 seed=42 scope=attack_layer
+[stage0] tf32=False micro_batch=64 cudnn.deterministic=True
+
+Using Pretrained model for vgg16
+[stage0] model_type=conv attack_index=26 n_params=138357544
+[stage0] batch_size=256 -> exp\imagenet\vgg16\grads\nodef\256.pickle
+[stage0]   batch 1/10  |dW|_F=2.27503
+[stage0]   batch 2/10  |dW|_F=2.3222
+[stage0]   batch 3/10  |dW|_F=2.26687
+[stage0]   batch 4/10  |dW|_F=2.21509
+[stage0]   batch 5/10  |dW|_F=2.34808
+[stage0]   batch 6/10  |dW|_F=2.13119
+[stage0]   batch 7/10  |dW|_F=2.04868
+[stage0]   batch 8/10  |dW|_F=2.37534
+[stage0]   batch 9/10  |dW|_F=2.44158
+[stage0]   batch 10/10  |dW|_F=1.98005
+[stage0] wrote exp\imagenet\vgg16\grads\nodef\256.pickle (5.50 GB) in 196.3 s
+[stage0] done

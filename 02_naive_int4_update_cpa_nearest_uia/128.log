@@ -1,0 +1,168 @@
+
+
+
+Wandb: None
+
+exp_path: ./exp/tiny_imagenet/vgg16/attack/cp_direct/nodef/02_naive_int4_update_cpa_nearest_uia
+
+Reading gradient data from /root/CPA/quantized_update_cpa/outputs/02_naive_int4_update_cpa_nearest/tiny_imagenet/vgg16/updates/128.pickle
+
+===Starting Cocktail Party Attack on batch: 0 with batch_size: 128 and n_iter=5000===
+
+batch: 0  iter: 0  loss: 108.136  loss_ne: 0.0  loss_decor: 17.245  loss_nv: 100.682  loss_l1: 0.73  cs: 0.2240000069141388  time: 45
+batch: 0  iter: 1000  loss: 100.698  loss_ne: 0.0  loss_decor: 17.625  loss_nv: 32.46  loss_l1: 0.613  cs: 0.6700000166893005  time: 5
+batch: 0  iter: 2000  loss: 100.42  loss_ne: 0.0  loss_decor: 17.619  loss_nv: 31.02  loss_l1: 0.602  cs: 0.7099999785423279  time: 5
+batch: 0  iter: 3000  loss: 100.382  loss_ne: 0.0  loss_decor: 17.618  loss_nv: 30.823  loss_l1: 0.6  cs: 0.7129999995231628  time: 5
+batch: 0  iter: 4000  loss: 100.363  loss_ne: 0.0  loss_decor: 17.617  loss_nv: 30.754  loss_l1: 0.599  cs: 0.7170000076293945  time: 5
+batch: 0  iter: 4999  loss: 100.357  loss_ne: 0.0  loss_decor: 17.617  loss_nv: 30.725  loss_l1: 0.598  cs: 0.7200000286102295  time: 7
+
+===Starting Feature Inversion on batch: 0 with batch_size: 128 and n_iter=5000===
+
+batch: 0  iter: 0  loss: 0.917  loss_fi: 0.695  loss_tv: 2.212  loss_gm: 0.0  psnr: 19.605  ssim: 0.018  lpips: 0.735  time: 7
+batch: 0  iter: 2000  loss: 0.125  loss_fi: 0.105  loss_tv: 0.203  loss_gm: 0.0  psnr: 22.312  ssim: 0.127  lpips: 0.639  time: 22
+batch: 0  iter: 4000  loss: 0.109  loss_fi: 0.098  loss_tv: 0.11  loss_gm: 0.0  psnr: 22.596  ssim: 0.15  lpips: 0.647  time: 26
+batch: 0  iter: 4999  loss: 0.109  loss_fi: 0.098  loss_tv: 0.107  loss_gm: 0.0  psnr: 22.607  ssim: 0.151  lpips: 0.646  time: 11
+
+===Starting Cocktail Party Attack on batch: 1 with batch_size: 128 and n_iter=5000===
+
+batch: 1  iter: 0  loss: 108.118  loss_ne: 0.0  loss_decor: 17.245  loss_nv: 100.67  loss_l1: 0.727  cs: 0.22699999809265137  time: 49
+batch: 1  iter: 1000  loss: 100.6  loss_ne: 0.0  loss_decor: 17.625  loss_nv: 32.293  loss_l1: 0.597  cs: 0.6790000200271606  time: 4
+batch: 1  iter: 2000  loss: 100.417  loss_ne: 0.0  loss_decor: 17.618  loss_nv: 31.488  loss_l1: 0.589  cs: 0.7049999833106995  time: 4
+batch: 1  iter: 3000  loss: 100.388  loss_ne: 0.0  loss_decor: 17.617  loss_nv: 31.396  loss_l1: 0.588  cs: 0.7089999914169312  time: 5
+batch: 1  iter: 4000  loss: 100.373  loss_ne: 0.0  loss_decor: 17.616  loss_nv: 31.338  loss_l1: 0.587  cs: 0.7149999737739563  time: 5
+batch: 1  iter: 4999  loss: 100.358  loss_ne: 0.0  loss_decor: 17.615  loss_nv: 31.293  loss_l1: 0.586  cs: 0.718999981880188  time: 4
+
+===Starting Feature Inversion on batch: 1 with batch_size: 128 and n_iter=5000===
+
+batch: 1  iter: 0  loss: 0.899  loss_fi: 0.678  loss_tv: 2.211  loss_gm: 0.0  psnr: 19.431  ssim: 0.013  lpips: 0.708  time: 4
+batch: 1  iter: 2000  loss: 0.104  loss_fi: 0.084  loss_tv: 0.198  loss_gm: 0.0  psnr: 22.407  ssim: 0.117  lpips: 0.608  time: 21
+batch: 1  iter: 4000  loss: 0.088  loss_fi: 0.078  loss_tv: 0.098  loss_gm: 0.0  psnr: 22.654  ssim: 0.144  lpips: 0.62  time: 20
+batch: 1  iter: 4999  loss: 0.087  loss_fi: 0.078  loss_tv: 0.095  loss_gm: 0.0  psnr: 22.659  ssim: 0.144  lpips: 0.62  time: 10
+
+===Starting Cocktail Party Attack on batch: 2 with batch_size: 128 and n_iter=5000===
+
+batch: 2  iter: 0  loss: 108.12  loss_ne: 0.0  loss_decor: 17.245  loss_nv: 101.309  loss_l1: 0.71  cs: 0.21799999475479126  time: 42
+batch: 2  iter: 1000  loss: 100.865  loss_ne: 0.0  loss_decor: 17.631  loss_nv: 35.081  loss_l1: 0.573  cs: 0.6169999837875366  time: 4
+batch: 2  iter: 2000  loss: 100.602  loss_ne: 0.0  loss_decor: 17.619  loss_nv: 33.975  loss_l1: 0.561  cs: 0.6539999842643738  time: 4
+batch: 2  iter: 3000  loss: 100.56  loss_ne: 0.0  loss_decor: 17.616  loss_nv: 33.84  loss_l1: 0.56  cs: 0.6639999747276306  time: 5
+batch: 2  iter: 4000  loss: 100.549  loss_ne: 0.0  loss_decor: 17.615  loss_nv: 33.788  loss_l1: 0.559  cs: 0.6650000214576721  time: 4
+batch: 2  iter: 4999  loss: 100.54  loss_ne: 0.0  loss_decor: 17.615  loss_nv: 33.732  loss_l1: 0.559  cs: 0.6679999828338623  time: 4
+
+===Starting Feature Inversion on batch: 2 with batch_size: 128 and n_iter=5000===
+
+batch: 2  iter: 0  loss: 0.934  loss_fi: 0.713  loss_tv: 2.209  loss_gm: 0.0  psnr: 19.558  ssim: 0.014  lpips: 0.69  time: 4
+batch: 2  iter: 2000  loss: 0.119  loss_fi: 0.098  loss_tv: 0.212  loss_gm: 0.0  psnr: 22.257  ssim: 0.11  lpips: 0.619  time: 20
+batch: 2  iter: 4000  loss: 0.1  loss_fi: 0.09  loss_tv: 0.107  loss_gm: 0.0  psnr: 22.618  ssim: 0.128  lpips: 0.631  time: 20
+batch: 2  iter: 4999  loss: 0.1  loss_fi: 0.09  loss_tv: 0.103  loss_gm: 0.0  psnr: 22.636  ssim: 0.129  lpips: 0.63  time: 10
+
+===Starting Cocktail Party Attack on batch: 3 with batch_size: 128 and n_iter=5000===
+
+batch: 3  iter: 0  loss: 108.179  loss_ne: 0.0  loss_decor: 17.245  loss_nv: 103.079  loss_l1: 0.676  cs: 0.19099999964237213  time: 55
+batch: 3  iter: 1000  loss: 101.1  loss_ne: 0.0  loss_decor: 17.625  loss_nv: 38.417  loss_l1: 0.538  cs: 0.5600000023841858  time: 5
+batch: 3  iter: 2000  loss: 100.831  loss_ne: 0.0  loss_decor: 17.617  loss_nv: 37.126  loss_l1: 0.527  cs: 0.5860000252723694  time: 4
+batch: 3  iter: 3000  loss: 100.769  loss_ne: 0.0  loss_decor: 17.613  loss_nv: 36.871  loss_l1: 0.525  cs: 0.5889999866485596  time: 5
+batch: 3  iter: 4000  loss: 100.743  loss_ne: 0.0  loss_decor: 17.612  loss_nv: 36.784  loss_l1: 0.523  cs: 0.5929999947547913  time: 6
+batch: 3  iter: 4999  loss: 100.736  loss_ne: 0.0  loss_decor: 17.612  loss_nv: 36.728  loss_l1: 0.523  cs: 0.5950000286102295  time: 4
+
+===Starting Feature Inversion on batch: 3 with batch_size: 128 and n_iter=5000===
+
+batch: 3  iter: 0  loss: 0.925  loss_fi: 0.704  loss_tv: 2.213  loss_gm: 0.0  psnr: 19.57  ssim: 0.017  lpips: 0.71  time: 3
+batch: 3  iter: 2000  loss: 0.148  loss_fi: 0.123  loss_tv: 0.255  loss_gm: 0.0  psnr: 21.985  ssim: 0.096  lpips: 0.673  time: 22
+batch: 3  iter: 4000  loss: 0.127  loss_fi: 0.113  loss_tv: 0.141  loss_gm: 0.0  psnr: 22.313  ssim: 0.117  lpips: 0.681  time: 29
+batch: 3  iter: 4999  loss: 0.126  loss_fi: 0.113  loss_tv: 0.136  loss_gm: 0.0  psnr: 22.327  ssim: 0.118  lpips: 0.681  time: 16
+
+===Starting Cocktail Party Attack on batch: 4 with batch_size: 128 and n_iter=5000===
+
+batch: 4  iter: 0  loss: 108.249  loss_ne: 0.0  loss_decor: 17.245  loss_nv: 103.141  loss_l1: 0.689  cs: 0.20000000298023224  time: 55
+batch: 4  iter: 1000  loss: 101.175  loss_ne: 0.0  loss_decor: 17.624  loss_nv: 38.199  loss_l1: 0.561  cs: 0.574999988079071  time: 5
+batch: 4  iter: 2000  loss: 100.86  loss_ne: 0.0  loss_decor: 17.616  loss_nv: 36.621  loss_l1: 0.547  cs: 0.5960000157356262  time: 5
+batch: 4  iter: 3000  loss: 100.8  loss_ne: 0.0  loss_decor: 17.614  loss_nv: 36.312  loss_l1: 0.545  cs: 0.6039999723434448  time: 9
+batch: 4  iter: 4000  loss: 100.778  loss_ne: 0.0  loss_decor: 17.612  loss_nv: 36.257  loss_l1: 0.544  cs: 0.6060000061988831  time: 7
+batch: 4  iter: 4999  loss: 100.773  loss_ne: 0.0  loss_decor: 17.611  loss_nv: 36.247  loss_l1: 0.544  cs: 0.6039999723434448  time: 5
+
+===Starting Feature Inversion on batch: 4 with batch_size: 128 and n_iter=5000===
+
+batch: 4  iter: 0  loss: 0.941  loss_fi: 0.72  loss_tv: 2.209  loss_gm: 0.0  psnr: 19.425  ssim: 0.013  lpips: 0.715  time: 4
+batch: 4  iter: 2000  loss: 0.147  loss_fi: 0.123  loss_tv: 0.242  loss_gm: 0.0  psnr: 21.895  ssim: 0.111  lpips: 0.67  time: 27
+batch: 4  iter: 4000  loss: 0.128  loss_fi: 0.114  loss_tv: 0.136  loss_gm: 0.0  psnr: 22.208  ssim: 0.133  lpips: 0.675  time: 28
+batch: 4  iter: 4999  loss: 0.127  loss_fi: 0.114  loss_tv: 0.131  loss_gm: 0.0  psnr: 22.223  ssim: 0.135  lpips: 0.674  time: 12
+
+===Starting Cocktail Party Attack on batch: 5 with batch_size: 128 and n_iter=5000===
+
+batch: 5  iter: 0  loss: 108.253  loss_ne: 0.0  loss_decor: 17.245  loss_nv: 102.105  loss_l1: 0.716  cs: 0.21400000154972076  time: 50
+batch: 5  iter: 1000  loss: 100.854  loss_ne: 0.0  loss_decor: 17.625  loss_nv: 34.871  loss_l1: 0.582  cs: 0.6230000257492065  time: 4
+batch: 5  iter: 2000  loss: 100.591  loss_ne: 0.0  loss_decor: 17.621  loss_nv: 33.44  loss_l1: 0.571  cs: 0.6570000052452087  time: 7
+batch: 5  iter: 3000  loss: 100.532  loss_ne: 0.0  loss_decor: 17.615  loss_nv: 33.332  loss_l1: 0.568  cs: 0.6679999828338623  time: 9
+batch: 5  iter: 4000  loss: 100.517  loss_ne: 0.0  loss_decor: 17.615  loss_nv: 33.255  loss_l1: 0.567  cs: 0.671999990940094  time: 5
+batch: 5  iter: 4999  loss: 100.505  loss_ne: 0.0  loss_decor: 17.614  loss_nv: 33.231  loss_l1: 0.566  cs: 0.671999990940094  time: 5
+
+===Starting Feature Inversion on batch: 5 with batch_size: 128 and n_iter=5000===
+
+batch: 5  iter: 0  loss: 0.912  loss_fi: 0.691  loss_tv: 2.21  loss_gm: 0.0  psnr: 19.01  ssim: 0.016  lpips: 0.73  time: 4
+batch: 5  iter: 2000  loss: 0.133  loss_fi: 0.111  loss_tv: 0.22  loss_gm: 0.0  psnr: 21.372  ssim: 0.11  lpips: 0.637  time: 28
+batch: 5  iter: 4000  loss: 0.115  loss_fi: 0.104  loss_tv: 0.118  loss_gm: 0.0  psnr: 21.58  ssim: 0.134  lpips: 0.648  time: 28
+batch: 5  iter: 4999  loss: 0.115  loss_fi: 0.103  loss_tv: 0.114  loss_gm: 0.0  psnr: 21.584  ssim: 0.135  lpips: 0.648  time: 13
+
+===Starting Cocktail Party Attack on batch: 6 with batch_size: 128 and n_iter=5000===
+
+batch: 6  iter: 0  loss: 108.105  loss_ne: 0.0  loss_decor: 17.245  loss_nv: 100.624  loss_l1: 0.725  cs: 0.21899999678134918  time: 50
+batch: 6  iter: 1000  loss: 100.838  loss_ne: 0.0  loss_decor: 17.627  loss_nv: 34.174  loss_l1: 0.595  cs: 0.6629999876022339  time: 8
+batch: 6  iter: 2000  loss: 100.559  loss_ne: 0.0  loss_decor: 17.623  loss_nv: 32.7  loss_l1: 0.582  cs: 0.6959999799728394  time: 7
+batch: 6  iter: 3000  loss: 100.503  loss_ne: 0.0  loss_decor: 17.621  loss_nv: 32.436  loss_l1: 0.579  cs: 0.703000009059906  time: 5
+batch: 6  iter: 4000  loss: 100.46  loss_ne: 0.0  loss_decor: 17.62  loss_nv: 32.222  loss_l1: 0.577  cs: 0.7080000042915344  time: 5
+batch: 6  iter: 4999  loss: 100.446  loss_ne: 0.0  loss_decor: 17.621  loss_nv: 32.143  loss_l1: 0.576  cs: 0.7089999914169312  time: 7
+
+===Starting Feature Inversion on batch: 6 with batch_size: 128 and n_iter=5000===
+
+batch: 6  iter: 0  loss: 0.945  loss_fi: 0.723  loss_tv: 2.214  loss_gm: 0.0  psnr: 18.716  ssim: 0.013  lpips: 0.74  time: 8
+batch: 6  iter: 2000  loss: 0.129  loss_fi: 0.108  loss_tv: 0.207  loss_gm: 0.0  psnr: 20.899  ssim: 0.13  lpips: 0.617  time: 27
+batch: 6  iter: 4000  loss: 0.111  loss_fi: 0.1  loss_tv: 0.109  loss_gm: 0.0  psnr: 21.069  ssim: 0.157  lpips: 0.625  time: 25
+batch: 6  iter: 4999  loss: 0.11  loss_fi: 0.1  loss_tv: 0.105  loss_gm: 0.0  psnr: 21.074  ssim: 0.158  lpips: 0.625  time: 16
+
+===Starting Cocktail Party Attack on batch: 7 with batch_size: 128 and n_iter=5000===
+
+batch: 7  iter: 0  loss: 108.266  loss_ne: 0.0  loss_decor: 17.245  loss_nv: 104.95  loss_l1: 0.645  cs: 0.18000000715255737  time: 52
+batch: 7  iter: 1000  loss: 101.216  loss_ne: 0.0  loss_decor: 17.614  loss_nv: 41.159  loss_l1: 0.502  cs: 0.4779999852180481  time: 5
+batch: 7  iter: 2000  loss: 100.958  loss_ne: 0.0  loss_decor: 17.604  loss_nv: 39.942  loss_l1: 0.493  cs: 0.49900001287460327  time: 5
+batch: 7  iter: 3000  loss: 100.897  loss_ne: 0.0  loss_decor: 17.601  loss_nv: 39.689  loss_l1: 0.49  cs: 0.5109999775886536  time: 9
+batch: 7  iter: 4000  loss: 100.869  loss_ne: 0.0  loss_decor: 17.601  loss_nv: 39.545  loss_l1: 0.489  cs: 0.5130000114440918  time: 7
+batch: 7  iter: 4999  loss: 100.851  loss_ne: 0.0  loss_decor: 17.599  loss_nv: 39.514  loss_l1: 0.488  cs: 0.515999972820282  time: 5
+
+===Starting Feature Inversion on batch: 7 with batch_size: 128 and n_iter=5000===
+
+batch: 7  iter: 0  loss: 0.944  loss_fi: 0.724  loss_tv: 2.207  loss_gm: 0.0  psnr: 19.745  ssim: 0.015  lpips: 0.71  time: 4
+batch: 7  iter: 2000  loss: 0.165  loss_fi: 0.138  loss_tv: 0.27  loss_gm: 0.0  psnr: 22.3  ssim: 0.088  lpips: 0.679  time: 27
+batch: 7  iter: 4000  loss: 0.143  loss_fi: 0.127  loss_tv: 0.16  loss_gm: 0.0  psnr: 22.758  ssim: 0.103  lpips: 0.688  time: 28
+batch: 7  iter: 4999  loss: 0.143  loss_fi: 0.127  loss_tv: 0.155  loss_gm: 0.0  psnr: 22.784  ssim: 0.104  lpips: 0.688  time: 11
+
+===Starting Cocktail Party Attack on batch: 8 with batch_size: 128 and n_iter=5000===
+
+batch: 8  iter: 0  loss: 108.325  loss_ne: 0.0  loss_decor: 17.245  loss_nv: 102.896  loss_l1: 0.71  cs: 0.20200000703334808  time: 52
+batch: 8  iter: 1000  loss: 101.167  loss_ne: 0.0  loss_decor: 17.627  loss_nv: 37.311  loss_l1: 0.579  cs: 0.6200000047683716  time: 5
+batch: 8  iter: 2000  loss: 100.92  loss_ne: 0.0  loss_decor: 17.622  loss_nv: 36.02  loss_l1: 0.568  cs: 0.6470000147819519  time: 5
+batch: 8  iter: 3000  loss: 100.871  loss_ne: 0.0  loss_decor: 17.621  loss_nv: 35.792  loss_l1: 0.566  cs: 0.6589999794960022  time: 5
+batch: 8  iter: 4000  loss: 100.852  loss_ne: 0.0  loss_decor: 17.62  loss_nv: 35.71  loss_l1: 0.565  cs: 0.6669999957084656  time: 5
+batch: 8  iter: 4999  loss: 100.838  loss_ne: 0.0  loss_decor: 17.62  loss_nv: 35.665  loss_l1: 0.564  cs: 0.6729999780654907  time: 4
+
+===Starting Feature Inversion on batch: 8 with batch_size: 128 and n_iter=5000===
+
+batch: 8  iter: 0  loss: 0.923  loss_fi: 0.702  loss_tv: 2.208  loss_gm: 0.0  psnr: 19.563  ssim: 0.016  lpips: 0.727  time: 4
+batch: 8  iter: 2000  loss: 0.122  loss_fi: 0.1  loss_tv: 0.217  loss_gm: 0.0  psnr: 22.295  ssim: 0.132  lpips: 0.632  time: 20
+batch: 8  iter: 4000  loss: 0.105  loss_fi: 0.094  loss_tv: 0.115  loss_gm: 0.0  psnr: 22.568  ssim: 0.167  lpips: 0.646  time: 21
+batch: 8  iter: 4999  loss: 0.105  loss_fi: 0.094  loss_tv: 0.111  loss_gm: 0.0  psnr: 22.577  ssim: 0.169  lpips: 0.646  time: 10
+
+===Starting Cocktail Party Attack on batch: 9 with batch_size: 128 and n_iter=5000===
+
+batch: 9  iter: 0  loss: 108.181  loss_ne: 0.0  loss_decor: 17.245  loss_nv: 101.019  loss_l1: 0.73  cs: 0.22599999606609344  time: 44
+batch: 9  iter: 1000  loss: 100.617  loss_ne: 0.0  loss_decor: 17.625  loss_nv: 32.541  loss_l1: 0.595  cs: 0.7110000252723694  time: 6
+batch: 9  iter: 2000  loss: 100.434  loss_ne: 0.0  loss_decor: 17.621  loss_nv: 31.63  loss_l1: 0.586  cs: 0.7400000095367432  time: 5
+batch: 9  iter: 3000  loss: 100.402  loss_ne: 0.0  loss_decor: 17.618  loss_nv: 31.526  loss_l1: 0.585  cs: 0.746999979019165  time: 5
+batch: 9  iter: 4000  loss: 100.393  loss_ne: 0.0  loss_decor: 17.618  loss_nv: 31.462  loss_l1: 0.585  cs: 0.7459999918937683  time: 6
+batch: 9  iter: 4999  loss: 100.389  loss_ne: 0.0  loss_decor: 17.619  loss_nv: 31.408  loss_l1: 0.585  cs: 0.7459999918937683  time: 8
+
+===Starting Feature Inversion on batch: 9 with batch_size: 128 and n_iter=5000===
+
+batch: 9  iter: 0  loss: 0.944  loss_fi: 0.723  loss_tv: 2.21  loss_gm: 0.0  psnr: 18.693  ssim: 0.014  lpips: 0.749  time: 5
+batch: 9  iter: 2000  loss: 0.134  loss_fi: 0.112  loss_tv: 0.218  loss_gm: 0.0  psnr: 20.868  ssim: 0.133  lpips: 0.62  time: 29
+batch: 9  iter: 4000  loss: 0.117  loss_fi: 0.106  loss_tv: 0.115  loss_gm: 0.0  psnr: 21.023  ssim: 0.166  lpips: 0.627  time: 24
+batch: 9  iter: 4999  loss: 0.117  loss_fi: 0.105  loss_tv: 0.112  loss_gm: 0.0  psnr: 21.025  ssim: 0.167  lpips: 0.627  time: 15

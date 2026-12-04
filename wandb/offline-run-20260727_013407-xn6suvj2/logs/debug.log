@@ -1,0 +1,9 @@
+2026-07-27 01:34:08,178 INFO    MainThread:8292 [wandb_setup.py:_flush():81] Current SDK version is 0.28.0
+2026-07-27 01:34:08,178 INFO    MainThread:8292 [wandb_setup.py:_flush():81] Configure stats pid to 8292
+2026-07-27 01:34:08,178 INFO    MainThread:8292 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-07-27 01:34:08,179 INFO    MainThread:8292 [wandb_init.py:setup_run_log_directory():725] Logging user logs to C:\Users\조상제\Desktop\CPA\wandb\offline-run-20260727_013407-xn6suvj2\logs\debug.log
+2026-07-27 01:34:08,180 INFO    MainThread:8292 [wandb_init.py:setup_run_log_directory():726] Logging internal logs to C:\Users\조상제\Desktop\CPA\wandb\offline-run-20260727_013407-xn6suvj2\logs\debug-internal.log
+2026-07-27 01:34:08,201 INFO    MainThread:8292 [wandb_init.py:init():768] calling init triggers
+2026-07-27 01:34:08,203 INFO    MainThread:8292 [wandb_init.py:init():773] wandb.init called with sweep_config: {}
+config: {'_wandb': {}}
+2026-07-27 01:34:08,203 INFO    MainThread:8292 [wandb_init.py:init():816] starting backend

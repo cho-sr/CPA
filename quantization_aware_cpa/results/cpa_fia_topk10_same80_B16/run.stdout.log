@@ -1,0 +1,65 @@
+upstream cpa iter=1/25000 loss=738.369 time=0.2s
+upstream cpa iter=5000/25000 loss=733.885 time=7.8s
+upstream cpa iter=10000/25000 loss=733.885 time=15.4s
+upstream cpa iter=15000/25000 loss=733.884 time=23.0s
+upstream cpa iter=20000/25000 loss=733.884 time=30.6s
+upstream cpa iter=25000/25000 loss=733.884 time=38.2s
+upstream fia iter=1/25000 loss=1.14532 time=2.0s
+upstream fia iter=5000/25000 loss=0.0894895 time=393.7s
+upstream fia iter=10000/25000 loss=0.0770405 time=785.1s
+upstream fia iter=15000/25000 loss=0.0625482 time=1176.8s
+upstream fia iter=20000/25000 loss=0.0487617 time=1568.5s
+upstream fia iter=25000/25000 loss=0.0463844 time=1960.9s
+COMPLETE batch=0: LPIPS=0.608501, cosine09=12/16
+upstream cpa iter=1/25000 loss=740.731 time=0.0s
+upstream cpa iter=5000/25000 loss=734.938 time=7.6s
+upstream cpa iter=10000/25000 loss=734.937 time=15.2s
+upstream cpa iter=15000/25000 loss=734.938 time=22.7s
+upstream cpa iter=20000/25000 loss=734.937 time=30.4s
+upstream cpa iter=25000/25000 loss=734.937 time=37.9s
+upstream fia iter=1/25000 loss=1.13074 time=0.1s
+upstream fia iter=5000/25000 loss=0.131567 time=386.6s
+upstream fia iter=10000/25000 loss=0.115685 time=773.2s
+upstream fia iter=15000/25000 loss=0.0971349 time=1158.3s
+upstream fia iter=20000/25000 loss=0.0818617 time=1539.4s
+upstream fia iter=25000/25000 loss=0.0785921 time=1920.7s
+COMPLETE batch=1: LPIPS=0.650881, cosine09=9/16
+upstream cpa iter=1/25000 loss=738.532 time=0.0s
+upstream cpa iter=5000/25000 loss=734.586 time=7.5s
+upstream cpa iter=10000/25000 loss=734.585 time=15.1s
+upstream cpa iter=15000/25000 loss=734.585 time=22.6s
+upstream cpa iter=20000/25000 loss=734.584 time=30.2s
+upstream cpa iter=25000/25000 loss=734.585 time=37.7s
+upstream fia iter=1/25000 loss=1.12842 time=0.1s
+upstream fia iter=5000/25000 loss=0.0828804 time=381.3s
+upstream fia iter=10000/25000 loss=0.0681649 time=762.6s
+upstream fia iter=15000/25000 loss=0.0566649 time=1144.0s
+upstream fia iter=20000/25000 loss=0.0423783 time=1525.4s
+upstream fia iter=25000/25000 loss=0.0399727 time=1906.9s
+COMPLETE batch=2: LPIPS=0.611197, cosine09=12/16
+upstream cpa iter=1/25000 loss=738.286 time=0.0s
+upstream cpa iter=5000/25000 loss=733.97 time=7.6s
+upstream cpa iter=10000/25000 loss=733.969 time=15.1s
+upstream cpa iter=15000/25000 loss=733.969 time=22.7s
+upstream cpa iter=20000/25000 loss=733.968 time=30.3s
+upstream cpa iter=25000/25000 loss=733.967 time=37.8s
+upstream fia iter=1/25000 loss=1.14391 time=0.1s
+upstream fia iter=5000/25000 loss=0.116681 time=386.7s
+upstream fia iter=10000/25000 loss=0.0990829 time=773.3s
+upstream fia iter=15000/25000 loss=0.0830321 time=1160.0s
+upstream fia iter=20000/25000 loss=0.0668208 time=1543.7s
+upstream fia iter=25000/25000 loss=0.0639043 time=1928.9s
+COMPLETE batch=3: LPIPS=0.638146, cosine09=10/16
+upstream cpa iter=1/25000 loss=738.475 time=0.0s
+upstream cpa iter=5000/25000 loss=734.137 time=7.9s
+upstream cpa iter=10000/25000 loss=734.139 time=15.8s
+upstream cpa iter=15000/25000 loss=734.137 time=23.6s
+upstream cpa iter=20000/25000 loss=734.137 time=31.2s
+upstream cpa iter=25000/25000 loss=734.136 time=38.9s
+upstream fia iter=1/25000 loss=1.13195 time=0.1s
+upstream fia iter=5000/25000 loss=0.119294 time=386.7s
+upstream fia iter=10000/25000 loss=0.103206 time=779.8s
+upstream fia iter=15000/25000 loss=0.0844424 time=1172.1s
+upstream fia iter=20000/25000 loss=0.0711265 time=1560.9s
+upstream fia iter=25000/25000 loss=0.0676713 time=1959.9s
+COMPLETE batch=4: LPIPS=0.652906, cosine09=9/16

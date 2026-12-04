@@ -1,0 +1,49 @@
+C:\Users\조상제\Desktop\CPA\official_cpa\src\gradient_inversion.py:116: UserWarning: Casting complex values to real discards the imaginary part (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\native\Copy.cpp:307.)
+  topk_indices = torch.topk(eig_vals.float().abs(), self.n_comp)[1]
+C:\miniconda\envs\DLG\Lib\site-packages\torch\autograd\graph.py:979: UserWarning: adaptive_avg_pool2d_backward_cuda does not have a deterministic implementation, but you set 'torch.use_deterministic_algorithms(True, warn_only=True)'. You can file an issue at https://github.com/pytorch/pytorch/issues to help us prioritize adding deterministic support for this operation. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:190.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\run_same80_bits_r100.py", line 1622, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\run_same80_bits_r100.py", line 1614, in main
+    result = run_public(config_path, cfg, public_root)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\run_same80_bits_r100.py", line 1410, in run_public
+    cells.append(_verify_cell(public_root, bits, batch, identity, device))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\run_same80_bits_r100.py", line 1333, in _verify_cell
+    naive = _run_naive(public_root, q, scale, bits=bits, batch=batch,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\run_same80_bits_r100.py", line 896, in _run_naive
+    score = _score_checkpoint(target_z, fia_out / "fia_checkpoint.pt", output=fia_out,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\run_same80_bits_r100.py", line 648, in _score_checkpoint
+    attack.set_attack_state(staged_fia._device_state(state["attack_state"], torch.device(device)))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'qacpa.staged_fia' has no attribute '_device_state'
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\run_same80_bits_r100.py", line 1967, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\run_same80_bits_r100.py", line 1959, in main
+    result = run_public(config_path, cfg, public_root)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\run_same80_bits_r100.py", line 1755, in run_public
+    cells.append(_verify_cell(public_root, bits, batch, identity, device))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\run_same80_bits_r100.py", line 1678, in _verify_cell
+    naive = _run_naive(public_root, q, scale, bits=bits, batch=batch,
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\run_same80_bits_r100.py", line 1208, in _run_naive
+    "checkpoint_25000_recovery_attestation_sha256": final_attestation["attestation_sha256"],
+                                                    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'attestation_sha256'
+C:\Users\조상제\Desktop\CPA\official_cpa\src\gradient_inversion.py:116: UserWarning: Casting complex values to real discards the imaginary part (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\native\Copy.cpp:307.)
+  topk_indices = torch.topk(eig_vals.float().abs(), self.n_comp)[1]
+C:\miniconda\envs\DLG\Lib\site-packages\torch\autograd\graph.py:979: UserWarning: adaptive_avg_pool2d_backward_cuda does not have a deterministic implementation, but you set 'torch.use_deterministic_algorithms(True, warn_only=True)'. You can file an issue at https://github.com/pytorch/pytorch/issues to help us prioritize adding deterministic support for this operation. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:190.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass

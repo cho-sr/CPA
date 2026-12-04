@@ -1,0 +1,22 @@
+{
+  "task_id": "CPA_SIGNED_INT4_ROWWISE_COMBINATION_SCREEN3_FIA_20260919",
+  "plan_sha256": "5b8917927cc7520da4d31226d7113c9e37fe2258a205925bd948983835e38a59",
+  "reference_pins": [
+    {
+      "path": ".ai/execution-handoffs/CPA_SIGNED_INT8_RANDOMIZED8_SCREEN3_FIA_20260917_v1.md",
+      "sha256": "7a9b09314f77458e1526cd318d99bef427633567f042cac975c5dfea341b5c4b"
+    },
+    {
+      "path": ".ai/execution-handoffs/CPA_SIGNED_BITS7654_SCREEN3_20260918_v1.md",
+      "sha256": "f3f8c60e36f6fd1cece6d30acf6429a15ce0dc14a0ad5bac744f743f6d751612"
+    },
+    {
+      "path": "quantization_aware_cpa/results/signed_int4_randomized8_screen3_fia_B16_T10_20260918_sweep/observation/manifest.json",
+      "sha256": "e1519866632bce490c687420ce6f7f61afd9fb05cbe1fc25ff63c8fa51788fa9"
+    }
+  ],
+  "previous_completed_handoff_sha256": "23bf73ff906c0b86eb26f8febacabd9dfe50b12f114ca4f2510792cb79a885f4",
+  "research_calls": 0,
+  "active_handoff_modified": false,
+  "shared_sources_modified": false
+}

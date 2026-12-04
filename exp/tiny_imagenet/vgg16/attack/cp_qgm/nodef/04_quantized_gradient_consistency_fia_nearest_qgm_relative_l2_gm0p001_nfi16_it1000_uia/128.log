@@ -1,0 +1,23 @@
+
+
+
+Wandb: None
+
+exp_path: ./exp/tiny_imagenet/vgg16/attack/cp_qgm/nodef/04_quantized_gradient_consistency_fia_nearest_qgm_relative_l2_gm0p001_nfi16_it1000_uia
+
+Reading gradient data from /root/CPA/quantized_update_cpa/outputs/04_quantized_gradient_consistency_fia_nearest_qgm_relative_l2_gm0p001_nfi16_it1000/tiny_imagenet/vgg16/updates/128.pickle
+
+===Starting Cocktail Party Attack on batch: 0 with batch_size: 128 and n_iter=5000===
+
+batch: 0  iter: 0  loss: 108.216  loss_ne: 0.0  loss_decor: 17.245  loss_nv: 101.805  loss_l1: 0.717  cs: 0.21400000154972076  time: 32
+batch: 0  iter: 1000  loss: 100.892  loss_ne: 0.0  loss_decor: 17.63  loss_nv: 34.622  loss_l1: 0.591  cs: 0.6340000033378601  time: 2
+batch: 0  iter: 2000  loss: 100.631  loss_ne: 0.0  loss_decor: 17.621  loss_nv: 33.434  loss_l1: 0.578  cs: 0.6759999990463257  time: 2
+batch: 0  iter: 3000  loss: 100.585  loss_ne: 0.0  loss_decor: 17.617  loss_nv: 33.343  loss_l1: 0.576  cs: 0.6769999861717224  time: 2
+batch: 0  iter: 4000  loss: 100.572  loss_ne: 0.0  loss_decor: 17.618  loss_nv: 33.234  loss_l1: 0.575  cs: 0.6769999861717224  time: 2
+batch: 0  iter: 4999  loss: 100.564  loss_ne: 0.0  loss_decor: 17.618  loss_nv: 33.186  loss_l1: 0.575  cs: 0.6759999990463257  time: 2
+
+===Starting Feature Inversion on batch: 0 with batch_size: 128 and n_iter=1000===
+
+batch: 0  iter: 0  loss: 1.383  loss_fi: 0.714  loss_tv: 2.212  loss_gm: 448.56  psnr: 8.934  ssim: 0.018  lpips: 0.762  time: 4
+batch: 0  iter: 500  loss: 0.939  loss_fi: 0.612  loss_tv: 2.154  loss_gm: 111.455  psnr: 8.763  ssim: 0.02  lpips: 0.755  time: 30
+batch: 0  iter: 999  loss: 0.851  loss_fi: 0.581  loss_tv: 2.09  loss_gm: 61.211  psnr: 8.856  ssim: 0.021  lpips: 0.751  time: 30

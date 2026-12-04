@@ -1,0 +1,23 @@
+{
+  "task_id": "CPA_SIGNED_COMBINATION_ICA_REVIEW_20260917",
+  "plan_version": 1,
+  "to": "01a0a799-f1ce-7b31-8c46-b4ddef40aeab",
+  "pid": 14236,
+  "started": "/Date(1789518279030)/",
+  "sha256": "af438cf9a3aba0c46f7a1755d2aafedf921481536c3a0f777fa92b1643ba58c7",
+  "state": "QUEUED",
+  "time": "2026-09-16T16:43:13.797603+00:00",
+  "folder": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\relay-runs\\executor\\CPA_SIGNED_COMBINATION_ICA_REVIEW_20260917_v1",
+  "runtime": {
+    "model": "gpt-5.6-luna",
+    "reasoning_effort": "xhigh",
+    "queue_ready": true,
+    "evidence": "logs_2.sqlite row 6072873; exact state/rollout/explicit execution role and live PID/start"
+  },
+  "transport": "codex queue exact existing Luna; scoped model-aware dispatch matching prior Luna deliveries; no model/binding changes",
+  "role_instruction": "astra가 넘겨준 내용 코딩하면 돼 너",
+  "exit_code": 0,
+  "receipt": "Queued message 01a0ab19-dfc6-75a0-ac15-4366c803212a for thread 01a0a799-f1ce-7b31-8c46-b4ddef40aeab.",
+  "error": "",
+  "finished_at": "2026-09-16T16:43:14.809714+00:00"
+}

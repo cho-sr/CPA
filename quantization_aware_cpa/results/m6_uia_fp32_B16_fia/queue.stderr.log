@@ -1,0 +1,8 @@
+C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\scripts\queue_m6_uia_after_m7.ps1 : UIA fp32 runner failed (exit cod
+e ); inspect run.stderr.log. No later experiment will run.
+위치 C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\scripts\queue_m6_uia_after_m7.ps1:166 문자:5
++     Write-Error $_
++     ~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,queue_m6_uia_after_m7.ps1
+ 

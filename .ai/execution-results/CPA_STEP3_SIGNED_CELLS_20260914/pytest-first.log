@@ -1,0 +1,11 @@
+Command: & C:/miniconda/envs/DLG/python.exe -B -m pytest -q quantized_update_cpa/tests/test_cell_utils.py -o cache_dir=.ai/execution-results/CPA_STEP3_SIGNED_CELLS_20260914/pytest-cache --junitxml=.ai/execution-results/CPA_STEP3_SIGNED_CELLS_20260914/pytest-first.xml
+Exit status: 1
+Result: 1 failed, 78 passed in 1.60s
+Failed: test_scale_rounding_cap_counterexample_to_naive_7s
+Assertion: fixture must expose the naive 7*s cap failure
+The four initially specified bit-pattern fixtures did not exhibit 7*s < max_abs.
+All containment, projection, code, dequantization, tie, zero, and reference equality tests passed.
+Follow-up: inspected 32 adjacent FP32 values at 1.0 (no witness), then 32 at 1.75.
+Concrete witness bits 0x3fe00006: max_abs=1.7500007152557373,
+scale=0.25000008940696716, FP32(7*scale)=1.7500005960464478.
+Replaced the ineffective witness fixture without changing assertion/tolerance.

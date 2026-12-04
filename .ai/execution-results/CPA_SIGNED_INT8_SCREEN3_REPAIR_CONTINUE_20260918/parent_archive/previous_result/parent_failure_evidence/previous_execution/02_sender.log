@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\signed_int8_observation.py", line 304, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\signed_int8_observation.py", line 295, in main
+    result = collect(**vars(args))
+             ^^^^^^^^^^^^^^^^^^^^^
+TypeError: collect() got an unexpected keyword argument 'command'

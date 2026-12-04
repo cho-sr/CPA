@@ -1,0 +1,8 @@
+Command argv: ["C:\\miniconda\\envs\\DLG\\python.exe", "-B", "-m", "pytest", "-q", "quantization_aware_cpa/tests/test_signed_baseline.py", "quantization_aware_cpa/tests/test_full_update_evaluation.py", "quantized_update_cpa/tests/test_cell_utils.py", "-o", "cache_dir=C:\\Users\\\uc870\uc0c1\uc81c\\Desktop\\CPA\\.ai\\execution-results\\CPA_SIGNED_BASELINE_B16_T10_20260914\\pytest-cache", "--basetemp=C:\\Users\\\uc870\uc0c1\uc81c\\Desktop\\CPA\\.ai\\execution-results\\CPA_SIGNED_BASELINE_B16_T10_20260914\\pytest-tmp", "--junitxml=C:\\Users\\\uc870\uc0c1\uc81c\\Desktop\\CPA\\.ai\\execution-results\\CPA_SIGNED_BASELINE_B16_T10_20260914\\pytest.xml"]
+........................................................................ [ 45%]
+........................................................................ [ 91%]
+..............                                                           [100%]
+158 passed in 6.89s
+
+EXIT_STATUS: 0
+WALL_SECONDS: 8.198369799996726

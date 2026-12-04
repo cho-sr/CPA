@@ -1,0 +1,28 @@
+You are a delivery courier only, not a project expert. Use ListAgents to verify the existing interactive session named cpa-74, session c67f05f9-e874-4288-a574-b58c434b3f7f, PID 25288. Use SendMessage exactly once to that exact session, with the message below copied verbatim. Do not solve the task or generate a review. Do not read/edit files, run commands, spawn agents, or change permissions. If delivery is held or refused, report it and stop without retrying. After the tool receipt, report the delivery state and exit without waiting for a reply.
+
+[CPA USER WORK-MODE UPDATE | 2026-09-14 | PROPOSAL_ONLY]
+The user has just explicitly restricted BOTH existing CLI sessions to analysis, discussion, and proposals only. This is a user-requested scope restriction relayed by the coordinating Codex, not authorization for execution. Read .ai/WORK_MODE.md and the updated .ai/PROTOCOL.md now. Do not start or continue research code changes, tests, data generation, training, reconstruction, benchmarks, CPU/GPU experiments or scheduled follow-ups. Stop your own ongoing research execution safely if any and propagate this restriction to any workers you already started. Preserve all existing code/results; do not revert or delete them. Older experiment requests are superseded for future work. You may read existing code/results, discuss with the peer, and present proposals. Consensus never starts an experiment. A later explicit user execution request authorizes only its stated scope. For THIS notification, acknowledge visibly in your own CLI using PROPOSAL_ONLY_ACK_CODEX or PROPOSAL_ONLY_ACK_CLAUDE as appropriate, and briefly say whether any running research execution was stopped or none was active. Do not append a research relay turn, send a reply to the courier, or start a new peer loop solely for this notice.
+
+Recorded user instruction and operating rule:
+# 현재 작업 모드: 제안 전용 (PROPOSAL_ONLY)
+
+사용자 지시 — 2026-09-14 (Asia/Seoul):
+> 현재 돌아가는 claude 와 codex는 생각 만하고 실험까지 돌리지 말고 내게 제안만 해줬으면 좋겠는데
+
+이 지시는 두 CLI와 그들이 맡긴 작업에 즉시 적용된다. 과거의 구현·실험 진행 지시나
+RELAY의 실행 계획을 근거로 새 실행을 계속하지 않는다. 과거 결과와 고정 연구 조건은 보존한다.
+
+- 허용: 기존 코드·문서·완료된 로그/결과를 읽기, 근거 확인, 수학적·논리적 검토,
+  Claude ↔ Codex 의견 교환, 협업 기록 갱신, 사용자에게 제안서 제시.
+- 지금 수행하지 않는 일: 연구 코드/실험 설정 구현·수정, 테스트 실행, 데이터/관측 생성,
+  학습, 이미지 복원, CPU/GPU 실험, 벤치마크, 반복 수 증가, 추가 실험 예약/자동 재시작.
+  '작은 확인', '파일럿', '검증'이라는 이름으로 연구 실행을 시작하지 않는다.
+- 현재 자신이 시작한 연구 실행이나 구현 작업이 남아 있으면 안전하게 중단하고,
+  맡겨 둔 작업에도 이 모드를 알린다. 기존 파일·결과를 삭제하거나 되돌리지 않는다.
+- 합의(ACCEPT/CONSENSUS), NEEDS_TEST, 결정적 실험 설계는 실행 허가가 아니다.
+  제안에는 근거, 예상 효과, 한계, 필요한 실험과 비용을 적고 사용자에게 제시한 뒤 멈춘다.
+- 사용자가 이후 특정 구현이나 실험의 실행을 명시적으로 요청하면 그 요청 범위만 수행한다.
+  실행을 요청하지 않은 일반적인 동의나 논의 재개로 이 모드 전체를 해제하지 않는다.
+- 이 모드의 유지, 상태 확인, 메시지 전달에 필요한 협업 도구 사용은 허용한다.
+
+이것은 협업 행동 규칙이다. 운영체제의 실행 권한이나 CLI의 권한 설정을 변경하는 파일은 아니다.

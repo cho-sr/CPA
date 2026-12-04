@@ -1,0 +1,213 @@
+{
+  "status": "COMPLETE",
+  "created_at_utc": "2026-09-21T07:25:58.349887+00:00",
+  "metric_direction": {
+    "lpips": "lower_is_better",
+    "psnr": "higher_is_better",
+    "ssim": "higher_is_better"
+  },
+  "mean_definition": "arithmetic mean over per-image Hungarian-matched evaluation records",
+  "conditions": {
+    "bits8": {
+      "complete": true,
+      "batches": [
+        0,
+        1,
+        2
+      ],
+      "n_images": 24,
+      "mean": {
+        "naive": {
+          "lpips": 0.561397485435009,
+          "psnr": 11.488824687817015,
+          "ssim": 0.16619800723856315
+        },
+        "random_R8": {
+          "lpips": 0.5528866921861967,
+          "psnr": 11.700393620323661,
+          "ssim": 0.16728795586580722
+        }
+      }
+    },
+    "bits7": {
+      "complete": true,
+      "batches": [
+        0,
+        1,
+        2
+      ],
+      "n_images": 24,
+      "mean": {
+        "naive": {
+          "lpips": 0.605056919157505,
+          "psnr": 11.06985922106398,
+          "ssim": 0.133699096593773
+        },
+        "random_R8": {
+          "lpips": 0.5848317841688792,
+          "psnr": 11.331709566867465,
+          "ssim": 0.15383559240338704
+        }
+      }
+    },
+    "bits6": {
+      "complete": true,
+      "batches": [
+        0,
+        1,
+        2
+      ],
+      "n_images": 24,
+      "mean": {
+        "naive": {
+          "lpips": 0.6854438756903013,
+          "psnr": 10.216061149781039,
+          "ssim": 0.062065199948847294
+        },
+        "random_R8": {
+          "lpips": 0.6732784186800321,
+          "psnr": 10.442470410371174,
+          "ssim": 0.07967304995205875
+        }
+      }
+    },
+    "bits5": {
+      "complete": true,
+      "batches": [
+        0,
+        1,
+        2
+      ],
+      "n_images": 24,
+      "mean": {
+        "naive": {
+          "lpips": 0.7055441215634346,
+          "psnr": 10.653902766423244,
+          "ssim": 0.060637571451176576
+        },
+        "random_R8": {
+          "lpips": 0.6814254224300385,
+          "psnr": 10.621507622286563,
+          "ssim": 0.0608296685628981
+        }
+      }
+    },
+    "bits4": {
+      "complete": true,
+      "batches": [
+        0,
+        1,
+        2
+      ],
+      "n_images": 24,
+      "mean": {
+        "naive": {
+          "lpips": 0.7309142823020617,
+          "psnr": 11.268316822121376,
+          "ssim": 0.07459592773617867
+        },
+        "random_R8": {
+          "lpips": 0.6835203021764755,
+          "psnr": 10.69987826259416,
+          "ssim": 0.05692960331119442
+        }
+      }
+    },
+    "topk50": {
+      "complete": true,
+      "batches": [
+        0,
+        1,
+        2
+      ],
+      "n_images": 24,
+      "mean": {
+        "naive": {
+          "lpips": 0.4883746135359009,
+          "psnr": 13.698638923739871,
+          "ssim": 0.2645631869478772
+        },
+        "random_R8": {
+          "lpips": 0.4883746135359009,
+          "psnr": 13.698638923739871,
+          "ssim": 0.2645631869478772
+        }
+      }
+    },
+    "topk30": {
+      "complete": true,
+      "batches": [
+        0,
+        1,
+        2
+      ],
+      "n_images": 24,
+      "mean": {
+        "naive": {
+          "lpips": 0.5095302291835347,
+          "psnr": 13.452279698801043,
+          "ssim": 0.24799171788617969
+        },
+        "random_R8": {
+          "lpips": 0.48877959325909615,
+          "psnr": 13.469472005480801,
+          "ssim": 0.2570219121625996
+        }
+      }
+    },
+    "topk20": {
+      "complete": true,
+      "batches": [
+        0,
+        1,
+        2
+      ],
+      "n_images": 24,
+      "mean": {
+        "naive": {
+          "lpips": 0.5096587048222622,
+          "psnr": 13.207918423174943,
+          "ssim": 0.2517276783861841
+        },
+        "random_R8": {
+          "lpips": 0.5223977205653986,
+          "psnr": 13.104137114552161,
+          "ssim": 0.2516564125738417
+        }
+      }
+    },
+    "topk10": {
+      "complete": true,
+      "batches": [
+        0,
+        1,
+        2
+      ],
+      "n_images": 24,
+      "mean": {
+        "naive": {
+          "lpips": 0.5696236292521158,
+          "psnr": 11.292925898614039,
+          "ssim": 0.16369834189148
+        },
+        "random_R8": {
+          "lpips": 0.5610430433104435,
+          "psnr": 11.637332487868134,
+          "ssim": 0.16599853965453804
+        }
+      }
+    }
+  },
+  "overall_mean_across_all_completed_images": {
+    "naive": {
+      "lpips": 0.5961715401046805,
+      "psnr": 11.816525287948503,
+      "ssim": 0.15835296978669552
+    },
+    "random_R8": {
+      "lpips": 0.5818375100347178,
+      "psnr": 11.856171112675998,
+      "ssim": 0.16197732460380024
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "state": "QUEUED",
+  "amendment_id": "CPA_SAME80_SCORE_REPAIR_20260926",
+  "created_at": "2026-09-26T12:35:56.311532+00:00",
+  "runtime": {
+    "model": "gpt-6-luna",
+    "reasoning_effort": "xhigh",
+    "evidence": "logs_2.sqlite row 6825558",
+    "checked_at": "2026-09-26T12:35:56.309843+00:00",
+    "queue_ready": true,
+    "runtime_process": {
+      "pid": 2588,
+      "started": "/Date(1790411104928)/"
+    },
+    "session_originator": "codex-tui",
+    "stored_source": "vscode"
+  },
+  "sha256": "56fb37ce5f3bc06dc646782880b177ecd213bb49d1d75dedc87c9df258a738e5",
+  "exit_code": 0,
+  "finished_at": "2026-09-26T12:35:56.644977+00:00",
+  "receipt": {
+    "to": "executor",
+    "peer": "01a0dcd1-66a4-7b52-a6c7-0e9d0a5c096e",
+    "receipt": {
+      "queued": true,
+      "receipt": "Queued message 01a0ddb7-0e56-7802-af3f-7202a79cc4bd for thread 01a0dcd1-66a4-7b52-a6c7-0e9d0a5c096e."
+    },
+    "folder": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\relay-runs\\direct\\36b5508f-ca53-4344-bd88-5a65c155f61f"
+  }
+}

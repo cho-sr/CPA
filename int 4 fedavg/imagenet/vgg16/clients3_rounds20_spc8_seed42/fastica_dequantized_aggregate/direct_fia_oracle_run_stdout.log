@@ -1,0 +1,8 @@
+[2026-07-27  6:52:35.21] Starting Direct FIA from FastICA embeddings 
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+iter 00000 | loss 1.137297 | loss_fi 0.916541 | loss_tv 2.207563 | total 1.9s
+iter 00500 | loss 0.127423 | loss_fi 0.067707 | loss_tv 0.597160 | total 63.8s
+[2026-07-27  6:54:40.81] Finished with exit code -1 

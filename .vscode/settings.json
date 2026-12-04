@@ -1,24 +1,46 @@
 {
-  "files.watcherExclude": {
-    "**/.git/objects/**": true,
-    "**/.git/subtree-cache/**": true,
-    "**/datasets/**": true,
-    "**/exp/**": true,
-    "**/quantized_update_cpa/outputs/**": true,
-    "**/fedavg_fp32/outputs*/**": true,
-    "**/__pycache__/**": true,
-    "**/*.pkl": true,
-    "**/*.pickle": true,
-    "**/*.pt": true
+  "terminal.integrated.defaultProfile.windows": "Anaconda Prompt",
+  "terminal.integrated.profiles.windows": {
+    "Anaconda Prompt": {
+      "path": "C:\\Windows\\System32\\cmd.exe",
+      "args": [
+        "/K",
+        "call C:\\miniconda\\condabin\\activate.bat"
+      ],
+      "icon": "terminal-cmd"
+    }
   },
-  "search.exclude": {
-    "**/datasets/**": true,
-    "**/exp/**": true,
-    "**/quantized_update_cpa/outputs/**": true,
-    "**/fedavg_fp32/outputs*/**": true,
-    "**/__pycache__/**": true,
-    "**/*.pkl": true,
-    "**/*.pickle": true,
-    "**/*.pt": true
-  }
+  "python.defaultInterpreterPath": "C:\\miniconda\\python.exe",
+  "terminal.integrated.env.windows": {
+    "TEMP": "C:\\miniconda\\tmp",
+    "TMP": "C:\\miniconda\\tmp"
+  },
+  "latex-workshop.latex.recipe.default": "Tectonic (no Perl)",
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "Tectonic (no Perl)",
+      "tools": ["tectonic-local"]
+    }
+  ],
+  "latex-workshop.latex.tools": [
+    {
+      "name": "tectonic-local",
+      "command": "C:/Users/조상제/Desktop/CPA/.tools/tectonic-0.17.0/tectonic.exe",
+      "args": [
+        "-X",
+        "compile",
+        "%DOC_EXT%",
+        "--untrusted",
+        "--keep-logs",
+        "--synctex",
+        "--print",
+        "--outdir",
+        "%OUTDIR%"
+      ],
+      "cwd": "%DIR%",
+      "env": {
+        "TECTONIC_CACHE_DIR": "%WORKSPACE_FOLDER%/.tools/tectonic-cache"
+      }
+    }
+  ]
 }

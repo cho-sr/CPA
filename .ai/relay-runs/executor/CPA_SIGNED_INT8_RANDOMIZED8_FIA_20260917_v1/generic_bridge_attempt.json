@@ -1,0 +1,7 @@
+{
+  "command": "C:/miniconda/python.exe .ai/executor_bridge.py --send --task-id CPA_SIGNED_INT8_RANDOMIZED8_FIA_20260917 --plan-version 1",
+  "exit_code": 1,
+  "stderr": "Executor bridge: ??? CLI ???? 18272? ????. ?? ???? ???.",
+  "failure_phase": "before_reservation_and_queue",
+  "next": "Existing previously used scoped dispatcher; verifies actual Luna PID/start/thread/runtime/explicit role; no shared binding changes"
+}

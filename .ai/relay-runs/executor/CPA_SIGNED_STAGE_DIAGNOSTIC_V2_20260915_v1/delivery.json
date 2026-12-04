@@ -1,0 +1,32 @@
+{
+  "task_id": "CPA_SIGNED_STAGE_DIAGNOSTIC_V2_20260915",
+  "plan_version": 1,
+  "to": "01a09e4d-51f3-7121-84e2-03a7a9ac3039",
+  "pid": 18272,
+  "sha256": "58550263e10c997aa93ebb8e6ddcb250b9e35948d6eda05f2b7fdc8b6fc9e979",
+  "method_plan_sha256": "d24c271ae8461bdad3061c957b53f247cf852c7ba1bbf1d63933205511f0d14d",
+  "state": "QUEUED",
+  "time": "2026-09-15T09:16:28.582130+00:00",
+  "runtime": {
+    "model": "gpt-5.6-luna",
+    "reasoning_effort": "xhigh",
+    "evidence": "matching state_5.sqlite and latest persisted CLI turn_context",
+    "turn_context_timestamp": "2026-09-15T04:43:01.828Z",
+    "live_process_identity_verified": true,
+    "queue_ready": true,
+    "checked_at": "2026-09-15T09:16:28.515696+00:00"
+  },
+  "folder": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\relay-runs\\executor\\CPA_SIGNED_STAGE_DIAGNOSTIC_V2_20260915_v1",
+  "scope": "DIAGNOSTIC_IMPLEMENTATION_TESTS_AND_ONE_SAVED_RESULT_RUN",
+  "user_approved_model_exception": true,
+  "research_implementation_authorized": true,
+  "offline_diagnostic_authorized": true,
+  "max_real_image_feature_evaluations": 32,
+  "reconstruction_rerun_authorized": false,
+  "private_ground_truth_scope": "BOUND_ORACLE_Z_FINAL_OFFLINE_DIAGNOSTIC_ONLY_NO_LABEL_CONSUMPTION",
+  "delivery_method": "codex queue to user-designated existing Luna; historical bridge and bindings unchanged",
+  "exit_code": 0,
+  "receipt": "Queued message 01a0a45a-7d42-71d3-b691-c94e3e946700 for thread 01a09e4d-51f3-7121-84e2-03a7a9ac3039.",
+  "error": "",
+  "finished_at": "2026-09-15T09:16:28.934097+00:00"
+}

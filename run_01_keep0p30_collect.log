@@ -1,0 +1,42 @@
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+[sparse-collect] ds=imagenet model=vgg16 trials=3 clients_per_trial=64 local_epochs=10 keep_ratios=0.1
+[sparse-collect] trial 1/3 start
+[sparse-collect] trial 1/3 client 1/64
+[sparse-collect] trial 1/3 client 8/64
+[sparse-collect] trial 1/3 client 16/64
+[sparse-collect] trial 1/3 client 24/64
+[sparse-collect] trial 1/3 client 32/64
+[sparse-collect] trial 1/3 client 40/64
+[sparse-collect] trial 1/3 client 48/64
+[sparse-collect] trial 1/3 client 56/64
+[sparse-collect] trial 1/3 client 64/64
+[sparse-collect] trial 1/3 aggregated
+[sparse-collect] trial 2/3 start
+[sparse-collect] trial 2/3 client 1/64
+[sparse-collect] trial 2/3 client 8/64
+[sparse-collect] trial 2/3 client 16/64
+[sparse-collect] trial 2/3 client 24/64
+[sparse-collect] trial 2/3 client 32/64
+[sparse-collect] trial 2/3 client 40/64
+[sparse-collect] trial 2/3 client 48/64
+[sparse-collect] trial 2/3 client 56/64
+[sparse-collect] trial 2/3 client 64/64
+[sparse-collect] trial 2/3 aggregated
+[sparse-collect] trial 3/3 start
+[sparse-collect] trial 3/3 client 1/64
+[sparse-collect] trial 3/3 client 8/64
+[sparse-collect] trial 3/3 client 16/64
+[sparse-collect] trial 3/3 client 24/64
+[sparse-collect] trial 3/3 client 32/64
+[sparse-collect] trial 3/3 client 40/64
+[sparse-collect] trial 3/3 client 48/64
+[sparse-collect] trial 3/3 client 56/64
+[sparse-collect] trial 3/3 client 64/64
+[sparse-collect] trial 3/3 aggregated
+[sparse-collect] wrote keep=0.1 artifact: C:\Users\조상제\Desktop\CPA\sparsified_update_cpa\outputs_v1\01_naive_sparse_cpa\imagenet\vgg16\updates\client_then_aggregate_n64_steps10_trials3_bca2bd0339eeccbf\client_then_aggregate\global_topk\keep_0p1.pickle
+sparse update artifacts:
+C:\Users\조상제\Desktop\CPA\sparsified_update_cpa\outputs_v1\01_naive_sparse_cpa\imagenet\vgg16\updates\client_then_aggregate_n64_steps10_trials3_bca2bd0339eeccbf\client_then_aggregate\global_topk\keep_0p1.pickle
+EXITCODE=0 

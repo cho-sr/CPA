@@ -1,0 +1,88 @@
+upstream cpa iter=1/25000 loss=741.675 time=0.6s
+upstream cpa iter=5000/25000 loss=735.438 time=8.4s
+upstream cpa iter=10000/25000 loss=735.438 time=16.2s
+upstream cpa iter=15000/25000 loss=735.436 time=24.2s
+upstream cpa iter=20000/25000 loss=735.438 time=32.2s
+upstream cpa iter=25000/25000 loss=735.436 time=40.0s
+upstream cpa iter=1/25000 loss=744.096 time=0.0s
+upstream cpa iter=5000/25000 loss=740.599 time=7.8s
+upstream cpa iter=10000/25000 loss=740.597 time=15.4s
+upstream cpa iter=15000/25000 loss=740.596 time=23.0s
+upstream cpa iter=20000/25000 loss=740.595 time=30.6s
+upstream cpa iter=25000/25000 loss=740.595 time=38.2s
+upstream cpa iter=1/25000 loss=744.246 time=0.0s
+upstream cpa iter=5000/25000 loss=740.56 time=7.6s
+upstream cpa iter=10000/25000 loss=740.56 time=15.2s
+upstream cpa iter=15000/25000 loss=740.56 time=22.8s
+upstream cpa iter=20000/25000 loss=740.558 time=30.4s
+upstream cpa iter=25000/25000 loss=740.56 time=38.0s
+upstream cpa iter=1/25000 loss=744.133 time=0.0s
+upstream cpa iter=5000/25000 loss=740.6 time=7.6s
+upstream cpa iter=10000/25000 loss=740.601 time=15.2s
+upstream cpa iter=15000/25000 loss=740.601 time=22.8s
+upstream cpa iter=20000/25000 loss=740.6 time=30.4s
+upstream cpa iter=25000/25000 loss=740.599 time=38.0s
+upstream cpa iter=1/25000 loss=744.115 time=0.0s
+upstream cpa iter=5000/25000 loss=740.573 time=7.6s
+upstream cpa iter=10000/25000 loss=740.573 time=15.1s
+upstream cpa iter=15000/25000 loss=740.573 time=22.7s
+upstream cpa iter=20000/25000 loss=740.573 time=30.5s
+upstream cpa iter=25000/25000 loss=740.572 time=38.1s
+upstream cpa iter=1/25000 loss=744.124 time=0.0s
+upstream cpa iter=5000/25000 loss=740.562 time=7.6s
+upstream cpa iter=10000/25000 loss=740.56 time=15.2s
+upstream cpa iter=15000/25000 loss=740.557 time=22.8s
+upstream cpa iter=20000/25000 loss=740.558 time=30.4s
+upstream cpa iter=25000/25000 loss=740.556 time=38.0s
+upstream cpa iter=1/25000 loss=744.125 time=0.0s
+upstream cpa iter=5000/25000 loss=740.587 time=7.7s
+upstream cpa iter=10000/25000 loss=740.585 time=15.8s
+upstream cpa iter=15000/25000 loss=740.585 time=23.7s
+upstream cpa iter=20000/25000 loss=740.584 time=31.5s
+upstream cpa iter=25000/25000 loss=740.583 time=39.2s
+upstream cpa iter=1/25000 loss=744.176 time=0.0s
+upstream cpa iter=5000/25000 loss=740.543 time=7.6s
+upstream cpa iter=10000/25000 loss=740.541 time=15.2s
+upstream cpa iter=15000/25000 loss=740.538 time=22.9s
+upstream cpa iter=20000/25000 loss=740.542 time=30.5s
+upstream cpa iter=25000/25000 loss=740.539 time=38.1s
+upstream cpa iter=1/25000 loss=744.072 time=0.0s
+upstream cpa iter=5000/25000 loss=740.573 time=7.6s
+upstream cpa iter=10000/25000 loss=740.572 time=15.2s
+upstream cpa iter=15000/25000 loss=740.572 time=22.8s
+upstream cpa iter=20000/25000 loss=740.573 time=30.4s
+upstream cpa iter=25000/25000 loss=740.572 time=38.1s
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "center_25000", "iter": 1, "total": 25000, "loss": 1.1782702207565308, "loss_fi": 0.9575845003128052, "loss_gm": 0.0, "loss_tv": 2.2068567276000977}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "center_25000", "iter": 5000, "total": 25000, "loss": 0.14084777235984802, "loss_fi": 0.08812600374221802, "loss_gm": 0.0, "loss_tv": 0.5272176265716553}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "center_25000", "iter": 10000, "total": 25000, "loss": 0.12579922378063202, "loss_fi": 0.08267849683761597, "loss_gm": 0.0, "loss_tv": 0.4312072992324829}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "center_25000", "iter": 15000, "total": 25000, "loss": 0.10446730256080627, "loss_fi": 0.07700575888156891, "loss_gm": 0.0, "loss_tv": 0.27461540699005127}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "center_25000", "iter": 20000, "total": 25000, "loss": 0.08158936351537704, "loss_fi": 0.07087011635303497, "loss_gm": 0.0, "loss_tv": 0.10719248652458191}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "center_25000", "iter": 25000, "total": 25000, "loss": 0.07480809092521667, "loss_fi": 0.06946520507335663, "loss_gm": 0.0, "loss_tv": 0.05342886596918106}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_00_5000", "iter": 1, "total": 5000, "loss": 1.0958806276321411, "loss_fi": 0.8751949667930603, "loss_gm": 0.0, "loss_tv": 2.2068567276000977}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_00_5000", "iter": 5000, "total": 5000, "loss": 0.1965249925851822, "loss_fi": 0.1503347009420395, "loss_gm": 0.0, "loss_tv": 0.461902916431427}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_01_5000", "iter": 1, "total": 5000, "loss": 1.0968480110168457, "loss_fi": 0.8761622905731201, "loss_gm": 0.0, "loss_tv": 2.2068567276000977}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_01_5000", "iter": 5000, "total": 5000, "loss": 0.19073636829853058, "loss_fi": 0.14414221048355103, "loss_gm": 0.0, "loss_tv": 0.4659416079521179}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_02_5000", "iter": 1, "total": 5000, "loss": 1.0969418287277222, "loss_fi": 0.8762561082839966, "loss_gm": 0.0, "loss_tv": 2.2068567276000977}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_02_5000", "iter": 5000, "total": 5000, "loss": 0.18724186718463898, "loss_fi": 0.14027158915996552, "loss_gm": 0.0, "loss_tv": 0.46970272064208984}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_03_5000", "iter": 1, "total": 5000, "loss": 1.0973957777023315, "loss_fi": 0.8767101168632507, "loss_gm": 0.0, "loss_tv": 2.2068567276000977}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_03_5000", "iter": 5000, "total": 5000, "loss": 0.19955775141716003, "loss_fi": 0.15094342827796936, "loss_gm": 0.0, "loss_tv": 0.48614317178726196}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_04_5000", "iter": 1, "total": 5000, "loss": 1.0968146324157715, "loss_fi": 0.8761289119720459, "loss_gm": 0.0, "loss_tv": 2.2068567276000977}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_04_5000", "iter": 5000, "total": 5000, "loss": 0.19036050140857697, "loss_fi": 0.143123060464859, "loss_gm": 0.0, "loss_tv": 0.47237443923950195}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_05_5000", "iter": 1, "total": 5000, "loss": 1.0965830087661743, "loss_fi": 0.8758973479270935, "loss_gm": 0.0, "loss_tv": 2.2068567276000977}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_05_5000", "iter": 5000, "total": 5000, "loss": 0.2008395940065384, "loss_fi": 0.15120765566825867, "loss_gm": 0.0, "loss_tv": 0.49631932377815247}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_06_5000", "iter": 1, "total": 5000, "loss": 1.096164584159851, "loss_fi": 0.8754788637161255, "loss_gm": 0.0, "loss_tv": 2.2068567276000977}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_06_5000", "iter": 5000, "total": 5000, "loss": 0.19347013533115387, "loss_fi": 0.14669537544250488, "loss_gm": 0.0, "loss_tv": 0.4677475392818451}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_07_5000", "iter": 1, "total": 5000, "loss": 1.0968098640441895, "loss_fi": 0.8761241436004639, "loss_gm": 0.0, "loss_tv": 2.2068567276000977}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_07_5000", "iter": 5000, "total": 5000, "loss": 0.19269059598445892, "loss_fi": 0.14716818928718567, "loss_gm": 0.0, "loss_tv": 0.45522409677505493}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_02_25000", "iter": 10000, "total": 25000, "loss": 0.17251186072826385, "loss_fi": 0.13663260638713837, "loss_gm": 0.0, "loss_tv": 0.3587925136089325}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_02_25000", "iter": 15000, "total": 25000, "loss": 0.15277940034866333, "loss_fi": 0.13093829154968262, "loss_gm": 0.0, "loss_tv": 0.2184111475944519}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_02_25000", "iter": 20000, "total": 25000, "loss": 0.13633286952972412, "loss_fi": 0.1250644028186798, "loss_gm": 0.0, "loss_tv": 0.11268460005521774}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_02_25000", "iter": 25000, "total": 25000, "loss": 0.1330297440290451, "loss_fi": 0.12390293926000595, "loss_gm": 0.0, "loss_tv": 0.09126799553632736}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_04_25000", "iter": 10000, "total": 25000, "loss": 0.1736910045146942, "loss_fi": 0.13604453206062317, "loss_gm": 0.0, "loss_tv": 0.3764646649360657}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_04_25000", "iter": 15000, "total": 25000, "loss": 0.1540716141462326, "loss_fi": 0.13109010457992554, "loss_gm": 0.0, "loss_tv": 0.22981509566307068}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_04_25000", "iter": 20000, "total": 25000, "loss": 0.13587352633476257, "loss_fi": 0.1246621161699295, "loss_gm": 0.0, "loss_tv": 0.11211403459310532}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_04_25000", "iter": 25000, "total": 25000, "loss": 0.1326216459274292, "loss_fi": 0.12350551038980484, "loss_gm": 0.0, "loss_tv": 0.0911613404750824}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_01_25000", "iter": 10000, "total": 25000, "loss": 0.17792896926403046, "loss_fi": 0.14090046286582947, "loss_gm": 0.0, "loss_tv": 0.3702850341796875}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_01_25000", "iter": 15000, "total": 25000, "loss": 0.1548386663198471, "loss_fi": 0.1333208680152893, "loss_gm": 0.0, "loss_tv": 0.21517792344093323}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_01_25000", "iter": 20000, "total": 25000, "loss": 0.13980314135551453, "loss_fi": 0.12824088335037231, "loss_gm": 0.0, "loss_tv": 0.11562254279851913}
+{"task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918", "stage": "FIA", "arm": "member_01_25000", "iter": 25000, "total": 25000, "loss": 0.1363684982061386, "loss_fi": 0.12692035734653473, "loss_gm": 0.0, "loss_tv": 0.09448136389255524}

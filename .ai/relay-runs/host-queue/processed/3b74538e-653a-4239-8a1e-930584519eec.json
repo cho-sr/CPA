@@ -1,0 +1,18 @@
+{
+  "id": "3b74538e-653a-4239-8a1e-930584519eec",
+  "target": {
+    "id": "01a0b981-77e7-76e0-91d8-683087ec0bf2",
+    "pid": 16128,
+    "started": "/Date(1789818640146)/",
+    "role": "CODEX_EXECUTOR",
+    "cwd": "C:\\Users\\조상제\\Desktop\\CPA",
+    "model": "gpt-5.6-luna",
+    "reasoning_effort": "xhigh",
+    "evidence": "logs_2.sqlite row 6281595",
+    "checked_at": "2026-09-19T11:51:25.285910+00:00",
+    "queue_ready": true
+  },
+  "message": "[CPA TRANSPORT SMOKE ONLY] Do not claim or execute any handoff. Reply in this Luna CLI with exactly LUNA_QUEUE_RECEIVED_20260919. Then run: C:/miniconda/python.exe -B .ai/codex_peer_message.py --to planner --message LUNA_TO_ASTRA_OK_20260919. After its accepted receipt, remain idle.",
+  "created_ms": 1789818901151,
+  "expires_ms": 1789818931151
+}

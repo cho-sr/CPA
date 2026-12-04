@@ -1,0 +1,11 @@
+{
+  "task_id": "CPA_SAME80_BITS87654_R100_SCREEN3_20260926",
+  "plan_version": 1,
+  "pid": 6268,
+  "updated_at_utc": "2026-09-26T13:28:50.390897+00:00",
+  "state": "FAILED",
+  "stage": "public_attack",
+  "error": "KeyError: 'attestation_sha256'",
+  "worker_count": 1,
+  "failed_at_utc": "2026-09-26T13:28:50.390897+00:00"
+}

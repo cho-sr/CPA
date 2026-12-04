@@ -1,0 +1,7 @@
+Command argv: ["C:\\miniconda\\envs\\DLG\\python.exe", "-B", "-m", "pytest", "-q", "quantized_update_cpa/tests/test_cell_utils.py", "-o", "cache_dir=.ai/execution-results/CPA_STEP3_SIGNED_CELLS_20260914/pytest-cache", "--junitxml=.ai/execution-results/CPA_STEP3_SIGNED_CELLS_20260914/pytest.xml"]
+........................................................................ [ 91%]
+.......                                                                  [100%]
+79 passed in 1.36s
+
+Exit status: 0
+Measured subprocess wall seconds: 1.9350414000218734

@@ -1,0 +1,62 @@
+
+Using Pretrained model for vgg16
+
+
+
+Using Pretrained model for vgg16
+
+
+
+Wandb: None
+
+exp_path: ./exp/tiny_imagenet/vgg16/attack/cp_direct/nodef/src_smoke_vgg16_tiny_b4
+
+Reading gradient data from ./exp/tiny_imagenet/vgg16/grads/nodef/4.pickle
+
+Using Pretrained model for vgg16
+
+
+
+Wandb: None
+
+exp_path: ./exp/tiny_imagenet/vgg16/attack/cp_direct/nodef/src_smoke_vgg16_tiny_b4
+
+Reading gradient data from ./exp/tiny_imagenet/vgg16/grads/nodef/4.pickle
+
+===Starting Cocktail Party Attack on batch: 0 with batch_size: 4 and n_iter=2===
+
+
+Using Pretrained model for vgg16
+
+
+
+Wandb: None
+
+exp_path: ./exp/tiny_imagenet/vgg16/attack/cp_direct/nodef/src_smoke_vgg16_tiny_b4
+
+Reading gradient data from ./exp/tiny_imagenet/vgg16/grads/nodef/4.pickle
+
+===Starting Cocktail Party Attack on batch: 0 with batch_size: 4 and n_iter=2===
+
+
+Using Pretrained model for vgg16
+
+
+
+Wandb: None
+
+exp_path: ./exp/tiny_imagenet/vgg16/attack/cp_direct/nodef/src_smoke_vgg16_tiny_b4
+
+Reading gradient data from ./exp/tiny_imagenet/vgg16/grads/nodef/4.pickle
+
+===Starting Cocktail Party Attack on batch: 0 with batch_size: 4 and n_iter=2===
+
+batch: 0  iter: 0  loss: 2931.084  loss_ne: 0.0  loss_decor: 551.837  loss_nv: 32.478  loss_l1: 0.425  cs: 0.8820000290870667  time: 3
+batch: 0  iter: 1  loss: 2931.076  loss_ne: 0.0  loss_decor: 551.839  loss_nv: 32.331  loss_l1: 0.425  cs: 0.8830000162124634  time: 0
+
+===Starting Feature Inversion on batch: 0 with batch_size: 4 and n_iter=2===
+
+batch: 0  iter: 0  loss: 1.053  loss_fi: 0.832  loss_tv: 2.213  loss_gm: 0.0  psnr: 19.171  ssim: 0.012  lpips: 0.722  time: 4
+batch: 0  iter: 1  loss: 0.958  loss_fi: 0.739  loss_tv: 2.197  loss_gm: 0.0  psnr: 19.171  ssim: 0.012  lpips: 0.711  time: 0
+
+Runtime: 11.56 s

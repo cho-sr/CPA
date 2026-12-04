@@ -1,0 +1,20 @@
+{
+  "chunks": [
+    {
+      "candidate_blind_losses": {
+        "+": 0.028293379582464695,
+        "-": 0.8743688762187958
+      },
+      "chunk_end": 2,
+      "chunk_start": 0,
+      "selected_blind_loss": 0.028293379582464695,
+      "selected_sign_variant": "+",
+      "signs_parallelized": true,
+      "tried_both_signs": true
+    }
+  ],
+  "fia_batch_size": 2,
+  "serial_signs": false,
+  "status": "complete",
+  "try_both_signs": true
+}

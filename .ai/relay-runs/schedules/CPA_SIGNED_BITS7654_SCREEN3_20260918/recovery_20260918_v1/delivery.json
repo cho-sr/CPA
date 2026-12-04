@@ -1,0 +1,21 @@
+{
+  "task_id": "CPA_SIGNED_BITS7654_RECOVERY_20260918",
+  "parent_task_id": "CPA_SIGNED_BITS7654_SCREEN3_20260918",
+  "state": "QUEUED",
+  "runtime": {
+    "thread": "01a0a799-f1ce-7b31-8c46-b4ddef40aeab",
+    "pid": 14236,
+    "started_ms": 1789518279030,
+    "model": "gpt-5.6-luna",
+    "effort": "xhigh",
+    "cwd": "\\\\?\\C:\\Users\\조상제\\Desktop\\CPA"
+  },
+  "plan": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\execution-handoffs\\CPA_SIGNED_BITS7654_RECOVERY_20260918_v1.md",
+  "plan_sha256": "6f0c1e2de93d1c7b28f19fb74180f012581c45b31748b7fab13d8245669971c0",
+  "created_at": "2026-09-18T00:24:53.032557+00:00",
+  "attempted_at": "2026-09-18T00:24:53.037541+00:00",
+  "exit_code": 0,
+  "receipt": "Queued message 01a0b1e6-e107-7d31-aa21-84f8f0f9eaec for thread 01a0a799-f1ce-7b31-8c46-b4ddef40aeab.",
+  "error": "",
+  "finished_at": "2026-09-18T00:24:53.305473+00:00"
+}

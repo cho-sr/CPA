@@ -1,0 +1,8 @@
+[CPA user-requested operating change | CODEX_PLANNER / Astra ultra only]
+The user explicitly approved: "ultra는 high에 인계한 뒤 응답을 끝내고, 필요할 때만 진행 상황을 확인" by replying "그렇게 해" in the coordinating chat.
+
+Stop your periodic experiment-monitoring loop now. This is ONLY a request to end the ultra Planner's waiting/monitoring turn, not to stop the experiment. Do not send cancellation or stop messages to Astra high, do not interrupt or kill any experiment/Python/GPU process, and do not change the active RUNNING handoff or its research settings.
+
+The new policy is recorded in .ai/WORK_MODE.md, .codex/INSTRUCTIONS.md, .ai/THREE_CLI_ROLES.md and .ai/EXECUTOR_CLI.md. You have already handed CPA_SIGNED_BASELINE_B16_T10_20260914 to the existing high Executor. Leave high responsible for completing its approved implementation, experiments, validation and final report.
+
+After receiving this notice, give one short FINAL response acknowledging that ultra monitoring has ended and high continues. Do not run another progress check, sleep, wait, status-update loop, relay discussion, or follow-up monitoring agent. Do not close your CLI or start a replacement session. End the current turn normally. Resume progress checks or result review only when the user asks. No reply to this courier or to high is needed.

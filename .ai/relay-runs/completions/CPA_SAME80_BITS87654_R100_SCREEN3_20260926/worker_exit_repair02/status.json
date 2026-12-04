@@ -1,0 +1,14 @@
+{
+  "task_id": "CPA_SAME80_BITS87654_R100_SCREEN3_20260926",
+  "stage": "worker_exit_repair02",
+  "wait_pid": 7548,
+  "process_created_ms": 1790429867410,
+  "notification_thread": "01a0dcd1-66a4-7b52-a6c7-0e9d0a5c096e",
+  "execution_record": "C:\\Users\\조상제\\Desktop\\CPA\\quantization_aware_cpa\\results_private\\same80_bits87654_R100_S5k_K3_F25k\\worker_status.json",
+  "registered_at": "2026-09-26T13:40:55.236443+00:00",
+  "state": "CANCELLED_WRONG_RUNTIME",
+  "model_calls_while_waiting": 0,
+  "helper_pid": 12908,
+  "cancelled_at": "2026-09-26T13:45:23.438241+00:00",
+  "cancel_reason": "DLG helper command line contains the task id and would be classified as a research process by the DLG-only supervisor scanner; no notification was sent"
+}

@@ -1,0 +1,16 @@
+Command argv: ["C:\\miniconda\\envs\\DLG\\python.exe", "-B", "-m", "qacpa.signed_baseline", "collect", "--truth-source", "C:\\Users\\\uc870\uc0c1\uc81c\\Desktop\\CPA\\quantization_aware_cpa\\results_private\\deterministic_fc_hybrid_pilot_B16_T10\\evaluation_truth.pt", "--checkpoint", "C:\\Users\\\uc870\uc0c1\uc81c\\.cache\\torch\\hub\\checkpoints\\vgg16-397923af.pth", "--public-output", "C:\\Users\\\uc870\uc0c1\uc81c\\Desktop\\CPA\\quantization_aware_cpa\\results\\signed_int4_baseline_B16_T10\\observation", "--private-output", "C:\\Users\\\uc870\uc0c1\uc81c\\Desktop\\CPA\\quantization_aware_cpa\\results_private\\signed_int4_baseline_B16_T10\\observation"]
+signed sender ordinary SGD 1/10 loss=0.6430951
+signed sender ordinary SGD 2/10 loss=0.5755572
+signed sender ordinary SGD 3/10 loss=0.5147713
+signed sender ordinary SGD 4/10 loss=0.4602929
+signed sender ordinary SGD 5/10 loss=0.4120439
+signed sender ordinary SGD 6/10 loss=0.3693371
+signed sender ordinary SGD 7/10 loss=0.3315969
+signed sender ordinary SGD 8/10 loss=0.2987123
+signed sender ordinary SGD 9/10 loss=0.2701439
+signed sender ordinary SGD 10/10 loss=0.2453987
+{"collector": "COMPLETED", "communication": {"code_bytes": 61821428, "scale_bytes": 24, "header_bytes_excluding_scale": 96, "manifest_bytes": 6139, "packet_file_bytes": 61821548, "total_file_bytes": 61827687}}
+{"command": "collect", "status": "COMPLETED"}
+
+EXIT_STATUS: 0
+WALL_SECONDS: 13.710816400009207

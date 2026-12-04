@@ -1,0 +1,11 @@
+{
+  "task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918",
+  "status": "FAILED",
+  "error_type": "ModuleNotFoundError",
+  "error": "No module named 'quantization_aware_cpa'",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\조상제\\Desktop\\CPA\\.ai\\execution-results\\CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918\\run_pipeline.py\", line 41, in main\n    from quantization_aware_cpa.qacpa import signed_int4_gdonly_screen3 as pipeline\nModuleNotFoundError: No module named 'quantization_aware_cpa'\n",
+  "failed_at": "2026-09-18T10:41:51.965370+00:00",
+  "public_root": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\quantization_aware_cpa\\results\\signed_int4_gdonly_randomized8_screen3_fia_B16_T10_20260918",
+  "private_root": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\quantization_aware_cpa\\results_private\\signed_int4_gdonly_randomized8_screen3_fia_B16_T10_20260918",
+  "model_calls": 0
+}

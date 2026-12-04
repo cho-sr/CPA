@@ -1,0 +1,9 @@
+[baseline] Reusing shared FP32 artifacts: C:\Users\조상제\Desktop\CPA\cora_fedavg_single_client_cpa\outputs_v1\shared_fp32_controls\imagenet_vgg16_round20_target0_spc24_sharedfp32_from_keep50\global_topk
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+[attack] start exp=cora_shared_sparse_cpa_fia_zero_k1_k1_R1_s1234_m000_uia batches=1 cpa_iter=25000 fia_iter=25000 fia_stop_iter=25000
+[attack] exp=cora_shared_sparse_cpa_fia_zero_k1_k1_R1_s1234_m000_uia batch 1/1 CPA start
+loaded w data from C:\Users\조상제\Desktop\CPA\sparsified_update_cpa\outputs_v1\author_runs/imagenet/vgg16/attack/cp_direct/nodef/cora_shared_sparse_cpa_fia_zero_k1_k1_R1_s1234_m000_uia/w_24_0.pkl
+[attack] exp=cora_shared_sparse_cpa_fia_zero_k1_k1_R1_s1234_m000_uia batch 1/1 Direct-FIA start samples=24

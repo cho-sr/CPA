@@ -1,0 +1,22 @@
+
+Using Pretrained model for vgg16
+
+
+
+Wandb: disabled
+
+exp_path: ./exp/imagenet/vgg16/attack/cp_direct/nodef/port_smoke_B32_fi
+
+Reading gradient data from ./exp/imagenet/vgg16/grads/nodef/32.pickle
+
+===Starting Cocktail Party Attack on batch: 0 with batch_size: 32 and n_iter=2===
+
+batch: 0  iter: 0  loss: 374.437  loss_ne: 0.0  loss_decor: 68.98  loss_nv: 52.184  loss_l1: 0.412  cs: 0.7540000081062317  time: 2
+batch: 0  iter: 1  loss: 374.419  loss_ne: 0.0  loss_decor: 68.99  loss_nv: 51.643  loss_l1: 0.412  cs: 0.7570000290870667  time: 0
+
+===Starting Feature Inversion on batch: 0 with batch_size: 32 and n_iter=2===
+
+batch: 0  iter: 0  loss: 1.08  loss_fi: 0.859  loss_tv: 2.207  loss_gm: 0.0  psnr: 19.895  ssim: 0.016  lpips: 0.8  time: 3
+batch: 0  iter: 1  loss: 0.989  loss_fi: 0.77  loss_tv: 2.196  loss_gm: 0.0  psnr: 19.897  ssim: 0.016  lpips: 0.787  time: 0
+
+Runtime: 7.97 s

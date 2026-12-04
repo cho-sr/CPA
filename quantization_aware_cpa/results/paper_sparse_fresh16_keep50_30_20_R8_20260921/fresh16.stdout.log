@@ -1,0 +1,23 @@
+upstream cpa iter=1/25000 loss=736.504 time=0.3s
+upstream cpa iter=5000/25000 loss=733.045 time=8.5s
+upstream cpa iter=10000/25000 loss=733.044 time=16.6s
+upstream cpa iter=15000/25000 loss=733.043 time=25.0s
+upstream cpa iter=20000/25000 loss=733.042 time=33.5s
+upstream cpa iter=25000/25000 loss=733.043 time=41.3s
+staged FIA iter=1/25000 stop=5000 loss=1.14144 time=1.1s
+staged FIA iter=5000/25000 stop=5000 loss=0.0371945 time=398.8s
+upstream cpa iter=1/25000 loss=736.504 time=0.0s
+upstream cpa iter=5000/25000 loss=733.045 time=8.2s
+upstream cpa iter=10000/25000 loss=733.044 time=16.3s
+upstream cpa iter=15000/25000 loss=733.043 time=24.5s
+upstream cpa iter=20000/25000 loss=733.042 time=32.9s
+upstream cpa iter=25000/25000 loss=733.043 time=41.3s
+staged FIA iter=1/25000 stop=5000 loss=1.14144 time=0.1s
+staged FIA iter=5000/25000 stop=5000 loss=0.0371945 time=400.0s
+upstream cpa iter=1/25000 loss=736.504 time=0.0s
+upstream cpa iter=5000/25000 loss=733.045 time=8.3s
+upstream cpa iter=10000/25000 loss=733.044 time=16.8s
+upstream cpa iter=15000/25000 loss=733.043 time=24.8s
+upstream cpa iter=20000/25000 loss=733.042 time=33.2s
+upstream cpa iter=25000/25000 loss=733.043 time=41.6s
+staged FIA iter=1/25000 stop=5000 loss=1.14144 time=0.1s

@@ -1,0 +1,10 @@
+[CPA user-requested 16:9 slide PNG export for bits8/7/6 | CPA_SCREEN3_SLIDE_PNG_876_20260918 v1]
+Recipient: existing Luna/xhigh Executor 01a0a799-f1ce-7b31-8c46-b4ddef40aeab, PID 14236.
+READY reporting SIDECAR: C:\Users\조상제\Desktop\CPA\.ai\execution-handoffs\CPA_SCREEN3_SLIDE_PNG_876_20260918_v1.md
+Immutable snapshot: C:\Users\조상제\Desktop\CPA\.ai\relay-runs\executor\CPA_SCREEN3_SLIDE_PNG_876_20260918_v1\handoff.md
+SHA256: 32bf4d6a919a99b4d94b76b60c9f9afcdde8966901f5e2c77a1a81cba6cb2101
+The user requested slide-sized PNGs for the corrected8-bit,7-bit,6-bit final comparisons. Read the full handoff and produce actual artifacts. Keep the active bit sweep and its handoff intact; track this reporting sidecar separately. No duplicate permission request.
+Export exactly3840x2160 PNGs from frozen25000-step results: one all16 overview per bit, plus four detail pages per bit with four consecutive examples each. Total15 PNGs and a ZIP under quantization_aware_cpa/results_private/slide_png_8_7_6_20260918. Planner has told the user both overview and readable detail pages will be included.
+Every example shows Ground truth | same-bit naive baseline | public ranks1/2/3 with original member IDs. Reuse the fixed reporting renderer authentication/loading/alignment functions and stored comparison correspondence. Keep original row order, all16 examples, exact pixels and matching. Overview preferably uses two side-by-side eight-row panels; detail pages use four rows. Use short headings, readable type, square images, no overlap, and a matching-interpretation footer. Do not squeeze the old portrait PNG or use generative editing.
+Use isolated CPU-only layout code and new output paths. No shared source/registration/candidate/metric changes, optimizer steps, metric/model inference, new matching or research. Verify actual PNG dimensions, row/role coverage and visually inspect a6-bit overview/detail page.
+After artifacts exist, return the three overview paths and ZIP path once to the existing Planner, with the originating user thread01a0a7ab-fa58-7d22-ac52-3247b1dd2255 in context. End without monitoring or starting additional work.

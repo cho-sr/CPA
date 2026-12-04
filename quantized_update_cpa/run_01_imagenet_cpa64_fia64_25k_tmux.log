@@ -1,0 +1,9 @@
+[2026-07-25 20:43:39] Waiting for ImageNet train/val ImageFolder layout.
+[2026-07-25 20:43:40] ImageNet status: train_classes=1000 val_classes=1000 train_tars_remaining=0
+[2026-07-25 20:43:40] Starting FP32 author CPA64+FIA64 25k/25k without micro-batching.
+[2026-07-25 20:43:40] /c/Users/Ï°∞ÏÉÅÏ†ú/Desktop/CPA/.venv/Scripts/python.exe quantized_update_cpa/01_fp32_update_cpa.py --ds imagenet --model vgg16 --n_samples 64 --attack_trials 10 --local_epochs 10 --local_lr 1e-3 --seed 42 --run_attack --attack_n_iter 25000 --n_iter_fi 25000 --n_sample_fi 64
+C:\Users\¡∂ªÛ¡¶\Desktop\CPA\.venv\Lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\¡∂ªÛ¡¶\Desktop\CPA\.venv\Lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+[2026-07-25 20:46:18] Run finished with exit code 139.

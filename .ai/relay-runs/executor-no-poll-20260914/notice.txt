@@ -1,0 +1,8 @@
+[CPA user operating update: high ends monitoring after launch]
+The user explicitly requested: "실험 돌리는 codex high 도 그냥 실험 올라가면 추적 멈추고 완료시 넘기기". Apply this now to the existing high Executor.
+
+Stop the repeated write_stdin/sleep/progress-reading loop and end this turn with a short FINAL response after at most one receipt check. Preserve the current reference experiment and its background terminal/session 85179; do not interrupt, kill, cancel, restart, or re-run it. Ending monitoring is not cancellation of the approved task.
+
+A non-model OS process-exit callback is ALREADY registered: .ai/relay-runs/completions/CPA_SIGNED_BASELINE_B16_T10_20260914/reference/status.json. It holds a handle to run_stage.py reference wrapper PID 24244, creation UTC epoch ms 1789376182468. Helper PID 21192 is WAITING_FOR_PROCESS_EXIT and makes zero model calls while waiting. Do not register another callback or edit the running scientific code/conditions. It will send one completion/failure notice to this exact high thread when the stage exits.
+
+The policy is at the top of .ai/WORK_MODE.md and in .codex/INSTRUCTIONS.md/.ai/EXECUTOR_CLI.md. On that one completion notice, verify actual stage results, finish only the already-approved offline evaluation/finalize/report, and send ONE final result/failure handoff to the existing bound Astra ultra Planner. The user explicitly authorizes this final handoff. Both sessions then end their turns without monitoring loops or additional experiments. Give a short final acknowledgement now; do not wait for stage completion.

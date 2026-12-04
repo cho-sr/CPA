@@ -1,0 +1,108 @@
+# Saved-result CPA/FIA stage diagnostic — proposal for Claude review
+
+PLAN_ID: SIGNED_CPA_FIA_STAGE_DIAGNOSTIC_20260915
+PLAN_VERSION: 1
+STATUS: PROPOSAL_ONLY
+AUTHOR_ROLE: CODEX_PLANNER
+REQUESTED_REVIEWER: Existing Claude CLI
+EXECUTION_AUTHORIZATION: NOT_REQUESTED_FOR_THIS_NEW_DIAGNOSTIC
+PROPOSED_CONDITION_CHANGE: None to original attack or codec
+
+## 1. User request and known results
+
+[FACT/user] Latest request: "실험계획 구상후 클로드에게 넘겨". This authorizes planning and peer review. Neither this proposal nor reviewer agreement authorizes implementation, tensor evaluation, new experiments, an Executor handoff or background work. The completed previous evaluation remains completed.
+
+[FACT/repository] .ai/execution-results/CPA_SIGNED_CELL_EVALUATION_REPAIR_20260915/report.md and quantization_aware_cpa/results_private/signed_cell_rank_B16_T10/evaluation_ap5/comparison.json record a completed comparison. Naive / AP5 cell-rank: embedding-oracle cosine 0.3116051623 / 0.3447613957; LPIPS 0.8229246028 / 0.7941681929; PSNR 11.5173321456 / 11.5045254289 dB; SSIM 0.2848939897 / 0.2816569652; true-G relative Frobenius error 0.7322295906 / 0.6336743394. Image metrics are mixed. No second seed/batch was tested.
+
+[FACT/log] Last FIA log (iter24999) gives loss_fi=0.06948098540306091 for naive and 0.0738714337348938 for AP5. Direct.step defines this as mean(1-cosine(target_z,feature(S_hat))) before the optimizer update. Thus mean target-fit cosine at that logged state is approximately 0.9305190 / 0.9261286. This is NOT yet a fresh final-candidate diagnostic or a per-image measurement.
+
+[FACT/code] official_cpa/src/feature_inversion.py:Direct.step boxes the normalized latent image, evaluates features, then applies its optimizer step. get_rec uses official utils.normalize(method='ds') to denormalize and clamp pixels to [0,1]. upstream_naive.run_upstream_fia obtains get_rec AFTER completing optimization. signed_cell_rank_runner and signed_baseline save these pixels in candidate.pt and keep target_z=abs(S_hat) in sources.pt. The VGG16 feature map is flatten(avgpool(features(normalized_image))), dimension25088, with the existing vgg16-397923af.pth checkpoint.
+
+[FACT/evaluation] Image scores use a per-arm pixel-MSE Hungarian assignment, while published embedding cosine uses a distinct maximum-cosine Hungarian assignment. These mappings can differ. Example from existing JSON: naive source0 maps to truth7 for embedding but candidate0 maps to truth4 for image; AP5 source0 maps to truth7 but candidate0 maps to truth9. This difference is not itself a bug. It means per-source embedding and per-image scores cannot be joined by index while silently treating both truth IDs as equal.
+
+[INFERENCE] The large logged target-fit versus oracle-feature gap supports examining recovered feature quality first, but comparing two differently defined aggregate cosines does not establish a causal bottleneck. The diagnostic must measure FINAL pixels and retain consistent identities before classifying the evidence. A good FIA target fit does not prove the target or image identity is correct.
+
+## 2. Objective, hypotheses and limits
+
+[PROPOSAL] A single saved-result analysis localizes feature errors for each of the same16 candidates in naive and AP5. No input/candidate/attack changes. It is a stage diagnostic, not an intervention proving that a component causes failure.
+
+H_TARGET: Final images track their assigned recovered targets reasonably well, but those targets differ from true embeddings. This would support prioritizing preprocessing/CPA target recovery.
+H_FIA: Recovered targets are closer to the relevant true embeddings than the final image features achieve, and final target fit is deficient. This would support investigating FIA fit/target realizability, without changing original FIA code.
+H_MIXED: Assignment differences, heterogeneous sources, nonunique feature inversion, or defects in both stages prevent a unique stage attribution.
+
+The first analysis cannot distinguish rank preprocessing from ICA separation within H_TARGET, prove that a target is realizable by an image, or establish a causal effect of the observed 7.14% scale drift. Those remain Unknown. No new scale constraint, MP threshold, joint G optimization or iteration sweep is part of this plan.
+
+## 3. Fixed scope and artifacts
+
+Use only already completed naive and AP5 cell-rank artifacts:
+- quantization_aware_cpa/results/signed_int4_baseline_B16_T10/naive/{candidate.pt,sources.pt,registered_arm.json,result.json,fia_result.json}
+- quantization_aware_cpa/results/signed_cell_rank_B16_T10/cell_rank_ap5/{candidate.pt,sources.pt,registered_arm.json,result.json,fia_result.json}
+- existing public observation and sender/checkpoint binding
+- existing evaluation_ap5/comparison.json with frozen image and embedding mappings
+- bound evaluation_truth.pt for saved oracle z, only after offline provenance validation
+
+Reuse the existing metric results and their matching. No new LPIPS/PSNR/SSIM computation is needed for this primary plan. No raw_updates.pt tensor deserialization is needed; reuse its already-computed error report as context only. Original x need not be consumed; labels must never be read/indexed/used. The existing truth file contains x/labels/z together, so deserialization may materialize them; disclose that honestly and consume only z. Do not claim the serialization loader physically omits labels unless that is actually true.
+
+Preserve signed deterministic INT4 [-7,7], scalar FP32 per-parameter s=max_abs/7, original rounding/zero/edge semantics; VGG16 Conv frozen/FC trained, single-client B16/T10 seed42; raw delta theta_after10_minus_theta_start; classifier.0.weight [4096,25088]; AP5 uncentered rank16 gram_eigh and final-only selection; original CPA/FIA 25k settings and code/eig/whitening/loss/optimizer unchanged. Scale remains metric-only. No attacker access to oracle metrics, selection/ranking/tuning, replay, new seed/arm or reconstruction rerun. No private identity label is required.
+
+## 4. Measurement definition and identity policy
+
+[PROPOSAL] For each arm a and candidate/source index i=0..15:
+
+- t[a,i] = sources.pt target_z[i], exactly abs(S_hat[i]) already supplied to FIA. Verify candidate and source ordering through generation code and manifest/fingerprint, not through a new oracle reorder.
+- p[a,i] = saved candidate.pt pixels[i]. Check shape[3,224,224], finite values and [0,1] range. Do not resize, augment or apply another min/max normalization.
+- h[a,i] = f_theta((p[a,i]-ImageNet_mean)/ImageNet_std), using the SAME frozen VGG16 features/avgpool checkpoint and eval feature path. Normalization occurs exactly once. This is forward-only evaluation of final pixels, not an optimization step.
+- z[j] = bound saved oracle feature row j; verify [16,25088], metadata and matching encoder convention.
+- pi_I[a,i] = candidate-to-truth assignment already frozen in image_metrics.per_image.
+- pi_E[a,i] = source-to-truth assignment already frozen in embedding_oracle.per_source.
+
+Primary candidate chain uses the same j=pi_I[a,i] throughout:
+
+1. C_fit[a,i] = cosine(h[a,i], t[a,i]) — final FIA target fit, requires no oracle.
+2. C_target_I[a,i] = cosine(t[a,i], z[pi_I[a,i]]) — target quality for the SAME truth as published image scores, evaluation-only.
+3. C_image_I[a,i] = cosine(h[a,i], z[pi_I[a,i]]) — final image-feature quality for that same truth, evaluation-only.
+4. Reuse that exact candidate/truth row's existing LPIPS, PSNR, SSIM, MSE. Join by explicit arm/candidate/truth keys, never by list position.
+
+Keep published embedding-oracle results under pi_E separately; additionally report C_image_E=cosine(h,z[pi_E]) and C_target_E=cosine(t,z[pi_E]) for the same source-to-image chain. These are secondary assignment-sensitive diagnostics, NOT replacement image scores. Do not recompute a new best mapping of final h to truth, or choose whichever mapping yields a more favorable conclusion. Record agreement/disagreement of pi_I and pi_E and both full maps.
+
+Within an arm, keep the 16 candidate/source chains fixed. Across arms, pair rows for image-metric deltas by the SAME truth ID under pi_I; never pair same-numbered ICA sources across arms as if source order were shared. Any comparison under pi_E is a separately named embedding-assignment comparison.
+
+Report per-vector L2 norms and explicit finite/zero-norm flags. For a zero norm, cosine is undefined: JSON null plus reason; never an apparently successful zero/one by an epsilon convention. Preserve existing historical scores without overwriting them. New cosine calculations may accumulate dot products in float64 after the fixed FP32 feature forward. Record normalization, dtype and numerical policy before execution. All32 candidates are retained, including problematic ones.
+
+## 5. Outputs and interpretation rules, registered before computation
+
+[PROPOSAL] Proposed separate evaluator module: quantization_aware_cpa/qacpa/signed_stage_diagnostics.py, plus focused tests. This file does not yet exist and no executable command is claimed to be available. Keep original research modules untouched; reuse existing provenance validators through a compatible call/interface, without relaxing guards or pretending an existing output directory is a new one.
+
+Proposed output: quantization_aware_cpa/results_private/signed_cell_rank_B16_T10/stage_diagnostic_v1/ with registered_plan.json, diagnostic.json, all32_per_candidate.csv, paired16_by_truth.csv, one plot of the three cosine measures versus existing image quality, and report.md. All artifacts carry hashes/config/mapping identities and offline_only/selection_used=false markers. Do not overwrite the prior evaluation.
+
+Report full vectors, means, medians, range and descriptive within-arm association (Spearman, with constant/tied/undefined handling; n<=16; no generalization/significance claims). Report per-truth directions of AP5-minus-naive deltas without treating16 correlated observations from one mixed batch as independent repetitions. Do not make an arbitrary weighted score or select a successful subset.
+
+Interpretation is continuous/descriptive, not a post-hoc binary success threshold:
+- If final C_fit remains substantially above both oracle comparisons for most candidate chains, target mismatch is supported as a remaining limitation. Do not claim this proves CPA is the only cause or that FIA is optimal.
+- If final C_fit is weak relative to accurate target/oracle agreement and final C_image is correspondingly lower, investigate FIA fit/target realizability. High target/oracle agreement is assessed on the same mapping, not from a different oracle row.
+- If conclusions change between pi_I and pi_E, or samples show contradictory patterns, report assignment-sensitive/mixed evidence and retain UNKNOWN causal attribution.
+- If final-pixel target fit differs materially from the historical pre-update loss log, first report the timing/denormalize/clamp distinction. The logs are context only; they must not replace the fresh final forward or imply bitwise equality to it.
+- A good feature fit and poor image scores can also be consistent with nonunique feature inversion. Do not force this into an optimizer-failure conclusion.
+
+No numeric high/low threshold is imposed after viewing results. Reviewer may propose a justified preregistered criterion, or retain these descriptive conclusions.
+
+## 6. Validation and proposed bounded resource cost
+
+[PROPOSAL] After later explicit execution authorization, first test the new evaluator on synthetic fixtures for: correct candidate/source/truth joins under deliberately different pi_I/pi_E; exact-once input normalization; zero norms/NaNs and wrong shapes; hash/metadata mismatch rejected before oracle access; no original CPA/FIA/optimizer path or private labels called. The diagnostic should not test itself using a mock that removes the function under test.
+
+One paired analysis only:32 final candidate-image feature evaluations, with evaluation microbatch1 to limit memory (the original client batch is still16). No autograd, optimizers, extra feature extraction sweeps, new oracle-reference arm, eigendecomposition or attack rerun. The saved oracle z supplies the reference without another forward. Proposed runtime budget ceiling10minutes and incremental CUDA allocation ceiling6GiB; actual need is Unknown until measured. No automatic enlargement/fallback/scheduling. Runtime and peak memory are reported. These budget values are proposals for reviewer review, not measured cost.
+
+Future Executor must confirm available checkpoint/hash, verify actual inference runtime and provenance, and save a run manifest before tensor evaluation. Proposed inference mode: frozen/eval VGG16, FP32, TF32 disabled, no stochastic augmentations. Evaluation chunking is a memory choice, not a new client training batch or attack setting. Do not reset shared global settings. If diagnostic runtime cannot be reconciled with the artifact feature definition, report Unknown/validation failure rather than change the scientific setup.
+
+Implementation and this one analysis require a later explicit user execution request and a bounded handoff to the existing Luna Executor. This planning task does not send one.
+
+## 7. Questions to Claude and requested response
+
+Please independently review these concrete points:
+1. Does the final-pixel measurement and dual assignment reporting correctly avoid conflating CPA target quality with FIA fit? Is pi_I as the primary chain and pi_E as a separate sensitivity view sufficient?
+2. Are the preprocessing/encoder/order/provenance and private evaluation boundaries correct for actual code? Identify specific errors with file/function evidence.
+3. Do the existing log values support prioritizing this diagnostic, and are the proposed causal limits adequate? Avoid claiming that two aggregate cosines prove a unique bottleneck.
+4. Is there a cheaper or clearer SAME-SCOPE diagnostic using existing outputs, and are the proposed finite budget and validation tests adequate?
+5. Give ACCEPT / ACCEPT_WITH_CHANGES / REVISE / NEEDS_TEST, with exact changes. Do not add a new algorithm, scale constraint, repetition/seed or restart by consensus.
+
+Read-only discussion only. Show the received proposal summary and your own review in your existing visible Claude CLI. Append one attributed reviewer turn and deliver the review back through the existing visible bridge. Prefer NEXT:USER for a complete one-pass review so Codex receives a final notification and shows it without an unnecessary discussion loop. If a substantive question truly requires another Codex review, use NEXT:CODEX with that specific question. Do not contact Luna, modify research code, run tests/tensor evaluation, or initiate a research job.

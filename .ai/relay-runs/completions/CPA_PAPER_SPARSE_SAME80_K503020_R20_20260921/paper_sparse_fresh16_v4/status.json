@@ -1,0 +1,16 @@
+{
+  "task_id": "CPA_PAPER_SPARSE_SAME80_K503020_R20_20260921",
+  "stage": "paper_sparse_fresh16_v4",
+  "wait_pid": 13636,
+  "process_created_ms": 1789954357647,
+  "notification_thread": "01a0c0c3-d687-7d92-824c-7499758967d5",
+  "execution_record": "C:\\Users\\조상제\\Desktop\\CPA\\quantization_aware_cpa\\results\\paper_sparse_fresh16_keep50_30_20_R8_20260921\\stage_execution.json",
+  "registered_at": "2026-09-21T01:37:55.884707+00:00",
+  "state": "CANCELLED_BY_USER_FOR_SSH",
+  "model_calls_while_waiting": 0,
+  "user_stop_receipt": "quantization_aware_cpa/results/paper_sparse_fresh16_keep50_30_20_R8_20260921/user_stop_for_ssh_20260921.json",
+  "stopped_by_user_utc": "2026-09-21T01:49:57.506091+00:00",
+  "local_restart_allowed": false,
+  "callback_exit_code": 15,
+  "notification_sent": false
+}

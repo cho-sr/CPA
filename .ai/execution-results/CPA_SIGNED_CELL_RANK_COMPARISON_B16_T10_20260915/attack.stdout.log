@@ -1,0 +1,12 @@
+upstream cpa iter=1/25000 loss=742.607 time=0.3s
+upstream cpa iter=5000/25000 loss=736.19 time=8.3s
+upstream cpa iter=10000/25000 loss=736.19 time=16.2s
+upstream cpa iter=15000/25000 loss=736.19 time=24.5s
+upstream cpa iter=20000/25000 loss=736.19 time=32.8s
+upstream cpa iter=25000/25000 loss=736.189 time=40.7s
+upstream fia iter=1/25000 loss=1.17202 time=4.0s
+upstream fia iter=5000/25000 loss=0.154922 time=445.0s
+upstream fia iter=10000/25000 loss=0.129017 time=882.5s
+upstream fia iter=15000/25000 loss=0.103496 time=1300.3s
+upstream fia iter=20000/25000 loss=0.0866743 time=1712.1s
+upstream fia iter=25000/25000 loss=0.0799777 time=2123.5s

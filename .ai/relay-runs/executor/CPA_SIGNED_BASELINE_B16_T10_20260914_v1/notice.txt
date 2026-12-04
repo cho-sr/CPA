@@ -1,0 +1,10 @@
+[CPA execution handoff to the user's existing Astra high CLI]
+SESSION_ROLE: CODEX_EXECUTOR
+Recipient thread: 01a09e4d-51f3-7121-84e2-03a7a9ac3039; PID: 18272
+Workspace: C:\Users\조상제\Desktop\CPA
+TASK_ID: CPA_SIGNED_BASELINE_B16_T10_20260914
+PLAN_VERSION: 1
+Handoff: C:\Users\조상제\Desktop\CPA\.ai\EXECUTION_HANDOFF.md
+Snapshot SHA256: 7b478361f9bd8d0c972e97124412759e11a2e08e4443cf149da56dd1e2dbf13c
+Runtime verification: logs_2.sqlite row 5689386 (gpt-6-astra / high).
+The user requested repair of delivery to this already-open execution CLI. Read AGENTS.md and its required files, including .ai/THREE_CLI_ROLES.md and the FULL handoff. The handoff records the user's prior explicit scope authorization; this courier notice does not expand it. Earlier NO_TASK/manual-only statements describe old setup status; the current handoff is authoritative. Verify your identity, actual settings, task/version, the snapshot hash BEFORE editing, and that the job is READY/unclaimed. Then claim it with your thread ID, mark RUNNING and show acknowledgement in this existing visible CLI. Complete ONLY the authorized scope and record real results. Do not take NEXT: CODEX planner turns, create another AI session, or repeat an already claimed job. A utility-only handoff authorizes only its specified utility work; it does not authorize a full experiment. Respect every exclusion in the current handoff. If scope or identity does not match, report the mismatch instead of executing. Write claim/status/results to the handoff and its specified output directory; preserve the plan and FIXED_CONSTRAINTS. Do not ask again for authorization already recorded for the same scope. Queue acceptance alone is not proof you started.

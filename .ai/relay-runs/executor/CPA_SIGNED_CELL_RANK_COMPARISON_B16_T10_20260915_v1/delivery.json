@@ -1,0 +1,28 @@
+{
+  "task_id": "CPA_SIGNED_CELL_RANK_COMPARISON_B16_T10_20260915",
+  "plan_version": 1,
+  "to": "01a09e4d-51f3-7121-84e2-03a7a9ac3039",
+  "pid": 18272,
+  "sha256": "d4f3e424a4ad290351ef8409bd0cd8592a001369c62d5a7c6f9d8cf866894b8a",
+  "state": "QUEUED",
+  "time": "2026-09-14T19:40:15.735532+00:00",
+  "runtime": {
+    "model": "gpt-5.6-luna",
+    "reasoning_effort": "xhigh",
+    "evidence": "matching state_5.sqlite and latest persisted CLI turn_context",
+    "turn_context_timestamp": "2026-09-14T19:27:20.547Z",
+    "live_process_identity_verified": true,
+    "queue_ready": true,
+    "checked_at": "2026-09-14T19:40:15.722181+00:00"
+  },
+  "folder": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\relay-runs\\executor\\CPA_SIGNED_CELL_RANK_COMPARISON_B16_T10_20260915_v1",
+  "scope": "SINGLE_APPROVED_GPU_COMPARISON_AND_FINAL_OFFLINE_EVALUATION",
+  "user_approved_model_exception": true,
+  "full_experiment_authorized": true,
+  "private_ground_truth_scope": "FINAL_OFFLINE_EVALUATION_ONLY",
+  "delivery_method": "codex queue to user-designated existing Luna; historical bridge and bindings unchanged",
+  "exit_code": 0,
+  "receipt": "Queued message 01a0a16f-3977-7150-b02e-e8572587fe4a for thread 01a09e4d-51f3-7121-84e2-03a7a9ac3039.",
+  "error": "",
+  "finished_at": "2026-09-14T19:40:16.216768+00:00"
+}

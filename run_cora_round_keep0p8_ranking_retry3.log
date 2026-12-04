@@ -1,0 +1,7 @@
+[round-collect] reuse keep=0.8: C:\Users\조상제\Desktop\CPA\cora_round_update_cpa\outputs_v1\imagenet\vgg16\round_updates\round_observed_clients3_rounds20_spc8_local10_d2939b71f2f9d327\client_topk_then_aggregate_observed_only\global_topk\keep_0p8.pickle
+[round-member] keep=0.8 member 1 batch 1/1 observed=0.5142 tau=1.0842e-19
+[attack] start exp=cora_round_update_cpa_roundagg_keep0p8_n24_round20_R8_seed1234_m000_uia batches=1 cpa_iter=25000 fia_iter=25000
+[attack] exp=cora_round_update_cpa_roundagg_keep0p8_n24_round20_R8_seed1234_m000_uia batch 1/1 CPA start
+loaded w data from C:\Users\조상제\Desktop\CPA\sparsified_update_cpa\outputs_v1\author_runs/imagenet/vgg16/attack/cp_direct/nodef/cora_round_update_cpa_roundagg_keep0p8_n24_round20_R8_seed1234_m000_uia/w_24_0.pkl
+[attack] exp=cora_round_update_cpa_roundagg_keep0p8_n24_round20_R8_seed1234_m000_uia batch 1/1 Direct-FIA start samples=24
+[round-member] keep=0.8 member 2 batch 1/1 observed=0.5142 tau=1.0842e-19

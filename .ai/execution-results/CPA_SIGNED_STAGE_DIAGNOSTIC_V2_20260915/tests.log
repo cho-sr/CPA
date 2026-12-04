@@ -1,0 +1,3 @@
+Command: C:/miniconda/envs/DLG/python.exe -m pytest quantization_aware_cpa/tests/test_signed_stage_diagnostics.py quantization_aware_cpa/tests/test_signed_cell_rank.py quantization_aware_cpa/tests/test_signed_cell_rank_pipeline.py quantization_aware_cpa/tests/test_signed_cell_rank_validation.py -q --basetemp .tmp_pytest_signed_stage_diagnostic_v2_20260915
+Exit status: 0
+Result: 56 passed, 240 warnings in 11.37s

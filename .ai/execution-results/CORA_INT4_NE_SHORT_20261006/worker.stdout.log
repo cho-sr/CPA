@@ -1,0 +1,6 @@
+upstream cpa iter=1/500 loss=744.044 time=0.2s
+upstream cpa iter=100/500 loss=742.958 time=0.4s
+upstream cpa iter=200/500 loss=742.02 time=0.6s
+upstream cpa iter=300/500 loss=741.486 time=0.8s
+upstream cpa iter=400/500 loss=741.221 time=1.0s
+upstream cpa iter=500/500 loss=741.063 time=1.2s

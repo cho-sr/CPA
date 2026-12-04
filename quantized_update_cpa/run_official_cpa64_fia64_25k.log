@@ -1,0 +1,68 @@
+[2026-07-25 21:17:07.40] Starting official CPA64/FIA64 25k run.
+[2026-07-25 21:17:07.40] Collecting official FedSGD gradients batch_size=64 n_batch=10 if missing.
+07/25/2026 21:17:16:INFO:Collecting official gradients with vgg16 model on imagenet batch_size=64 n_batch=10
+Collecting official gradients with vgg16 model on imagenet batch_size=64 n_batch=10
+C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+07/25/2026 21:17:21:INFO:
+Using Pretrained model for vgg16
+
+Using Pretrained model for vgg16
+C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\torch\utils\data\dataloader.py:431: UserWarning: This DataLoader will create 8 worker processes in total. Our suggested max number of worker in current system is 4 (`cpuset` is not taken into account), which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\torch\utils\data\dataloader.py:437: UserWarning: This DataLoader will create 8 worker processes in total. Our suggested max number of worker in current system is 4 (`cpuset` is not taken into account), which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\조상제\AppData\Local\Programs\Python\Python311\Lib\multiprocessing\spawn.py", line 120, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\AppData\Local\Programs\Python\Python311\Lib\multiprocessing\spawn.py", line 130, in _main
+    self = reduction.pickle.load(from_parent)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\official_cpa\src\datasets.py", line 18, in <module>
+    from torchtext.data.utils import get_tokenizer
+ModuleNotFoundError: No module named 'torchtext'
+[2026-07-25 21:21:41.53] Starting official CPA64/FIA64 25k run.
+[2026-07-25 21:21:41.56] Collecting official FedSGD gradients batch_size=64 n_batch=10 if missing.
+07/25/2026 21:21:49:INFO:Collecting official gradients with vgg16 model on imagenet batch_size=64 n_batch=10
+Collecting official gradients with vgg16 model on imagenet batch_size=64 n_batch=10
+C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+07/25/2026 21:21:53:INFO:
+Using Pretrained model for vgg16
+
+Using Pretrained model for vgg16
+07/25/2026 21:22:51:INFO:Collecting batch 1/10
+Collecting batch 1/10
+07/25/2026 21:23:09:INFO:Collecting batch 2/10
+Collecting batch 2/10
+07/25/2026 21:23:12:INFO:Collecting batch 3/10
+Collecting batch 3/10
+07/25/2026 21:23:14:INFO:Collecting batch 4/10
+Collecting batch 4/10
+07/25/2026 21:23:18:INFO:Collecting batch 5/10
+Collecting batch 5/10
+[2026-07-25 21:23:34.12] Running official attack.py CPA+FIA.
+Traceback (most recent call last):
+  File "C:\Users\조상제\Desktop\CPA\scripts\run_official_cpa.py", line 63, in <module>
+    main()
+  File "C:\Users\조상제\Desktop\CPA\scripts\run_official_cpa.py", line 59, in main
+    runpy.run_path(str(official_src / f"{args.script}.py"), run_name="__main__")
+  File "<frozen runpy>", line 291, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\조상제\Desktop\CPA\official_cpa\src\attack.py", line 387, in <module>
+    attack(args)
+  File "C:\Users\조상제\Desktop\CPA\official_cpa\src\attack.py", line 55, in attack
+    grad_data = read_pickle(grads_file)
+                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\official_cpa\src\utils.py", line 31, in read_pickle
+    with open(pkl_file, "rb") as handle:
+         ^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: './exp/imagenet/vgg16/grads/nodef/64.pickle'
+[2026-07-25 21:23:49.93] Official CPA64/FIA64 25k run finished with exit code 1.

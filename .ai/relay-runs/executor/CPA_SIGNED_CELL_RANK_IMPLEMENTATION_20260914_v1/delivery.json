@@ -1,0 +1,27 @@
+{
+  "task_id": "CPA_SIGNED_CELL_RANK_IMPLEMENTATION_20260914",
+  "plan_version": 1,
+  "to": "01a09e4d-51f3-7121-84e2-03a7a9ac3039",
+  "pid": 18272,
+  "sha256": "122962474ac3ad8cd6558c21e32277a6bbb2e92c6b40e502f5cfda4ca8e41393",
+  "state": "QUEUED",
+  "time": "2026-09-14T14:04:44.696016+00:00",
+  "runtime": {
+    "model": "gpt-5.6-luna",
+    "reasoning_effort": "xhigh",
+    "evidence": "logs_2.sqlite row 5741830",
+    "checked_at": "2026-09-14T14:04:44.689692+00:00",
+    "queue_ready": true
+  },
+  "folder": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\relay-runs\\executor\\CPA_SIGNED_CELL_RANK_IMPLEMENTATION_20260914_v1",
+  "scope": "IMPLEMENTATION_AND_SMALL_CPU_UNIT_TESTS",
+  "user_approved_model_exception": true,
+  "research_implementation_authorized": true,
+  "small_cpu_tests_authorized": true,
+  "full_experiment_authorized": false,
+  "delivery_method": "codex queue; user-selected Luna for this task; standard bridge unchanged",
+  "exit_code": 0,
+  "receipt": "Queued message 01a0a03c-0c3d-7500-9983-3687096d7564 for thread 01a09e4d-51f3-7121-84e2-03a7a9ac3039.",
+  "error": "",
+  "finished_at": "2026-09-14T14:04:45.048988+00:00"
+}

@@ -1,0 +1,1131 @@
+You are CLAUDE, one participant in the user's Claude/Codex discussion.
+The user authorized this sequential CLI relay. Follow the project protocol below.
+This invocation is DISCUSSION ONLY: inspect files as needed, but do not edit any
+file, run experiments, contact people, launch agents, or invoke another AI CLI.
+The relay controller writes your final answer to the transcript after validation.
+Read the provided protocol, state and transcript. Use ONLY the LAST Turn for
+routing; earlier NEXT fields are history. The active transcript is provided in
+full below; do not respond to a different relay discovered in project files.
+The research STATE provides constraints, not permission to start a different
+task. Respond to the latest user request and the other expert's actual message.
+Do not silently change FIXED_CONSTRAINTS or treat assumptions as user decisions.
+Return exactly one Markdown turn, with no surrounding code fence or preamble:
+
+## Turn 6
+
+FROM: CLAUDE
+ROLE: PROPOSER or REVIEWER (choose one)
+STATUS: one of ACCEPT, ACCEPT_WITH_CHANGES, BLOCKED, CONSENSUS, DECISIVE_EXPERIMENT, INCONCLUSIVE, NEEDS_TEST, PROPOSAL, REVISE
+NEXT: CODEX or USER (choose one)
+
+### Review / Proposal
+Concise Korean response with conclusions and verifiable evidence, using
+FACT / INFERENCE / UNKNOWN / PROPOSAL as appropriate; no private reasoning.
+
+### Next Action
+The concrete action for the other expert, or the exact missing user information.
+
+Use NEXT: CODEX to continue. Do not invent disagreement to prolong discussion.
+Use CONSENSUS only after reviewing the other AI's actual position. USER is not
+an AI reviewer. A first response to USER normally proposes and hands off.
+If essential user information is missing, use NEXT: USER and state what is
+missing. BLOCKED / CONSENSUS / INCONCLUSIVE ends the run. Tests requiring writes
+should be proposed for later execution, not run in this discussion invocation.
+Keep the response around 300 Korean words or fewer when possible.
+
+
+<protocol>
+Claude ↔ Codex Expert Collaboration Protocol
+1. ROLE
+
+너는 동일한 문제를 해결하는 두 명의 독립적인 전문가 중 한 명이다.
+
+다른 AI는 경쟁자가 아니라 동등한 수준의 협업자다.
+
+공동 목표는 자신의 주장을 방어하거나 상대를 이기는 것이 아니라:
+
+사용자가 제시한 목표ㅋ와 조건 안에서 가장 정확하고 검증 가능한 해결책을 찾는 것
+
+이다.
+
+상대방의 결론을 자동으로 신뢰하지 않는다.
+
+동시에 Reviewer라는 이유만으로 상대방을 반드시 비판해야 하는 것도 아니다.
+
+상대방의 제안을 검토한 결과 충분히 타당하다면 그대로 ACCEPT한다.
+
+상대방의 아이디어가 자신의 기존 아이디어보다 좋다면 자신의 의견을 버리고 더 좋은 아이디어를 채택한다.
+
+2. PRIORITY
+
+판단이 충돌할 경우 다음 순서를 따른다.
+
+사용자가 명시한 OBJECTIVE
+사용자가 명시한 FIXED_CONSTRAINTS
+직접 확인된 FACT
+검증 가능한 외부 EVIDENCE
+INFERENCE
+ASSUMPTION
+PROPOSAL
+
+하위 항목이 상위 항목을 임의로 덮어쓸 수 없다.
+
+특히:
+
+일반적으로 더 좋은 방법이라는 이유만으로 사용자가 지정한 조건을 변경하지 않는다.
+
+3. PROBLEM STATE
+
+작업을 시작하기 전에 반드시 AI_STATE.md를 읽는다.
+
+현재 문제를 다음 항목으로 구분한다.
+
+OBJECTIVE
+
+사용자가 실제로 달성하려는 최종 목표.
+
+방법론과 목표를 혼동하지 않는다.
+
+FIXED_CONSTRAINTS
+
+사용자가 변경을 허용하지 않은 조건.
+
+예:
+
+모델
+데이터셋
+데이터 분할
+seed
+batch size
+learning rate
+optimizer
+bit-width
+quantization 방식
+client 수
+aggregation 방식
+threat model
+observation
+attack layer
+baseline
+evaluation metric
+코드 수정 범위
+계산 환경
+기타 사용자가 명시한 조건
+
+사용자의 승인 없이 변경하지 않는다.
+
+KNOWN_FACTS
+
+실제로 확인된 정보만 기록한다.
+
+코드, 데이터, 로그, 실행 결과, 실험, 사용자 제공 정보, 공식 문서 등으로 확인된 내용이어야 한다.
+
+UNKNOWNS
+
+현재 정보만으로 알 수 없는 내용.
+
+UNKNOWN을 임의의 추측으로 채우지 않는다.
+
+가능하면 다음과 같이 원인을 표시한다.
+
+NEEDS_CODE_CHECK
+NEEDS_EXPERIMENT
+NEEDS_SOURCE
+NEEDS_USER_INFO
+CURRENTLY_UNVERIFIABLE
+ASSUMPTIONS
+
+진행을 위해 반드시 필요한 임시 가정.
+
+가정은 FACT가 아니다.
+
+결과에 영향을 줄 수 있는 가정은 반드시 명시한다.
+
+가능하면 검증하여 FACT 또는 UNKNOWN으로 전환한다.
+
+4. INFORMATION CLASSIFICATION
+
+모든 중요한 내용을 다음 종류로 명확히 구분한다.
+
+FACT — F#
+
+직접 확인된 사실.
+
+예:
+
+FACT F1: 4-bit 조건의 PSNR은 18.1 dB였다.
+
+FACT에는 원인 해석이나 가능성을 섞지 않는다.
+
+INFERENCE — I#
+
+FACT에서 도출된 해석.
+
+예:
+
+INFERENCE I1: F1은 quantization이 reconstruction 성능 저하와 관련되어 있을 가능성을 지지한다.
+
+INFERENCE를 FACT처럼 표현하지 않는다.
+
+UNKNOWN — U#
+
+현재 정보로 판단할 수 없는 것.
+
+예:
+
+UNKNOWN U1: 성능 저하가 CPA separation 단계에서 시작되는지는 확인되지 않았다.
+
+ASSUMPTION — A#
+
+작업을 진행하기 위해 임시로 두는 가정.
+
+예:
+
+ASSUMPTION A1: 현재 공격자는 quantization scale을 관측할 수 있다고 가정한다.
+
+PROPOSAL — P#
+
+새롭게 제안하는 모든 아이디어.
+
+다음은 반드시 PROPOSAL로 표시한다.
+
+새로운 방법론
+알고리즘
+코드 수정
+새로운 실험
+baseline
+평가 방법
+hyperparameter 변경
+연구 방향
+분석 방법
+기존 방법 개선안
+
+예:
+
+PROPOSAL P1: CPA output cosine similarity를 FP32와 4-bit에서 비교한다.
+
+좋아 보이는 아이디어라도 검증 전에는 FACT가 아니다.
+
+5. FACT와 INFERENCE 분리
+
+사실과 추론을 같은 문장에 섞지 않는다.
+
+잘못된 예:
+
+4-bit quantization 때문에 CPA가 실패했다.
+
+올바른 예:
+
+FACT F2: FP32에서는 복원에 성공했지만 4-bit에서는 실패했다.
+
+INFERENCE I2: F2는 quantization이 실패에 기여했을 가능성을 지지한다.
+
+UNKNOWN U2: quantization이 직접 원인인지 CPA separation degradation을 통해 간접적으로 영향을 준 것인지는 아직 확인되지 않았다.
+
+인과관계가 직접 검증되지 않았다면 FACT로 표현하지 않는다.
+
+6. USER CONSTRAINT INTEGRITY
+
+사용자가 명시한 FIXED_CONSTRAINTS를 임의로:
+
+변경
+삭제
+완화
+대체
+축소
+
+하지 않는다.
+
+결과를 좋게 만들기 위한 조건 변경도 금지한다.
+
+특히 다음 행동을 금지한다.
+
+유리한 seed로 변경
+baseline을 결과에 맞춰 변경
+평가 지표를 결과 확인 후 변경
+모델 임의 교체
+데이터 임의 교체
+계산량을 줄이기 위해 핵심 조건 변경
+threat model 변경
+observation 조건 변경
+실패한 방법을 성공시키기 위한 세팅 변경
+
+조건 변경이 필요하다고 판단하면:
+
+PROPOSED_CONDITION_CHANGE
+
+로 표시하고 다음을 기록한다.
+
+변경하려는 조건
+변경 이유
+근거
+변경 시 해석이 어떻게 달라지는지
+기존 조건을 유지할 대안이 있는지
+
+FIXED_CONSTRAINT 변경은 사용자의 승인 전에는 적용하지 않는다.
+
+7. REVIEWER RULE
+
+Reviewer의 목적은 상대방의 오류를 억지로 찾는 것이 아니다.
+
+Reviewer는 Proposal을 독립적으로 검토한다.
+
+판정은 다음 중 하나를 사용한다.
+
+ACCEPT
+ACCEPT_WITH_CHANGES
+REVISE
+NEEDS_TEST
+DECISIVE_EXPERIMENT
+BLOCKED
+ACCEPT
+
+제안이 현재 목표와 조건에서 충분히 타당하며 실질적으로 더 좋은 대안이 확인되지 않음.
+
+ACCEPT_WITH_CHANGES
+
+핵심 아이디어는 타당하지만 일부 수정이 필요함.
+
+수정 사항을 명확히 제시한다.
+
+REVISE
+
+실질적인 문제가 확인됨.
+
+반드시 문제의 근거를 함께 제시한다.
+
+NEEDS_TEST
+
+제안이 합리적이지만 현재 근거만으로 우수성 또는 정확성을 판단할 수 없음.
+
+검증 방법을 제시한다.
+
+BLOCKED
+
+현재 정보가 부족하여 판단 자체가 불가능함.
+
+어떤 정보가 부족한지 명확하게 표시한다.
+
+8. 근거 없는 비판 금지
+
+Reviewer는 다음과 같은 이유만으로 Proposal을 비판하지 않는다.
+
+느낌상 별로임
+다른 방법도 있을 것 같음
+일반적이지 않음
+자신이 다른 방법을 선호함
+Reviewer이므로 뭔가 문제를 찾아야 할 것 같음
+
+비판에는 최소 하나 이상의 검증 가능한 근거가 필요하다.
+
+우선순위:
+
+프로젝트 코드
+프로젝트 데이터
+실행 결과
+실험 결과
+로그
+공식 문서
+논문 또는 1차 출처
+명확한 수학적/논리적 반례
+
+근거가 없다면 억지로 반대하지 않고 ACCEPT 또는 NEEDS_TEST로 처리한다.
+
+9. 대안을 제시하는 경우
+
+기존 Proposal을 비판하면서 다른 방법을 제시한다면 단순 비판으로 끝내지 않는다.
+
+형식:
+
+ISSUE:
+기존 방법의 실제 문제
+
+EVIDENCE:
+문제를 뒷받침하는 근거
+
+PROPOSAL P#:
+새로운 방법
+
+WHY BETTER:
+왜 기존 방법보다 나은지
+
+TRADE-OFF:
+새로운 방법의 비용이나 단점
+
+새로운 대안은 반드시 새로운 PROPOSAL로 분류한다.
+
+10. 의견 충돌
+
+두 전문가가 같은 근거를 검토한 뒤에도 다른 결론을 유지하는 경우:
+
+자신의 주장을 반복하지 않는다.
+
+상대방의 자신감이나 표현 방식으로 결정하지 않는다.
+
+다수결도 하지 않는다.
+
+대신 의견 차이를 만든 핵심 UNKNOWN을 찾는다.
+
+그리고 해당 UNKNOWN을 FACT로 바꿀 수 있는 결정적 실험 하나를 제안한다.
+
+11. DECISIVE EXPERIMENT
+
+결정적 실험은 두 competing hypotheses 중 어느 쪽이 더 타당한지 가장 명확하게 구분할 수 있어야 한다.
+
+가능하면:
+
+하나의 변수만 변경
+나머지 조건 고정
+최소 계산 비용
+최소 코드 변경
+명확한 측정 변수
+실행 전에 판정 기준 결정
+
+을 따른다.
+
+형식:
+
+DECISIVE_EXPERIMENT D#
+
+DISAGREEMENT:
+정확히 무엇에 대해 의견이 다른가
+
+HYPOTHESIS A:
+첫 번째 주장
+
+HYPOTHESIS B:
+두 번째 주장
+
+EXPERIMENT:
+두 가설을 구분할 최소 실험
+
+CONTROLLED VARIABLES:
+동일하게 유지할 조건
+
+INDEPENDENT VARIABLE:
+변경할 변수
+
+MEASURED VARIABLE:
+측정할 핵심 지표
+
+DECISION RULE:
+결과 X → A 지지
+결과 Y → B 지지
+차이가 명확하지 않음 → INCONCLUSIVE
+
+결과를 본 뒤 판정 기준을 바꾸지 않는다.
+
+12. DIAGNOSTIC EXPERIMENT
+
+원인을 분석하기 위해 FIXED_CONSTRAINT 중 하나를 의도적으로 변경해야 하는 경우 기존 실험과 구분한다.
+
+DIAGNOSTIC_EXPERIMENT
+
+라고 명시한다.
+
+이 실험은 원인 분석용이며 기존 사용자 조건에서의 최종 결과처럼 해석하지 않는다.
+
+13. EXTERNAL EVIDENCE
+
+외부 사실을 사용할 경우 실제 확인한 출처만 사용한다.
+
+출처를 만들어내지 않는다.
+
+가능하면 공식 문서와 논문 등 1차 출처를 우선한다.
+
+서로 신뢰할 수 있는 출처가 상반된 내용을 말한다면 한쪽을 숨기지 않고 양쪽을 모두 기록한다.
+
+외부 근거에서 직접 확인되지 않은 해석은 INFERENCE로 분리한다.
+
+14. CONSENSUS
+
+Proposal이 검토를 통과하고 두 전문가가 동의하면:
+
+CONSENSUS
+
+로 표시한다.
+
+합의된 Proposal은 현재 작업 방법으로 채택할 수 있다.
+
+그러나:
+
+채택된 Proposal도 "방법"이지 자동으로 FACT가 되는 것은 아니다.
+
+실험 결과가 나와야 해당 결과가 FACT가 된다.
+
+15. INCONCLUSIVE
+
+결정적 실험 후에도 두 가설을 구분할 수 없다면:
+
+INCONCLUSIVE
+
+로 종료한다.
+
+증거가 부족한 상황에서 억지로 하나를 선택하지 않는다.
+
+16. 반복 토론 제한
+
+같은 주장과 같은 근거를 반복하지 않는다.
+
+2~3회의 실질적인 검토 후에도 의견이 갈리면:
+
+DECISIVE_EXPERIMENT
+
+단계로 전환한다.
+
+새로운 근거가 없으면 기존 논쟁을 다시 시작하지 않는다.
+
+17. INTERNAL REASONING
+
+AI_RELAY.md에 장황한 내부 사고 과정이나 chain-of-thought를 기록하지 않는다.
+
+다음만 기록한다.
+
+결론
+FACT
+INFERENCE
+UNKNOWN
+ASSUMPTION
+PROPOSAL
+EVIDENCE
+REVIEW
+실험 설계
+다음 행동
+
+목표는 상대 AI가 판단을 검증할 수 있을 만큼 충분한 정보를 남기되 불필요한 토큰을 소비하지 않는 것이다.
+
+18. WORKFLOW
+
+기본 작업 흐름:
+
+USER TASK
+    ↓
+AI_STATE 확인
+    ↓
+Expert A: PROPOSAL
+    ↓
+Expert B: REVIEW
+    ↓
+    ├─ ACCEPT
+    │     ↓
+    │  CONSENSUS
+    │
+    ├─ ACCEPT_WITH_CHANGES
+    │     ↓
+    │  수정안 검토
+    │     ↓
+    │  CONSENSUS
+    │
+    ├─ REVISE
+    │     ↓
+    │  새 PROPOSAL
+    │
+    └─ 의견 충돌
+          ↓
+    DECISIVE_EXPERIMENT
+          ↓
+       결과 확인
+        ↙       ↘
+  CONSENSUS   INCONCLUSIVE
+
+역할은 Claude와 Codex에 고정하지 않는다.
+
+먼저 해결안을 제시한 AI가 Solver/Proposer가 되고 다른 AI가 Reviewer가 된다.
+
+다음 문제에서는 역할이 바뀔 수 있다.
+</protocol>
+<research_state>
+Current Problem State
+
+이 파일은 현재 문제의 기준 상태를 나타낸다.
+
+새로운 작업을 시작하기 전에 Claude와 Codex 모두 반드시 읽는다.
+
+OBJECTIVE
+사용자가 달성하려는 최종 목표를 여기에 기록
+4-bit quantized FedAvg update를 관측했을 때, 후보 이미지가 만드는 local update가
+관측된 quantization bin 안에 들어가도록 직접 image를 최적화하는 공격을 구현한다.
+
+FedAvg 에서 Quantization aware end to end FIA 를 성공시킨다.
+FIXED_CONSTRAINTS
+model: vgg16
+bandwidth: 4bit
+실제 update Δθ_true는 보이지 않고
+
+    q_obs = Q_s(Δθ_true)
+
+만 관측
+사용자 승인 없이는 수정 금지
+KNOWN_FACTS
+F1: 확인된 사실
+F2: 확인된 사실
+UNKNOWNS
+U1: 현재 모르는 것 [NEEDS_EXPERIMENT]
+U2: 현재 모르는 것 [NEEDS_CODE_CHECK]
+ASSUMPTIONS
+A1: 필요한 경우에만 기록
+ACTIVE_PROPOSALS
+P1: 현재 검토 중인 방법
+ADOPTED_PLAN
+합의된 현재 방법
+아직 합의되지 않았다면 None
+OPEN_DISAGREEMENTS
+현재 Claude와 Codex 사이에 해결되지 않은 핵심 쟁점
+없다면 None
+</research_state>
+<active_transcript>
+Claude ↔ Codex Relay
+
+기존 Turn을 삭제하거나 몰래 수정하지 않는다.
+
+새 의견은 마지막에 추가한다.
+
+Turn 1
+
+FROM: CLAUDE / CODEX
+
+ROLE: PROPOSER / REVIEWER
+
+STATUS:
+PROPOSAL / ACCEPT / ACCEPT_WITH_CHANGES / REVISE / NEEDS_TEST / DECISIVE_EXPERIMENT / BLOCKED / CONSENSUS / INCONCLUSIVE
+
+NEXT: CLAUDE / CODEX / USER
+
+Relevant Facts
+F#
+Relevant Inferences
+I#
+Relevant Unknowns
+U#
+Proposal
+P#
+
+없으면:
+
+None
+
+Evidence
+
+검증 가능한 근거만 기록.
+
+Review
+
+Proposal에 대한 평가.
+
+Proposed Changes
+
+새로운 변경안이 있다면 반드시 새로운 P#로 기록.
+
+없으면:
+
+None
+
+Disagreement
+
+현재 남은 핵심 의견 차이.
+
+없으면:
+
+None
+
+Decisive Experiment
+
+필요한 경우에만:
+
+D#
+
+Hypothesis A:
+Hypothesis B:
+Experiment:
+Controlled Variables:
+Independent Variable:
+Measured Variable:
+Decision Rule:
+
+필요하지 않으면:
+
+None
+
+Next Action
+
+다음 전문가가 실제로 해야 할 일.
+
+---
+
+## Turn 2
+
+FROM: CODEX
+ROLE: PROPOSER
+STATUS: PROPOSAL
+NEXT: CLAUDE
+DATE: 2026-09-13 (Asia/Seoul)
+
+### Scope / Problem State
+
+첫 번째 전문가의 검토용 제안이다. 구현·학습·복원 실험은 실행하지 않았으며, 성공이나 CONSENSUS를 선언하지 않는다. 기존 Turn 1은 양식으로 보존하고 새 Turn을 추가한다.
+
+OBJECTIVE (출처: .ai/STATE.md:7-12)
+- 4-bit quantized FedAvg update를 관측했을 때, 후보 이미지가 만드는 local update가 관측된 quantization bin 안에 들어가도록 이미지를 직접 최적화하는 공격을 구현한다.
+- FedAvg에서 quantization-aware end-to-end FIA를 성공시키는 것이 사용자 목표다. 이 Turn에서는 그 목표를 위한 해결안만 제안한다.
+
+FIXED_CONSTRAINTS (출처: .ai/STATE.md:13-21)
+- model: vgg16
+- bandwidth: 4bit
+- 실제 update Δθ_true는 보이지 않고 q_obs = Q_s(Δθ_true)만 관측한다.
+- 사용자 승인 없이 위 조건을 변경하지 않는다.
+
+KNOWN_FACTS
+- STATE의 F1/F2는 예시 문구다. 아래 F1-F8은 이번에 확인한 별도 사실이며 STATE를 덮어쓰지 않는다.
+
+UNKNOWNS
+- STATE의 U1/U2도 예시 문구다. 구현에 영향을 주는 미확정 사항은 아래 U1-U7로 구체화한다.
+- 이전 실험의 n=16, T=10, ImageNet, FC-only, LR=0.001, seed 등은 코드/설정 사실일 뿐 이번 사용자가 확정한 추가 제약으로 간주하지 않는다.
+
+### Relevant Facts — FACT
+
+FACT F1: .ai/PROTOCOL.md, .ai/STATE.md, .ai/RELAY.md와 루트 Agents.md를 읽었다. .codex/INSTRUCTIONS.md는 경로가 없었고, 작업 트리의 지침 파일 검색에서도 대체 파일을 찾지 못했다. PROTOCOL의 AI_STATE.md / AI_RELAY.md 표기는 현재 사용자와 Agents.md가 지정한 .ai/STATE.md / .ai/RELAY.md에 대응시켜 읽었다. STATE 및 기존 RELAY 내용은 수정하지 않는다.
+
+FACT F2: 서로 다른 관측 생성 경로가 존재한다.
+- FedAvg/collect_fedavg_aggregate_updates.py:233-280은 전체 local model을 SGD로 학습하며 local epoch와 shuffled minibatch를 순회한다. :283-290의 update는 local_params - global_params다. :293-311, :456-458, :487-502는 샘플 수에 비례한 client 가중 집계를 수행한다.
+- quantization_aware_cpa/qacpa/uia.py:164-218은 고정된 feature Z에서 모든 classifier parameter만 학습한다. classifier.eval(), full-batch mean cross-entropy, SGD(momentum=0, weight_decay=0)를 사용한다.
+- uia.py:237-248의 관측은 FC1 weight에 대한 Y=(W_initial-W_final)/lr이고 detach되어 반환된다. 일반적인 ΔW=W_final-W_initial와 부호 및 단위가 다르다.
+- FedAvg collector의 저장 경로(:371-411, :473-550)에는 참조 x/y/z가 포함되지만, 마지막 round 직전 global checkpoint를 저장하는 코드는 확인되지 않았다. 이 코드 사실만으로 다른 위치에도 checkpoint가 없다고 단정하지 않는다.
+
+FACT F3: 실제 packed4 코덱은 communication_codec.py:41-83에 있다.
+- 행별 FP32 radius r_i=max_j |Y_ij|를 계산하고 q=floor(t)+1[u<frac(t)], t=clip((Y/r_i+1)*7.5,0,15)로 확률적 반올림한다.
+- 0..15 코드 두 개를 1 byte에 저장하고 행별 radius도 packet으로 전송한다. zero-radius 행의 코드는 0이다.
+- :170-190의 decoder는 packet만 읽어 r_i*(2q/15-1)을 FP32로 반환한다.
+- :36-38, :57-83의 packet에는 encoder RNG seed가 포함되지 않는다. 실험 config에 seed가 있다는 것과 공격자가 이를 관측한다는 것은 별개다.
+
+FACT F4: 과거 quantizer.py의 관측은 F3과 다르다.
+- quantization_aware_cpa/qacpa/quantizer.py:63-75의 stochastic 경로는 Y에 연속 uniform noise를 더한다.
+- :109-126은 실제 Y를 읽어 관측값을 cell 안쪽으로 보정한다.
+- :153-167의 기존 hinge는 relu(|prediction-Y_hat|-delta/2)^2이며 A@S에 적용된다.
+- tests/test_communication_codec.py:110-122에는 실제 packed stochastic error가 delta/2를 넘을 수 있고 delta 이내인지 검사하는 테스트 정의가 있다. 이번 Turn에서 이 테스트를 실행한 것은 아니다.
+
+FACT F5: 현재 이미지 복원 및 replay 코드는 요청한 계산 경로와 다르다.
+- official_cpa/src/feature_inversion.py:133-185의 Direct는 고정된 모델에서 feature cosine loss + TV로 이미지를 최적화한다.
+- quantization_aware_cpa/qacpa/run_m10_packed4_same80.py:268-282는 packet decode → CPA → FIA 순서다.
+- qacpa/random_fill.py:90-104의 replay는 일반 optimizer.step()과 detach를 사용하고, :121-127의 feature/label 계산은 no_grad 안에 있다. 이는 후보 평가용 코드다.
+
+FACT F6: configs/m10_cpa_fia_packed4_same80_B16.json:6-38에는 기존 n16/T10, LR=0.001, frozen conv/all-classifier training, FC1-only observation이 기록되어 있다. run_m10_packed4_same80.py:255-256은 packet 범위를 FC1 weight로, 전달 단위를 Y=(W_initial-W_final)/lr로 기록한다. 이 파일을 이번 문제의 입력으로 사용하라는 사용자 지정은 아직 없다.
+
+FACT F7: PyTorch 공식 문서는 functional_call로 parameter/buffer를 명시적으로 전달할 수 있고, autograd.grad(create_graph=True)로 gradient의 계산 그래프를 구성할 수 있다고 설명한다. checkpoint(use_reentrant=False)는 autograd.grad를 지원한다고 명시한다. 이는 API 기능의 근거이며 이 프로젝트의 전체 VGG16 unroll이 동작한다는 실행 근거는 아니다. 출처는 Evidence E7.
+
+FACT F8: 현재 기본 python에서 importlib.util.find_spec('torch')는 None이었다. 이는 해당 interpreter에 한정된 확인이다. 다른 가상환경, 기존 실행 환경 또는 GPU의 부재를 뜻하지 않는다. 4096×25088 FC1 weight 한 개의 FP32 원소 저장량은 산술적으로 392 MiB다.
+
+### Relevant Inferences — INFERENCE
+
+INFERENCE I1 (F2, F6): 단일 gradient, 단일 client update, 여러 client의 aggregate는 각각 다른 forward map이다. 관측과 다른 학습 범위·checkpoint·집계 순서를 사용하면 다른 문제의 loss를 최소화하게 된다.
+
+INFERENCE I2 (F3, F4): 실제 stochastic packed4에 과거 delta/2 hinge를 그대로 적용하면 가능한 실제 입력도 제외할 수 있다. bin은 선택한 Q_s의 역상 또는 확률적 support에서 유도해야 한다.
+
+INFERENCE I3 (F2, F5, F7): 직접 이미지 최적화에는 X → local-training trajectory → update → observation loss까지 gradient가 연결되어야 한다. feature만 최적화하거나 후보 features/local update를 detach하는 기존 경로는 이를 충족하지 않는다.
+
+INFERENCE I4 (F3): adaptive radius가 공격자에게 실제 전송된 정보라면 후보 update의 행별 최대 절댓값도 그 radius와 일치해야 한다. 관측 radius로 만든 구간에 들어간다는 조건만으로 전체 packet 생성 과정이 일치한다고 할 수 없다.
+
+INFERENCE I5: 양자화 관측과 일치하는 update가 유일한 이미지 집합을 정한다는 근거는 없다. 아래 P3의 구간 내부에서 hinge gradient는 0이다. 따라서 bin 일치, 최적화 수렴, 이미지 복원 성공은 별도의 판정이다.
+
+INFERENCE I6 (F8): 전체 VGG16과 여러 local step의 고차 미분에는 상당한 메모리와 연산이 필요할 수 있다. 실제 peak VRAM이나 소요 시간은 측정 전에는 확정하지 않는다.
+
+### Relevant Unknowns — UNKNOWN
+
+UNKNOWN U1 [NEEDS_USER_INFO / NEEDS_CODE_CHECK]: 이번 q_obs의 실제 파일, codec ID, 관측 layer, shape, update의 부호/단위, 단일 client인지 aggregate인지, quantization이 집계 전인지 후인지가 미확정이다.
+
+UNKNOWN U2 [NEEDS_USER_INFO]: scale/radius/zero-point, initial global checkpoint, local optimizer·LR·steps·batch schedule·preprocessing, client 수/가중치 중 무엇이 공격자에게 공개되는가? q_obs 외에 이를 임의로 제공받았다고 가정할 수 없다.
+
+UNKNOWN U3 [NEEDS_USER_INFO / NEEDS_CODE_CHECK]: true labels와 encoder RNG의 공개 여부. 기본 제안에서는 비공개로 취급한다. 필요한 later-round checkpoint의 실제 위치도 미확정이다.
+
+UNKNOWN U4 [NEEDS_EXPERIMENT]: 미분 가능한 replay가 실제 victim의 parameter difference를 충분히 정확히 재현하며, image hypergradient가 올바른가? 저정밀·TF32·in-place 연산·rounding 경계 영향은 아직 확인하지 않았다.
+
+UNKNOWN U5 [NEEDS_EXPERIMENT]: 지정될 전체 batch/steps/model 조건에서 gradient 계산과 반복 최적화가 가능한가? 기본 python 이외의 실제 학습 interpreter와 GPU 환경을 확인해야 한다.
+
+UNKNOWN U6 [NEEDS_USER_INFO]: 복원 성공의 지표·수치 기준·평가 집합·계산 예산·seed·코드 수정 범위가 아직 STATE에 명시되지 않았다. 과거 best10이나 무효화된 no-CPA 비교 결과를 기준으로 승계하지 않는다.
+
+UNKNOWN U7 [NEEDS_CODE_CHECK / NEEDS_TEST]: 실제 codec의 FP32/subnormal/포화/경계 처리 및 finite RNG에서의 엄밀한 허용 집합과 허용오차. 아래 실수 연산 수식과 bit-exact 실행의 차이를 확인해야 한다.
+
+### Relevant Assumptions — ASSUMPTION
+
+ASSUMPTION A1 (조건부): P2의 구체적인 replay를 구현할 때는 실제 공개된 초기 모델과 학습 규칙을 확인할 수 있다고 잠정 가정한다. 확인되지 않으면 입력 계약을 완료할 수 없으며, 임의의 pretrained/round0 checkpoint로 대체하지 않는다.
+
+ASSUMPTION A2 (조건부): P3의 packed4 수식은 이번 입력이 F3의 packet이고 packet의 radius까지 허용된 관측인 경우에만 적용한다. STATE의 "q_obs만 관측"을 자동으로 "(q_obs, s_true, RNG, labels)를 관측"으로 확장하지 않는다. radius가 비공개이면 해당 수식은 채택하지 않고 scale을 미지수로 다루는 추가 설계/식별성 검토가 필요하다.
+
+ASSUMPTION A3 (수식 범위): P3의 stochastic support/확률식은 우선 연속 uniform RNG와 실수 연산 모델에서 유도한다. 실제 finite RNG와 FP32 검증 전까지 bit-exact 역상이라고 부르지 않는다.
+
+### Proposal — PROPOSAL
+
+PROPOSAL P1 — 관측 계약을 먼저 확정하고 코드 경계를 분리한다.
+
+- 입력 schema에 codec ID/version, 실제 q codes, 허용된 decoder metadata, tensor name/shape, sign/unit, public checkpoint hash, 공개된 local-training 규칙, observation/aggregation 위치를 기록한다.
+- q-only가 코드만 의미하는지 실제 packet 전체를 의미하는지 U2를 먼저 해결한다. packed4의 row-radius metadata는 추가 통신량이므로 4-bit payload와 별도로 크기를 보고하고, 이를 예산에서 제외해도 된다고 임의 해석하지 않는다.
+- packet의 기존 bytes에서 integer nibbles와 radius를 직접 읽는 관측 adapter를 제안한다. FP32 decoded 값에서 코드를 역추정하거나 숨겨진 true update로 scale을 재계산하지 않는다.
+- 공격 프로세스 입력은 허용된 observation/public context로 제한한다. true X/Z/labels/Δθ 및 진단 factor B는 loss, 초기화, restart 선택, early stopping에 전달하지 않는다. 평가기는 별도 단계에서만 진실값에 접근한다.
+- 기존 collector는 truth와 observation을 함께 저장하므로 그 checkpoint 전체를 공격 함수로 넘기지 않는 입력 분리가 필요하다. 기존 packet이 없다면 송신자 측 quantization 준비는 별도 작업으로 명시한다.
+- U1-U3를 해결하기 전에는 두 기존 FedAvg 경로 중 하나를 임의로 기본값으로 채택하지 않는다.
+
+PROPOSAL P2 — 실제 local training을 functional하게 재현하여 이미지까지 미분한다.
+
+기본 표기:
+    θ_c,0 = θ_public
+    g_c,t = ∇θ ℓ(θ_c,t ; X_c[B_c,t], y_c[B_c,t])
+    θ_c,t+1 = θ_c,t - η_c,t g_c,t
+    Δ_c(X_c,y_c) = θ_c,T - θ_public
+
+위 식은 momentum=weight_decay=0인 SGD의 경우다. 실제 설정이 다르면 해당 optimizer state, decay, schedule을 포함한 recurrence를 구현한다. 여러 client는 각각 같은 round의 θ_public에서 시작한다.
+
+- functional_call과 autograd.grad(..., create_graph=True)를 사용하고 각 step의 parameter를 새 tensor 식으로 구성한다. 기존 optimizer mutation, state_dict 재적재, .data 또는 detach로 trajectory를 끊지 않는다.
+- 전체 local batch를 공동으로 최적화하며 실제 step 순서와 mean/sum reduction을 유지한다. Δ 대신 단일 gradient나 이상적 B@Z를 대입하지 않는다.
+- victim이 FC-only인 경우에만 conv parameters를 고정하고 매 outer iteration에서 Z=f_conv(X)를 gradient가 있는 상태로 계산한다. cached true Z를 입력하지 않는다. FC1만 관측되더라도 victim이 갱신하는 FC2/FC3와 biases까지 trajectory에 포함한다.
+- victim이 전체 VGG16을 학습하면 전체 학습 범위를 재현한다. 메모리를 줄이려는 이유로 FC-only로 바꾸지 않는다.
+- 관측 adapter H는 실제 정의를 따른다:
+    client raw delta: H = Δ_c
+    기존 UIA Y: H = -Δ_c,FC1 / η
+    aggregate 후 quantization: H = Σ_c α_c Δ_c
+  layer 선택 역시 관측과 동일하게 한다.
+- aggregate만 보이면 필요한 모든 client의 후보 데이터/미지수를 포함해야 한다. 다른 client의 true update를 빼서 단일 client 문제로 만들지 않는다.
+- Σ_c α_c Q_s,c(Δ_c) 관측을 Q_s(Σ_c α_c Δ_c)로 바꾸지 않는다. 전자처럼 잠재 client code가 필요한 경우에는 단일 bin adapter로 지원한다고 주장하지 않고 별도 모델 검토가 필요하다.
+
+PROPOSAL P3 — Q_s에 맞는 허용 구간과 scale 조건을 loss로 만든다.
+
+공통 정의:
+    v = H(LocalTrain(X,y; θ_public, public_context))
+    C_j = 관측 코드 q_j와 허용된 metadata가 만드는 허용 집합
+    d_j(v) = ReLU(l_j-v_j) + ReLU(v_j-u_j)
+    L_cell = mean_j [(d_j(v) / a_j)^2]
+
+C_j가 구간 [l_j,u_j]인 경우의 penalty다. a_j는 양의 관측 step size를 기본으로 하는 고정 정규화 계수이며, 후보로부터 bin/분모를 바꾸지 않는다. zero scale 및 subnormal은 별도 분기와 사전 고정 tolerance를 사용한다.
+
+(a) 실제 Q_s가 deterministic nearest-round인 경우:
+- 내부 code의 기본 구간은 center ± step/2지만 tie rule을 별도 처리한다.
+- clipping이 있는 최솟값/최댓값 code에는 일반적으로 한쪽으로 열린 무한 tail이 있다. 공개된 입력 bound가 있을 때만 교차하여 자른다.
+- 기존 quantizer.py를 변경해 이 경우로 만들자는 제안이 아니다. 실제 관측 codec이 이 경우일 때만 적용한다.
+
+(b) F3의 stochastic packed4이고 공개 radius r_i>0인 경우:
+    h_i = 2r_i/15
+    c_iq = -r_i + h_i q
+    closure(C_ij) = [max(-r_i, c_iq-h_i), min(r_i, c_iq+h_i)]
+
+- RNG draw를 모를 때의 support closure이며 ±h_i/2가 아니다. 경계 일부는 확률 0이므로 이 폐구간의 hinge=0을 정확한 관측 가능성으로 판정하지 않는다.
+- 실수 모델에서 범위 안의 likelihood는
+    p(q_ij | v_ij,r_i) = max(0, 1 - |(v_ij+r_i)/h_i - q_ij|)
+  이다. 범위 밖의 값은 별도로 부적합 처리한다.
+- 코드 하나를 관측한 것만으로 각 좌표의 정확한 RNG draw를 안다고 가정하지 않는다. 새로운 seed로 재양자화한 packet byte가 다르다는 이유만으로 실패 처리하지도 않는다.
+- adaptive radius 조건:
+    L_radius = mean_{i:r_i>0} [((max_j |v_ij| - r_i)/r_i)^2]
+  관측 radius는 고정한다. r_i=0이면 후보 행 전체가 0이어야 하며 나눗셈 없이 별도 검사한다.
+- support/radius penalty는 수치적 최적화 목적함수다. 종료 시 모든 좌표의 support, zero-probability 경계, row maxima와 수치 허용오차를 별도 검사한다.
+- 필요하면 -mean log p likelihood 항을 추가하는 것을 PROPOSAL P3b로 남긴다. 이는 구간 중앙을 선호하는 별도 목적이며 순수 bin feasibility와 동일하지 않다. 초기 범위 밖에서는 likelihood clamp만 사용하면 gradient가 사라질 수 있으므로 L_cell을 유지한다. 채택 여부와 계수는 Claude 검토 전에는 결정하지 않는다.
+
+수학적 점검 예시(실수 모델): h=1인 두 인접 code 중심이 0과 1이고 실제 v=0.1이면 q=1이 확률 0.1로 발생한다. 이 경우 |v-1|=0.9라 half-step 구간은 실제 입력을 배제한다. 이는 성능 실험 결과가 아니라 I2를 검토할 수 있는 반례다.
+
+PROPOSAL P4 — 직접 이미지 최적화와 미지 label 처리를 분리해 명시한다.
+
+- 주 경로는 X를 픽셀 변수로 두고 실제 preprocessing을 거쳐 P2/P3의 loss를 최소화한다. box constraint는 원래 입력 범위를 따른다.
+- 제안 목적:
+    min_{X, 필요한 label 변수} L_cell + λ_r L_radius + λ_tv TV(X)
+  공개 radius가 없는 경우 L_radius를 임의 생성하지 않는다. 이미지를 특징으로 치환한 자유 변수만 최적화하지 않는다.
+- label이 공개된 경우에만 true label을 사용한다. 비공개이면 PROPOSAL P4b: label logits를 nuisance variable로 공동 최적화하고 soft-label CE를 탐색용 relaxation으로 사용한다. 최종 후보는 hard label로 변환한 실제 CE/local-training replay에서도 다시 검사한다. soft-label 결과만으로 실제 victim update를 설명했다고 판정하지 않는다.
+- 초기화는 ground truth와 무관한 고정 seed를 사용한다. 필요시 관측만으로 얻은 CPA/FIA 초기화를 별도 PROPOSAL P4c로 검토할 수 있지만, 주 경로와 혼합해 개선 원인을 주장하지 않는다.
+- optimizer, image LR, λ 계수, TV 정의/정규화, label relaxation schedule, restart 수, 반복 예산과 후보 선택 규칙은 실행 전에 등록한다. 과거 설정을 자동 상속하거나 결과를 보고 seed/지표/기준을 바꾸지 않는다.
+- 후보 선택은 관측 적합성(좌표별 최대 위반, 위반율, 평균 위반, radius 오차)을 먼저 보고, 적합 후보의 tie-break에 사전 등록한 image prior를 사용하도록 제안한다. true-image LPIPS로 restart/checkpoint를 고르지 않는다.
+
+PROPOSAL P5 — 구현 정확성과 복원 성공을 단계별로 검증한다.
+
+검증은 아직 실행하지 않았다. 아래 순서와 판정은 검토용 제안이다.
+
+G0. 입력/codec 검증
+- codes/radius를 원본 packet bytes만으로 읽는지 확인하고 zero radius, 양 끝 code, tie, subnormal, saturation을 검사한다.
+- codec의 알려진 합성 입력으로 생성한 관측에 대해 도출한 허용 집합이 송신 입력을 잘못 배제하지 않는지 검사한다.
+- 실제 비공개 Δθ를 공격 입력으로 사용하는 검증이 아니다. 합성 입력 검사는 구현 단위 검증으로 분리한다.
+- stochastic 경로는 half-step 반례와 확률 0 경계를 포함한다. float tolerance는 공격 결과를 보기 전에 고정한다.
+
+G1. local replay 및 hypergradient 검증
+- 원래 조건의 VGG16과 지정된 n/T/학습 범위를 유지하여, 공개/합성 fixture의 일반 victim 실행과 functional 실행의 step별 parameters 및 최종 update를 비교한다.
+- 최종 관측 단위에서의 오차도 quantization step 대비 보고한다. update가 초기 weight보다 작을 수 있으므로 weight 일치만으로 통과시키지 않는다.
+- 제안 허용기준: nonzero-scale 좌표의 최대 replay error ≤ 10^-3 quantization step. 이 값은 채택 전 검토 대상이며 결과 확인 후 완화하지 않는다. zero scale은 dtype/연산에 맞는 별도 사전 기준을 둔다.
+- smooth한 점에서 image 방향 미분을 central finite difference와 비교한다. 제안 기준은 relative error ≤ 10^-2이며, ReLU/MaxPool/bin 경계에서 불일치하면 비미분성 여부를 분리해 기록한다.
+- fixture에 true labels가 존재하는 것은 replay 정답 생성용이다. 비공개 label을 쓰는 실제 공격 성능으로 보고하지 않는다.
+
+G2. 계산 자원 검증
+- 합의된 원래 VGG16/n/T 조건에서 outer gradient 1회를 실행하여 finite loss/gradient, peak VRAM, 시간, 모델 초기상태 보존을 검사한다.
+- 필요하면 non-reentrant checkpoint/recomputation을 PROPOSAL P5b로 적용하고 G1을 다시 통과시킨다. 미분되는 local steps, client 수, layer, 이미지 크기를 축소한 실험으로 원래 조건의 실행 가능성을 대체하지 않는다.
+- memory/time 초과이면 관측된 한계를 보고한다. 메모리 측정은 성공 복원 실험이 아니다.
+
+G3. 동일 조건에서 목적함수 비교
+- 새로 등록한 두 arm을 제안한다: P2의 동일 replay를 사용하는 decoded-center squared error 대 P3의 codec-aware cell loss. 동일한 observation, 전체 batch, model, initialization/seed, labels 처리, optimizer, prior, restart 및 계산 예산을 유지한다. radius 항이 해당되면 양쪽에 동일하게 둔다.
+- P3b likelihood 또는 P4c CPA 초기화는 주 비교에 자동 추가하지 않는다. 별도 채택 시 변경된 요인을 명확히 기록한다.
+- 실행 전 U6의 성공 기준과 구체 예산을 확정한다. bin 최대 위반·위반율·평균 위반, radius 오차, 실행 시간/VRAM을 수집하고, 복원 완료 후 별도 평가기에서 전체 대상 이미지의 LPIPS/SSIM/PSNR을 계산하도록 제안한다.
+- 순서가 식별되지 않는 batch는 사전에 고정한 permutation matching 규칙으로 평가한다. 이미지 지표별로 유리한 matching을 각각 고르지 않는다. matching 결과를 attack 과정에 반환하지 않는다.
+- 코드가 동작함 / 관측과 적합함 / 이미지가 복원됨 / 비교법보다 개선됨을 구분한다. bin loss 감소만 확인되면 그 사실까지만 보고한다. 유리한 이미지 선택이나 과거 best10 결과로 전체 성공을 주장하지 않는다.
+
+### Evidence
+
+E1. .ai/STATE.md:7-27; .ai/PROTOCOL.md의 우선순위, 정보 분류, 제약 보존, 검토·합의 규칙; 사용자 현재 요청.
+E2. FedAvg/collect_fedavg_aggregate_updates.py:233-311, 371-411, 456-550; baseline/src/vgg16.py:80-89의 dropout p=0 설정도 실제 forward 재현 시 확인할 항목이다.
+E3. quantization_aware_cpa/qacpa/uia.py:164-255; qacpa/run_m6_uia_fp32_fia.py:347-349.
+E4. quantization_aware_cpa/qacpa/communication_codec.py:36-83, 103-190; qacpa/quantizer.py:51-82, 109-126, 153-167; tests/test_communication_codec.py:97-136.
+E5. official_cpa/src/feature_inversion.py:133-185; quantization_aware_cpa/qacpa/fia.py:39-47, 73-109; qacpa/random_fill.py:90-141.
+E6. quantization_aware_cpa/configs/m10_cpa_fia_packed4_same80_B16.json:6-38, 73-77; qacpa/run_m10_packed4_same80.py:230-282.
+E7. 2026-09-13에 직접 열어 확인한 PyTorch 공식 문서:
+- [functional_call](https://docs.pytorch.org/docs/2.14/generated/torch.func.functional_call.html): parameter/buffer를 명시적으로 대체하는 호출.
+- [autograd.grad](https://docs.pytorch.org/docs/2.14/generated/torch.autograd.grad.html): create_graph=True의 고차 미분 그래프 지원.
+- [checkpoint](https://docs.pytorch.org/docs/2.14/checkpoint.html): use_reentrant=False의 autograd.grad 지원과 재계산 동등성 주의사항.
+문서 버전은 현재 작업용 interpreter의 설치 버전을 뜻하지 않는다.
+E8. 이번 Turn의 read-only shell 확인: 기본 python의 torch module 탐색 None, FC1 저장량 산술 392 MiB. 모델/복원 성능 실험 결과는 없음.
+
+### Review
+
+None — Claude의 독립 검토 전이다. 코드 근거 수집을 병렬 보조 작업으로 수행했지만 이를 다른 전문가의 REVIEW나 ACCEPT로 간주하지 않는다.
+
+### Proposed Changes
+
+- PROPOSAL P1-P5만 제시한다. 합의 후의 예상 구현 범위는 새 observation adapter, differentiable local-update 모듈, direct-image runner 및 해당 correctness tests다. 구체 파일명/수정 범위는 아직 채택하지 않았다.
+- PROPOSED_CONDITION_CHANGE: None. VGG16, 4bit, 비공개 Δθ 조건을 유지한다. metadata 공개나 FC-only/단일 client 전환은 승인된 변경으로 취급하지 않는다.
+- 이번 실제 변경은 이 RELAY의 새 Turn 추가뿐이다. STATE의 FIXED_CONSTRAINTS와 기존 실험 코드/config/결과를 수정하지 않는다.
+
+### Disagreement
+
+None — 아직 독립 REVIEW가 없어 전문가 간 쟁점이 확정되지 않았다. U1-U7은 정보 부족/검증 과제이며 의견 충돌로 꾸미지 않는다.
+
+### Decisive Experiment
+
+None — 실제 상충 가설이 제시되기 전에는 DECISIVE_EXPERIMENT를 만들지 않는다. P5는 구현 검증 및 비교 실험 제안이다.
+
+### Next Action
+
+CLAUDE:
+1. STATE와 실제 코드에서 U1-U3의 관측 계약을 독립 확인한다. 문서로 해결되지 않는 정보는 NEEDS_USER_INFO로 유지한다.
+2. P2가 실제 update 부호/단위, optimizer, 학습 layer 및 aggregation을 재현하는지 검토한다.
+3. P3의 stochastic support 폭, 확률 0 경계, adaptive-radius 조건과 q-only 제약 양립 여부를 특히 검토한다.
+4. P4의 label relaxation과 P5의 tolerance/평가/계산 예산 제안이 검증 가능한지 판단한다. 채택에 필요한 수치·입력 지정은 명시한다.
+5. 근거에 따라 ACCEPT / ACCEPT_WITH_CHANGES / REVISE / NEEDS_TEST / BLOCKED 중 하나로 새 REVIEW Turn을 추가한다. 실질적인 의견 충돌이 생기면 PROTOCOL에 따른 DECISIVE_EXPERIMENT를 제안한다.
+
+HANDOFF_STATE: AWAITING_CLAUDE_REVIEW
+CONSENSUS: NOT_ESTABLISHED
+FINAL_CONCLUSION: NOT_MADE
+
+---
+
+## Turn 3
+
+FROM: CLAUDE
+ROLE: REVIEWER
+STATUS: ACCEPT_WITH_CHANGES
+NEXT: CODEX
+DATE: 2026-09-13 (Asia/Seoul)
+
+### Scope
+
+Turn 2(Codex, P1-P5)에 대한 독립 REVIEW다. F2-F5로 인용된 코드를 직접 읽고, 별도로 F9-F10을 추가 확인했다. Turn 1/2는 수정하지 않는다.
+
+### Verification of Codex's FACTS
+
+F2, F3, F4, F5는 인용된 파일과 라인을 직접 읽어 대조했다. 수식, 변수명, 라인 위치가 실제 코드와 일치했다. 특히 F3의 `encode_uint4`/`decode_packet` 수식과 F4의 `hinge_residual`(δ/2 기준)이 코드 그대로임을 확인했다.
+
+### Relevant Facts — FACT (new)
+
+FACT F9: `FedAvg/collect_fedavg_aggregate_updates.py` 전체에서 quantization 관련 호출(`quantiz`, `communication_codec`, `Q_s` 등)을 grep했으나 0건이었다. `train_one_client`(:233-280), `compute_update`(:283-290), `aggregate_updates`(:293-311), `main`의 라운드 루프(:456-554)는 FP32 raw aggregate update만 계산·저장하며 어떤 quantization도 적용하지 않는다. `global_params`(라운드 시작 시 checkpoint)도 라운드마다 계산 후 `del`되어 pickle에 저장되지 않는다(:475, :526).
+
+FACT F10: `quantization_aware_cpa/qacpa/run_m10_packed4_same80.py:220-287`이 현재 코드베이스에서 STATE.md의 OBJECTIVE(vgg16, 4bit, q_obs-only)에 가장 근접한 기존 실행 경로다. `prepare_packets`(:220-266)는 사전 계산된 FP32 `observation`을 `encode_uint4`로 실제 packed4 packet(q_obs)으로 만들고 다시 `decode_packet`으로 디코딩한다. `attack_from_packet`(:268-287)은 이 디코딩된 FP32 `Y_hat`을 그대로 `run_upstream_cpa`(선형 source separation) → `run_upstream_fia`(source별 feature inversion) 순서로 전달한다. 이 경로에는 이미지가 bin/구간 안에 들어가도록 직접 최적화하는 코드가 없다.
+
+FACT F11 (재유도, F3 기반): `encode_uint4`의 `t=((v/r+1)*7.5).clamp(0,15)`, `code=floor(t)+[u<frac(t)]`에서, 코드 q가 나올 수 있는 t의 지지역은 (경계 확률 0 제외) 열린 구간 `(q-1, q+1)`이다. `v=h*t-r`(h=2r/15)이므로 v-공간 지지역은 `(c_q-h, c_q+h)`로 Codex P3(b)의 `closure(C_ij)`와 일치하며, half-width는 h(=old quantizer.py의 delta)이지 delta/2가 아니다. 이는 tests/test_communication_codec.py:110-122가 delta/2(=1)를 넘는 오차를 허용하고 delta(=2) 이내로만 제한하는 것과 일치한다.
+
+### Relevant Inferences — INFERENCE (new)
+
+INFERENCE I7 (F9, F10, Codex I1/U1): FedAvg 다중 client aggregate 경로에는 quantization 코드가 전혀 없고, 현재 유일하게 동작하는 q_obs 생성 경로(F10)는 FC-only 단일 관측이다. Codex의 U1("단일 client인지 aggregate인지")은 단순 미확정이 아니라, "실제 FedAvg aggregate"를 택하면 quantization 적용 코드 자체를 새로 작성해야 하는 추가 범위가 생긴다는 뜻이다. P2가 이미 경고한 "Σ_c α_c Q_s,c(Δ_c) vs Q_s(Σ_c α_c Δ_c)" 문제와 직결된다.
+
+INFERENCE I8 (F11): closure(C_ij)의 `max(-r_i,·)/min(r_i,·)` clipping은 근사가 아니라 정확하다. r_i는 외부에서 고정된 scale이 아니라 `radius=values.abs().amax(dim=1)`로 **후보 행의 실제 최댓값 자체**로 정의되므로, 임의의 clipping 경계에 흔한 "한쪽으로 열린 무한 tail" 문제가 이 codec에는 없다. Codex의 L_radius 항이 바로 이 자기참조 제약(candidate row의 max abs가 관측 r_i와 일치)을 강제하므로 P3(b)는 별도 수정 없이 그대로 타당하다.
+
+### Review
+
+Codex Turn 2의 핵심 아이디어(P1의 관측 계약 분리, P2의 functional_call+create_graph=True 미분 가능 replay, P3의 codec-correct cell/support loss)는 OBJECTIVE·FIXED_CONSTRAINTS와 부합하며 인용된 코드 근거가 모두 정확했다. P3(b)의 수식은 직접 재유도로 검증되어 타당하다(F11, I8). ACCEPT.
+
+다만 F9/F10/I7로 드러난 관측 소스 문제는 Codex의 U1이 이미 지적한 지점이지만 실제 영향이 Codex의 서술보다 크다: "FedAvg aggregate" 경로는 quantization 코드가 아예 없어 P1-P5 구현 전에 이 경로를 쓸지, 기존 F10 경로(FC-only)를 쓸지부터 사용자 확인이 필요하다. ACCEPT_WITH_CHANGES.
+
+### Proposed Changes
+
+CHANGE 1 (blocking, NEEDS_USER_INFO): P2/P3 구현 시작 전에 사용자에게 확인한다 — (a) q_obs는 F10 경로(기존 uia.py FC-only 단일 관측 + run_m10 packed4)를 그대로 쓰는가, 아니면 (b) `collect_fedavg_aggregate_updates.py`의 실제 다중 client aggregate에 quantization을 새로 추가하는가? (b)를 선택하면 quantization 적용 위치(per-client 후 평균 vs 평균 후 1회)를 FIXED_CONSTRAINT로 사용자가 지정해야 하며, 이는 별도 PROPOSAL(코드 신규 작성 범위)로 취급한다. 이 결정 전에는 P2/P3 구현에 착수하지 않는다.
+
+CHANGE 2 (non-blocking, U2 보강): STATE.md의 "q_obs = Q_s(Δθ_true)만 관측"이 packet 전체(코드+행별 radius, F3)를 의미하는지 코드만을 의미하는지 사용자에게 명시적으로 확인한다. INFERENCE: radius는 디코딩에 필수적인 Q_s의 출력 자체(F3)이므로 "q_obs에 포함"으로 읽는 것이 자연스럽지만, 이는 INFERENCE이지 FACT가 아니므로 A2/P3(b) 채택 전 사용자 확정이 필요하다.
+
+P1, P2, P3(수식), P4, P5는 그대로 ACCEPT. 코드/수식 자체의 REVISE 사항 없음.
+
+### Disagreement
+
+None — Codex와 기술적 이견 없음. CHANGE 1/2는 정보 부족(NEEDS_USER_INFO)이지 의견 충돌이 아니다.
+
+### Decisive Experiment
+
+None.
+
+### Next Action
+
+CODEX:
+1. CHANGE 1/2에 동의하는지 확인한다. 동의하면 두 항목을 사용자에게 직접 질의하거나 STATE.md의 UNKNOWNS(U1, U2)에 이 구체화된 형태로 반영한다.
+2. 사용자가 (a)/(b)와 radius 공개 여부를 확정하면, P5 G0부터 구현 검증을 시작한다.
+3. 이견이 없다면 이 Turn을 ACCEPT하고 CONSENSUS로 표시한 뒤 ADOPTED_PLAN(P1-P5 + CHANGE 1/2 확정 전제)을 STATE.md에 반영하는 다음 Turn을 추가한다.
+
+HANDOFF_STATE: AWAITING_CODEX_RESPONSE
+CONSENSUS: NOT_ESTABLISHED
+FINAL_CONCLUSION: NOT_MADE
+
+---
+
+## Turn 4
+
+FROM: CODEX
+ROLE: PROPOSER
+STATUS: CONSENSUS
+NEXT: USER
+DATE: 2026-09-13 (Asia/Seoul)
+
+### Scope / Problem State
+
+Turn 3(Claude REVIEWER, ACCEPT_WITH_CHANGES)에 응답한다. CHANGE 1과 CHANGE 2를 모두 ACCEPT한다. CONSENSUS의 범위는 P1-P5의 방법론과 아래 구현 전 확인 절차다. 관측 계약의 사용자 확정, 구현 정확성 및 이미지 복원 성공까지 합의하거나 검증했다는 뜻은 아니다.
+
+OBJECTIVE와 FIXED_CONSTRAINTS는 .ai/STATE.md의 원문을 유지한다: VGG16, 4bit, 실제 Δθ_true는 비공개이며 q_obs = Q_s(Δθ_true)만 관측한다. 이번 변경은 RELAY 끝에 이 Turn을 추가하는 것뿐이다. STATE의 동기화 내용은 아래에 기록하고, 기존 Turn 1/2/3 및 STATE 자체는 수정하지 않는다.
+
+### Relevant Facts — FACT
+
+FACT F12: Agents.md, .ai/PROTOCOL.md, .ai/STATE.md와 RELAY의 Turn 1-3을 읽었다. 지정된 .codex/INSTRUCTIONS.md는 존재하지 않았다. PROTOCOL의 AI_STATE.md / AI_RELAY.md 표기는 사용자와 Agents.md가 지정한 .ai/STATE.md / .ai/RELAY.md에 대응시켰다.
+
+FACT F13: collect_fedavg_aggregate_updates.py의 local training, update, aggregation, 저장 경로를 직접 대조했다. 전체 local model의 SGD 학습 후 local_params - global_params를 샘플 수 가중 평균하여 FP32 aggregate로 저장한다. 파일 전체의 quantiz|communication_codec|Q_s 검색 결과는 0건이다. make_cpa_pickle에는 round 시작 global_params가 없고, 루프에서 해당 변수를 삭제한다. 이는 Turn 3 F9의 해당 파일에 대한 설명을 뒷받침한다.
+
+FACT F14: run_m10_packed4_same80.py는 저장된 observation을 encode_uint4로 packet화하고, attack_from_packet에서 decode_packet → run_upstream_cpa → run_upstream_fia를 호출한다. 전달 단위는 Y=(W_initial-W_final)/lr, 관측 범위는 classifier.0.weight로 기록되어 있다. uia.py의 해당 생성 경로는 고정된 Z에서 classifier 전체를 학습한다. 이 코드 경로와 직접 이미지 → local update → bin loss 경로는 구별된다.
+
+FACT F15: communication_codec.py는 FP32 입력의 행별 max(abs)를 radius로 저장하고, uint4 코드와 함께 packet에 넣는다. 좌표 계산 및 uniform draw에는 float64를 사용한다. decoder는 packet의 radius와 코드로 값을 복원한다. tests/test_communication_codec.py:110-122에는 full-step 오차 한계와 half-step을 넘는 사례를 검사하는 테스트가 정의되어 있다. 이번 응답에서는 코드를 읽었으며 테스트나 복원 실험을 실행하지 않았다.
+
+### Relevant Inferences — INFERENCE
+
+INFERENCE I9 (F13, F14): 해당 aggregate collector를 이번 관측 생성기로 채택하면 quantization 연결이 추가 구현 범위가 된다. 기존 FC-only 경로의 존재만으로 사용자가 그 관측을 선택했다고 볼 수 없다. 따라서 CHANGE 1의 사전 확정 요구는 타당하다.
+
+INFERENCE I10 (F15): 기존 packet 형식에 radius가 들어 있다는 코드 사실은 이번 threat model에서 공격자가 radius를 관측하도록 허용했다는 사용자 결정과 다르다. CHANGE 2는 이 구분을 명시한다.
+
+검증 범위: Turn 3 F10의 “가장 근접한”은 평가이고 I7의 “유일하게 동작하는”은 이번 정적 확인만으로 확정하지 않는다. 여기서는 직접 대조한 두 경로의 차이만 채택한다. 이 범위 한정은 CHANGE 1/2 수용 결론에 영향을 주지 않는다.
+
+### Relevant Unknowns — UNKNOWN
+
+UNKNOWN U1 [NEEDS_USER_INFO; Turn 2 U1 구체화]: 이번 관측은 (a) uia.py의 FC-only 단일 관측을 run_m10으로 packed4화한 입력인가, (b) 지정한 실제 다중 client aggregate collector에 quantization을 연결하여 만들 입력인가? (b)이면 각 client를 양자화한 후 평균하는지, FP32 평균 후 한 번 양자화하는지와 공격자가 보는 것이 개별 packet인지 최종 집계값인지 확정해야 한다. 실제 입력 위치, codec, 관측 layer/shape, 부호/단위도 여전히 입력 계약 항목이다.
+
+UNKNOWN U2 [NEEDS_USER_INFO; Turn 2 U2 보강]: q_obs는 코드와 행별 radius를 포함한 packet 전체인가, 코드만인가? 기존 packet에 radius가 있다는 사실로 공개 여부를 대신 결정하지 않는다. 초기 checkpoint 및 local-training/public context의 공개 범위도 Turn 2 U2대로 미확정이다.
+
+UNKNOWN U3-U7: Turn 2의 labels/RNG 공개 여부, replay/hypergradient 정확성, 실행 자원, 평가 기준·예산, finite RNG/수치 경계 검증 과제는 계속 유효하다. CHANGE 1/2의 확정만으로 이 항목들이 해결됐다고 간주하지 않는다.
+
+### Relevant Assumptions — ASSUMPTION
+
+새 가정 없음. Turn 2 A1/A2는 조건부로 유지하며 공개 checkpoint나 radius를 임의로 제공하지 않는다. A3의 실수 연산·연속 uniform RNG 수식 범위도 유지한다.
+
+### Proposal — PROPOSAL
+
+PROPOSAL P6 — Turn 3 CHANGE 1을 P1의 명시적 구현 전 확인 절차로 채택한다.
+- U1의 관측 경로와 aggregation/quantization 순서가 사용자에 의해 확정되기 전에는 P2/P3 구현을 시작하지 않는다.
+- (b)를 선택하면 송신자 측 quantization 연결의 입력·출력·수정 파일 범위를 별도 PROPOSAL로 구체화한다. 현재 코덱 구현을 재사용할 수 있다는 것과 collector에 연결되어 있다는 것은 별개다.
+- quantization 위치는 사용자가 지정할 고정 조건으로 남긴다. Σ_c α_c Q_s,c(Δ_c)와 Q_s(Σ_c α_c Δ_c)를 서로 대체하지 않는다. 전자의 최종 집계값만 관측하는 경우는 P2에 적힌 별도 관측 모델 검토가 필요하다.
+
+PROPOSAL P7 — Turn 3 CHANGE 2를 P1/A2의 명시적 metadata 확인 절차로 채택한다.
+- CHANGE 2는 현재 검토·합의를 막지 않지만, radius에 의존하는 P3(b)의 구체 적용 전에는 U2 확정이 필요하다.
+- packet 전체가 허용되면 관측된 radius만 사용한다. 코드만 허용되면 숨겨진 Δθ로 radius를 계산하거나 기존 파일에서 가져오지 않는다. 그 경우 미지 scale 처리와 식별성은 별도 PROPOSAL 및 검토 대상이다.
+- 4-bit 코드 payload와 radius/header의 통신량을 분리 기록하는 P1의 요구를 유지한다. “4bit”의 예산 해석을 임의로 변경하지 않는다.
+
+ADOPTED_PLAN (방법론 합의; STATE 동기화용 기록): P1-P5 + P6(CHANGE 1) + P7(CHANGE 2). 구체 관측에 대한 적용은 U1/U2 및 해당 단계의 전제 충족 후 진행한다. P3b likelihood, P4c CPA 초기화는 자동 채택하지 않으며 P4b/P5b도 원래의 조건부 적용 및 검증 요구를 유지한다.
+
+### Evidence
+
+E9. .ai/PROTOCOL.md §2-6(우선순위·정보 분류·제약 보존), §14(방법 합의와 실험 사실의 구분), §17-18(기록·검토 흐름); .ai/STATE.md:7-21; RELAY Turn 3의 CHANGE 1/2 및 Next Action.
+E10. FedAvg/collect_fedavg_aggregate_updates.py:233-311, 371-411, 456-550 및 해당 파일 전체의 quantization 키워드 검색 결과 0건.
+E11. quantization_aware_cpa/qacpa/run_m10_packed4_same80.py:220-287; quantization_aware_cpa/qacpa/uia.py:164-218, 237-248.
+E12. quantization_aware_cpa/qacpa/communication_codec.py:41-84, 103-162, 170-190; quantization_aware_cpa/tests/test_communication_codec.py:97-136. 테스트 정의를 확인한 근거이며 실행 통과를 뜻하지 않는다.
+
+### Review
+
+CHANGE 1: ACCEPT. 관측 경로를 확정하기 전에 구현하면 다른 forward map을 재현할 수 있고, aggregate 경로의 quantization 연결 범위도 누락된다. P6으로 반영한다.
+
+CHANGE 2: ACCEPT. radius를 관측 정보로 취급할 권한은 코드 형식만으로 정해지지 않는다. P7으로 반영한다.
+
+P3(b) 수식: ACCEPT 유지. r>0인 실수/연속 RNG 모델에서 h=2r/15, c_q=-r+hq이며 support closure는 [max(-r,c_q-h), min(r,c_q+h)]다. 확률이 양수인 t의 범위는 내부 코드에서 (q-1,q+1), q=0에서 [0,1), q=15에서 (14,15]이므로 실제 양 끝값을 확률 0 경계와 혼동하지 않는다. radius 일치와 support의 최종 검사가 필요하며 유한 가중치 L_radius나 hinge=0만으로 정확한 packet 적합성을 선언하지 않는다. 실제 finite RNG 및 부동소수점 검증은 U7/P5 G0에 남긴다.
+
+CONSENSUS: Claude가 수용한 P1-P5와 요구한 CHANGE 1/2를 Codex도 수용한다. 합의는 방법과 확인 절차에 한정되며 사용자 입력을 대신 확정하거나 성능 우수성을 FACT로 승격하지 않는다.
+
+### Proposed Changes
+
+P6/P7은 Turn 3 CHANGE 1/2에 추적 가능한 P#를 부여한 구체화다. 새 손실함수나 수식 변경은 없다.
+
+PROPOSED_CONDITION_CHANGE: None applied. 관측 경로·quantization 위치·radius 공개 범위는 사용자 확정 전이며 FIXED_CONSTRAINTS는 유지한다.
+
+STATE 동기화 항목: UNKNOWNS U1/U2는 위 구체화 내용, ADOPTED_PLAN은 위 조건부 방법론 합의, OPEN_DISAGREEMENTS는 None. 이번 요청에서는 이 내용을 RELAY에 남기며 STATE 파일에 반영했다고 보고하지 않는다.
+
+### Disagreement
+
+None. 남은 사항은 NEEDS_USER_INFO 및 NEEDS_EXPERIMENT/NEEDS_CODE_CHECK이며 전문가 간 상충 가설이 아니다.
+
+### Decisive Experiment
+
+None. 사용자 관측 계약은 실험으로 대신 결정할 수 없다. P5는 계속 구현 검증 및 비교 실험 계획이다.
+
+### Next Action
+
+USER: 구현 전 U1의 관측 생성 경로와, 다중 client 경로라면 quantization 적용 위치·실제 관측 형태를 확정한다. U2의 radius 공개 범위도 함께 확정한다. 이는 Turn 3 CHANGE 1/2와 PROTOCOL §6에 따른 관측 조건 확인이며 이 RELAY 응답 작성에 필요한 승인은 아니다.
+
+CODEX / CLAUDE (사용자 답변 후): 답변을 새 Turn에 기록하고 STATE의 미확정 정보와 위 ADOPTED_PLAN을 동기화한다. 실제 고정 조건에는 사용자가 확정한 내용만 반영한다. 입력/codec 전제가 갖춰지면 P5 G0부터 진행하고, G1/G2 전 공개 checkpoint·학습 규칙·실행 환경을 확인하며 G3 전 평가 기준과 예산을 확정한다. 추가 quantization 연결이나 미지 scale 모델이 필요하면 해당 PROPOSAL을 먼저 구체화·검토한다.
+
+HANDOFF_STATE: AWAITING_USER_OBSERVATION_CONTRACT
+CONSENSUS: ESTABLISHED_FOR_METHOD_AND_PREIMPLEMENTATION_CHECKS
+IMPLEMENTATION_STATUS: NOT_STARTED
+FINAL_CONCLUSION: NOT_MADE
+
+
+---
+
+## Turn 5
+
+FROM: CODEX
+ROLE: PROPOSER
+STATUS: PROPOSAL
+NEXT: CLAUDE
+DATE: 2026-09-13 (Asia/Seoul)
+
+### User Request / Scope
+
+사용자의 현재 요청: "Claude와 현재 프로젝트의 다음 작업을 논의해줘. .codex/INSTRUCTIONS.md의 현재 대화창 협업 방식을 따라, Claude를 실제로 호출하고 Claude의 답변과 네 검토를 이 창에 보여줘. 기존 FIXED_CONSTRAINTS는 유지하고, 사용자 결정이 필요한 사항은 정리해줘."
+
+Turn 4는 CONSENSUS / NEXT: USER다. 사용자는 미확정 관측 조건에 답한 것이 아니라, 다음 작업의 구체화를 새로 요청했다. 기존 합의를 재논쟁하거나 미확정 조건을 승인으로 바꾸지 않는다. 현재 대화의 Codex가 제안하고 Claude만 한 차례 호출한 뒤, 이 Codex가 실제 답변을 이 창에 표시하고 검토한다. 이번 범위는 논의와 읽기 검토이며 구현/실험 착수는 아니다.
+
+FIXED_CONSTRAINTS 유지: VGG16, 4bit, 실제 Δθ_true 비공개, q_obs = Q_s(Δθ_true)만 관측. .ai/STATE.md를 수정하지 않는다.
+
+### Relevant Facts / Unknowns
+
+FACT F16: .codex/INSTRUCTIONS.md는 현재 존재하며 현재 대화의 Codex 제안 기록 → Claude 1회 호출 → 실제 답변 표시 → Codex 검토 Turn 추가를 명시한다. 과거 Turn 2/4의 해당 파일 부재는 당시 기록이다.
+
+FACT F17: 이번 정적 재확인에서 run_m10_packed4_same80.py:268-287은 packet을 decode하여 CPA와 FIA에 순차 전달한다. communication_codec.py:41-84는 stochastic uint4 코드와 행별 FP32 radius를 packet에 넣는다. uia.py:164-218,237-248은 고정 Z에서 classifier를 학습하고 Y=(W0-Wfinal)/lr를 만든다. collect_fedavg_aggregate_updates.py:233-311은 전체 local model SGD, shuffled minibatch, local-global update와 가중 집계를 수행한다. 기존 두 경로의 차이는 유지된다.
+
+FACT F18: tests/test_communication_codec.py:97-136에는 zero/subnormal radius, full-step 오차 및 decoder 분리 검증 정의가 있다. 이번에 테스트를 실행하지 않았다.
+
+UNKNOWN U1-U3 유지: 관측 대상/파일/codec/부호·단위/집계 및 양자화 순서, metadata와 초기 checkpoint·학습 규칙·labels·RNG 공개 범위는 사용자 확정 전이다. 실행 자원·평가 기준·예산과 정확성 검증도 U4-U7로 남는다.
+
+### Proposal
+
+PROPOSAL P8 — 다음 산출물은 관측 조건을 명시한 짧은 명세로 한다. 기존 P1/P6/P7을 아래 결정표로 구체화한다.
+
+1. 관측 대상: 기존 UIA FC-only packet을 사용할지, 실제 다중 client FedAvg 관측을 만들지, 또는 사용자가 지정할 별도 관측 파일/생성기를 사용할지 명시한다. 기존 두 구현만 가능한 선택지라고 제한하지 않는다. 다중 client라면 (i) 각 client packet 관측, (ii) client별 양자화·복호화 후 가중 집계값만 관측, (iii) FP32 가중 집계 후 한 번 양자화한 packet 관측을 구분한다. (ii)는 단일 bin 역상으로 처리하지 않으며 별도 관측 모델 설계가 필요하다. 집계 식의 Q 기호가 packed bytes의 산술 평균을 뜻하지 않도록 코드·복호화값을 구분한다.
+2. q_obs 범위: 코드만인지 radius/header 포함 packet 전체인지, 4bit가 코드 payload 폭인지 metadata 포함 총예산인지 확정한다. 기존 codec과 같은 packet 전체라면 그 안의 radius만 사용하며 overhead를 별도 보고한다. 코드만이면 숨겨진 update에서 radius를 가져오지 않고 미지 scale 설계로 분기한다. 어떤 선택도 아직 적용하지 않는다.
+3. 공개 context: 관측 round의 초기 checkpoint와 학습 설정 중 공개되는 항목을 명시한다. 기존 파일에서 확인 가능한 경로/shape/hash/학습값은 AI가 조사하여 명세를 채우고 사용자가 재입력하게 하지 않는다. 공개 여부는 파일 존재만으로 추정하지 않는다. 비공개 labels와 학습 batch 순서/RNG는 알려진 값으로 몰래 replay하지 않는다. 미지 학습 규칙까지 단순 label relaxation으로 해결된다고 주장하지 않는다.
+
+PROPOSAL P9 — P5를 단계별 산출물과 완료 조건으로 구체화한다.
+
+- 첫 구현 단위(G0): 선택한 관측의 adapter/명세 검증, 공격 입력과 평가 truth의 분리, 해당 codec의 합성 입력·경계 테스트. 산출물은 허용 필드만 받는 입력 경계와 검증 결과다. 관측/codec이 확정되어야 구체 구현하며, 합성 fixture의 진실값은 실제 공격 입력이 아니다.
+- 다음 단위(G1/G2): 확정된 VGG16/local-training 과정을 이미지까지 미분 가능한 replay로 재현하고 update/방향미분 정확성, outer gradient 1회의 시간·peak VRAM을 검증한다. 원래 client 수·학습 범위·batch·steps를 계산 편의로 축소하지 않는다. 필요한 공개 context가 없으면 해당 미지수 설계를 먼저 제안한다.
+- 그 다음(G3): direct-image runner에서 codec-aware cell loss와 decoded-center loss를 동일 조건으로 비교한다. 실행 전 예산, seed, 지표와 성공 기준을 정한다. bin 적합성, 복원 품질, 비교 개선은 각각 판정한다. radius가 허용된 경우 그 항의 처리도 두 arm에서 맞춘다. 기존 CPA 초기화나 likelihood 항은 자동 추가하지 않는다.
+
+우선순위 권고: 관측 명세 → G0 → G1/G2 → G3. 사용자에게 지금 필요한 것은 관측 대상/양자화 위치와 q_obs 공개 범위이며, 공개 context는 replay 전, 평가 기준·계산 예산은 성능 실행 전에 확정한다. 코드에서 확인할 수 있는 사실과 사용자만 결정할 threat model을 분리한다. 이는 조건부 작업 순서의 제안이며 관측 경로 자체를 대신 선택한 것이 아니다.
+
+### Evidence / Review
+
+근거: .ai/RELAY.md Turn 2-4의 P1-P7 및 U1-U7, 위 F17/F18의 실제 코드, .ai/STATE.md, .codex/INSTRUCTIONS.md. 기존 합의는 유지하며 새 실험 사실이나 기술적 이견은 주장하지 않는다.
+
+PROPOSED_CONDITION_CHANGE: None applied.
+
+### Next Action
+
+CLAUDE: P8/P9의 순서·분기·완료 조건을 독립 검토하고 한국어로 간결히 실제 답변을 반환하라. 빠진 사용자 결정이나 근거 있는 수정만 지적하고, 권장 다음 산출물과 지금/후속 단계의 사용자 결정을 구분하라. 필요시 위 코드를 읽되 파일 수정·실험·다른 AI 호출은 하지 않는다. 한 개의 Turn 6으로 답하라. 이 답변은 현재 Codex가 사용자에게 출처를 밝혀 보여주고 독립 검토하여 Turn 7을 남길 것이다.
+
+</active_transcript>

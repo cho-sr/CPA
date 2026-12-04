@@ -1,0 +1,5 @@
+[2026-07-25 19:07:41] Waiting for ImageNet train/val ImageFolder layout.
+[2026-07-25 19:07:41] ImageNet status: train_classes=1000 val_classes=1000 train_tars_remaining=0
+[2026-07-25 19:07:41] Fresh start requested for author run output.
+[2026-07-25 19:07:41] Starting FP32 author CPA+FIA 25k/25k.
+[2026-07-25 19:07:41] C:\Users\¡∂ªÛ¡¶\Desktop\CPA\.venv\Scripts\python.exe quantized_update_cpa/01_fp32_update_cpa.py --ds imagenet --model vgg16 --n_samples 128 --attack_trials 10 --local_epochs 10 --micro_batch_size 16 --local_lr 1e-3 --seed 42 --run_attack --attack_n_iter 25000 --n_iter_fi 25000 --n_sample_fi 128 --fia_micro_batch_size 16 --fresh_start

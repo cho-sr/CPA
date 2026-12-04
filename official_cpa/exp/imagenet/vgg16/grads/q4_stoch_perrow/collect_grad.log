@@ -1,0 +1,13 @@
+Collecting gradients with vgg16 model on imagenet with batch_sizes: [16, 32] for 5 batches
+
+Using Pretrained model for vgg16
+
+Collecting grads with batch size: 16
+Done!
+Data saved in ./exp/imagenet/vgg16/grads/q4_stoch_perrow/16.pickle
+
+Collecting grads with batch size: 32
+Done!
+Data saved in ./exp/imagenet/vgg16/grads/q4_stoch_perrow/32.pickle
+
+Runtime: 76.94 s

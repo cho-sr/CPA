@@ -1,0 +1,32 @@
+Collecting gradients with vgg16 model on imagenet with batch_sizes: [32] for 1 batches
+
+Using Pretrained model for vgg16
+
+Collecting grads with batch size: 32
+Done!
+Data saved in ./exp/imagenet/vgg16/grads/nodef/32.pickle
+
+Runtime: 12.02 s
+Collecting gradients with vgg16 model on imagenet with batch_sizes: [32] for 1 batches
+
+Using Pretrained model for vgg16
+
+Collecting grads with batch size: 32
+Done!
+Data saved in ./exp/imagenet/vgg16/grads/nodef/32.pickle
+
+Runtime: 10.87 s
+Collecting gradients with vgg16 model on imagenet with batch_sizes: [16] for 5 batches
+
+Using Pretrained model for vgg16
+
+Collecting grads with batch size: 16
+Collecting gradients with vgg16 model on imagenet with batch_sizes: [16] for 5 batches
+
+Using Pretrained model for vgg16
+
+Collecting grads with batch size: 16
+Done!
+Data saved in ./exp/imagenet/vgg16/grads/nodef/16.pickle
+
+Runtime: 56.90 s

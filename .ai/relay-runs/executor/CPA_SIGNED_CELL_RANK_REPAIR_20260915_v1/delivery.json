@@ -1,0 +1,28 @@
+{
+  "task_id": "CPA_SIGNED_CELL_RANK_REPAIR_20260915",
+  "plan_version": 1,
+  "to": "01a09e4d-51f3-7121-84e2-03a7a9ac3039",
+  "pid": 18272,
+  "sha256": "da1b04b625b213c6a4893bcb1f8ebf39e3c95ee26c193b4649ce3ddd9b52d569",
+  "state": "QUEUED",
+  "time": "2026-09-14T16:39:26.005234+00:00",
+  "runtime": {
+    "model": "gpt-5.6-luna",
+    "reasoning_effort": "xhigh",
+    "evidence": "state_5.sqlite matching saved thread and latest persisted rollout turn_context",
+    "turn_context_timestamp": "2026-09-14T14:25:37.543Z",
+    "fresh_threadsettings_log": "UNAVAILABLE",
+    "live_process_identity_verified": true,
+    "checked_at": "2026-09-14T16:39:26.001552+00:00",
+    "queue_ready": true
+  },
+  "folder": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\relay-runs\\executor\\CPA_SIGNED_CELL_RANK_REPAIR_20260915_v1",
+  "scope": "IMPLEMENTATION_REPAIR_AND_SMALL_CPU_TESTS",
+  "user_approved_model_exception": true,
+  "full_experiment_authorized": false,
+  "delivery_method": "codex queue to pinned existing Luna; historical Astra-only bridge and bindings unchanged",
+  "exit_code": 0,
+  "receipt": "Queued message 01a0a0c9-ab64-7a63-b6c5-59b2a1a309a9 for thread 01a09e4d-51f3-7121-84e2-03a7a9ac3039.",
+  "error": "",
+  "finished_at": "2026-09-14T16:39:26.371488+00:00"
+}

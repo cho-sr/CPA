@@ -1,0 +1,179 @@
+{
+  "c:\\users\\조상제\\desktop\\cpa\\.ai\\visible_test.md": [
+    {
+      "id": "07be9c03-06d9-4c35-a162-ca771edf2b8f",
+      "sha256": "8a6ae04b26a56e53620b4e86d7ecc4f5cc9cf598ade36bc2ec2d884eeae27901",
+      "to": "CLAUDE",
+      "turn": 1,
+      "state": "accepted",
+      "time": "2026-09-13T21:55:10.966120",
+      "receipt": {
+        "success": true,
+        "message": "“Peer handoff: visible CLI relay Turn 1 from Codex” → cpa-74 (another Claude session on this machine)",
+        "display": "“Peer handoff: visible CLI relay Turn 1 from Codex” → sent to cpa-74 — another Claude session on this machine",
+        "msg_id": "0f6c9c78-32df-43d6-90f4-7fc073835ea2"
+      }
+    }
+  ],
+  "c:\\users\\조상제\\desktop\\cpa\\.ai\\relay.md": [
+    {
+      "id": "cc372ae2-ef76-4e8c-8b7b-abba38ce7503",
+      "sha256": "12593333bd02d621ceb2075b73cdf11d4e02e97bdf9902f18612668839f13cf1",
+      "to": "CLAUDE",
+      "turn": 63,
+      "state": "accepted",
+      "time": "2026-09-20T18:22:17.089042",
+      "receipt": {
+        "success": true,
+        "transport": "host-queue",
+        "receipt": {
+          "id": "11a3a8ea-002c-40dc-b782-36442fda5ff6",
+          "state": "accepted",
+          "finished_ms": 1789896137188,
+          "delivery": {
+            "success": true,
+            "message": "“Deliver CODEX Turn 63 relay handoff” → cpa-62 (another Claude session on this machine; queued there — a [Cross-session delivery notice] follows if that session holds it (different permission mode: its user must approve first) or refuses it)",
+            "display": "“Deliver CODEX Turn 63 relay handoff” → sent to cpa-62 — another Claude session on this machine",
+            "msg_id": "bbdcdda3-8615-4e55-a7bb-2626039c2de3"
+          },
+          "folder": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\relay-runs\\host-queue\\claude-deliveries\\11a3a8ea-002c-40dc-b782-36442fda5ff6",
+          "exit_code": 0
+        }
+      }
+    },
+    {
+      "id": "841172d1-8b52-43f7-88dc-251bd180be8d",
+      "sha256": "095dbc237a0c934beafb9b0856fbb67b2dc915add1c8046d8559101f535eabb3",
+      "to": "CODEX",
+      "turn": 64,
+      "state": "accepted",
+      "time": "2026-09-20T18:27:46.523480",
+      "receipt": {
+        "queued": true,
+        "transport": "host-queue",
+        "receipt": {
+          "id": "ce0b6b51-7717-46e3-950f-c5071cbbe3cc",
+          "state": "accepted",
+          "finished_ms": 1789896466678,
+          "stdout": "Queued message 01a0be24-a5d8-79d3-97b7-61e41cd93063 for thread 01a0ba6e-a2f4-7323-8352-b1b66e5d8df3.\n",
+          "stderr": "",
+          "exit_code": 0
+        }
+      }
+    }
+  ],
+  "c:\\users\\조상제\\desktop\\cpa\\.ai\\relay-runs\\transport-smoke-20260919.md": [
+    {
+      "id": "d17bb279-6c76-4994-a6b3-45e42fa01446",
+      "sha256": "7c8d9ebee84bcd183ca66e4df5efd33bcb78da8febde7acd6fe9b3e500ce9407",
+      "to": "CLAUDE",
+      "turn": 1,
+      "state": "accepted",
+      "time": "2026-09-19T17:47:00.308609",
+      "receipt": {
+        "success": true,
+        "message": "“Deliver CODEX->CLAUDE Turn 1 relay handoff” → CPA Reviewer (another Claude session on this machine; queued there — a [Cross-session delivery notice] follows if that session holds it (different permission mode: its user must approve first) or refuses it)",
+        "display": "“Deliver CODEX->CLAUDE Turn 1 relay handoff” → sent to CPA Reviewer — another Claude session on this machine",
+        "msg_id": "6bdbe545-10a2-4dfa-9fa0-a09efda1d0eb"
+      }
+    },
+    {
+      "id": "0d594015-fe66-48f5-bb1b-7bd3250b1b19",
+      "sha256": "2dd5fc92e05ee2380703d9a23a07e3fa1055b8c49d0f30e0a93795b54eb07bdb",
+      "to": "CODEX",
+      "turn": 2,
+      "state": "accepted",
+      "time": "2026-09-19T17:47:52.612691",
+      "receipt": {
+        "queued": true,
+        "receipt": "Queued message 01a0b8d9-bd7a-75f3-a465-f4705a695ed3 for thread 01a0b8d6-6148-7462-ab7b-516f400cdff0."
+      }
+    },
+    {
+      "id": "f2e66c63-f651-49b9-afb6-1b642b407516",
+      "sha256": "5fad8952c28917e76525dcf03f0eb9c3aabce10c8d6dd41458ff106d87ac0bea",
+      "to": "CLAUDE",
+      "turn": 3,
+      "state": "accepted",
+      "time": "2026-09-19T17:51:41.526968",
+      "receipt": {
+        "success": true,
+        "message": "“Deliver CODEX->CLAUDE Turn 3 final notification” → CPA Reviewer (another Claude session on this machine; queued there — a [Cross-session delivery notice] follows if that session holds it (different permission mode: its user must approve first) or refuses it)",
+        "display": "“Deliver CODEX->CLAUDE Turn 3 final notification” → sent to CPA Reviewer — another Claude session on this machine",
+        "msg_id": "38e9ef0e-972c-485c-af19-cda6e23ee7ec"
+      }
+    }
+  ],
+  "c:\\users\\조상제\\desktop\\cpa\\.ai\\relay-runs\\transport-smoke-fixed-20260919.md": [
+    {
+      "id": "35f3d705-9581-4135-9885-bccc375b2f95",
+      "sha256": "b129bc3d17c9bd6a2f074b7fc137450dc395ec9d9eccc2d5b70ea0d3d110bf36",
+      "to": "CLAUDE",
+      "turn": 1,
+      "state": "accepted",
+      "time": "2026-09-19T21:00:44.852549",
+      "receipt": {
+        "success": true,
+        "transport": "host-queue",
+        "receipt": {
+          "id": "c011e777-ca40-45d9-aa45-2090bb60138d",
+          "state": "accepted",
+          "finished_ms": 1789819244995,
+          "delivery": {
+            "success": true,
+            "message": "“Deliver CODEX Turn 1 relay handoff” → CPA Reviewer (another Claude session on this machine; queued there — a [Cross-session delivery notice] follows if that session holds it (different permission mode: its user must approve first) or refuses it)",
+            "display": "“Deliver CODEX Turn 1 relay handoff” → sent to CPA Reviewer — another Claude session on this machine",
+            "msg_id": "988f0e37-58e7-413e-8662-a699abd5f678"
+          },
+          "folder": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\relay-runs\\host-queue\\claude-deliveries\\c011e777-ca40-45d9-aa45-2090bb60138d",
+          "exit_code": 0
+        }
+      }
+    },
+    {
+      "id": "75c311bb-094e-492c-83f9-5d046d8037c3",
+      "sha256": "e8392323261411f4aeb5acb5251e053714baa7b7e1b946c2e10794135a1fd720",
+      "to": "CODEX",
+      "turn": 2,
+      "state": "accepted",
+      "time": "2026-09-19T21:01:40.049505",
+      "receipt": {
+        "queued": true,
+        "transport": "host-queue",
+        "receipt": {
+          "id": "10e479ff-caa4-4482-bafa-8e7111ad28f1",
+          "state": "accepted",
+          "finished_ms": 1789819300159,
+          "stdout": "Queued message 01a0b98b-2c09-7290-8cf8-b48dc8ddcd8c for thread 01a0b981-5e68-7e83-8f9b-688085d4a2a0.\n",
+          "stderr": "",
+          "exit_code": 0
+        }
+      }
+    },
+    {
+      "id": "9a4fca63-d493-447f-8cfc-b85e9ce3b831",
+      "sha256": "4b03a24056861b8b8269b1c62edfab04e78f7fe99019982ba25ec9ef3ee888ac",
+      "to": "CLAUDE",
+      "turn": 3,
+      "state": "accepted",
+      "time": "2026-09-19T21:02:54.301534",
+      "receipt": {
+        "success": true,
+        "transport": "host-queue",
+        "receipt": {
+          "id": "2d0c18b6-df1a-4173-aee2-2ec93d3ceb16",
+          "state": "accepted",
+          "finished_ms": 1789819374472,
+          "delivery": {
+            "success": true,
+            "message": "“Deliver CODEX Turn 3 final notification” → CPA Reviewer (another Claude session on this machine; queued there — a [Cross-session delivery notice] follows if that session holds it (different permission mode: its user must approve first) or refuses it)",
+            "display": "“Deliver CODEX Turn 3 final notification” → sent to CPA Reviewer — another Claude session on this machine",
+            "msg_id": "6fd9773f-8a2f-490b-b736-87a05fed49e5"
+          },
+          "folder": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\relay-runs\\host-queue\\claude-deliveries\\2d0c18b6-df1a-4173-aee2-2ec93d3ceb16",
+          "exit_code": 0
+        }
+      }
+    }
+  ]
+}

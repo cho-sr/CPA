@@ -1,0 +1,23 @@
+{
+  "chunk_end": 48,
+  "chunk_start": 0,
+  "fia_batch_size": 24,
+  "iter": 3000,
+  "latest": {
+    "chunk_end": 48,
+    "chunk_start": 0,
+    "iter": 3000,
+    "loss": 1.0371720790863037,
+    "loss_fi": 0.4749774634838104,
+    "loss_tv": 0.43608567118644714,
+    "loss_unscaled": 0.5185860395431519,
+    "seconds_since_last_log": 111.8803985118866,
+    "seconds_total": 678.8020548820496,
+    "sign_variant": "+/-parallel"
+  },
+  "n_iter_fi": 25000,
+  "serial_signs": false,
+  "sign_variant": "+/-parallel",
+  "status": "running",
+  "try_both_signs": true
+}

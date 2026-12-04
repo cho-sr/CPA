@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "C:\Users\조상제\Desktop\CPA\.ai\completion_notify.py", line 124, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\.ai\completion_notify.py", line 40, in main
+    peer = read_json(ROOT / ".ai/relay-runs/executor/peer.json")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\.ai\visible_bridge.py", line 27, in read_json
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\miniconda\envs\DLG\Lib\json\__init__.py", line 335, in loads
+    raise JSONDecodeError("Unexpected UTF-8 BOM (decode using utf-8-sig)",
+json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)

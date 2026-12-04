@@ -1,0 +1,30 @@
+{
+  "task_id": "CPA_SIGNED_CELL_EVALUATION_REPAIR_20260915",
+  "plan_version": 1,
+  "to": "01a09e4d-51f3-7121-84e2-03a7a9ac3039",
+  "pid": 18272,
+  "sha256": "7dbb5e5da4b6b1b81b021e5dbcb7ca088641aa3876d5d81981367b391e27191c",
+  "state": "QUEUED",
+  "time": "2026-09-15T04:37:54.602853+00:00",
+  "runtime": {
+    "model": "gpt-5.6-luna",
+    "reasoning_effort": "xhigh",
+    "evidence": "matching state_5.sqlite and latest persisted CLI turn_context",
+    "turn_context_timestamp": "2026-09-14T20:20:01.598Z",
+    "live_process_identity_verified": true,
+    "queue_ready": true,
+    "checked_at": "2026-09-15T04:37:54.593408+00:00"
+  },
+  "folder": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\relay-runs\\executor\\CPA_SIGNED_CELL_EVALUATION_REPAIR_20260915_v1",
+  "scope": "EVALUATOR_REPAIR_REGRESSION_TESTS_AND_OFFLINE_EVALUATION_ONLY",
+  "user_approved_model_exception": true,
+  "research_implementation_authorized": true,
+  "offline_evaluation_authorized": true,
+  "reconstruction_rerun_authorized": false,
+  "private_ground_truth_scope": "FINAL_OFFLINE_EVALUATION_ONLY",
+  "delivery_method": "codex queue to user-designated existing Luna; historical bridge and bindings unchanged",
+  "exit_code": 0,
+  "receipt": "Queued message 01a0a35b-7487-7190-9f58-77351fb0332e for thread 01a09e4d-51f3-7121-84e2-03a7a9ac3039.",
+  "error": "",
+  "finished_at": "2026-09-15T04:37:55.002779+00:00"
+}

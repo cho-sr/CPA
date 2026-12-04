@@ -1,0 +1,23 @@
+{
+  "task_id": "CPA_SIGNED_E2E_H1_NOFIA_FINALIZE_20260916",
+  "plan_version": 1,
+  "to": "01a0a799-f1ce-7b31-8c46-b4ddef40aeab",
+  "pid": 14236,
+  "started": "/Date(1789518279030)/",
+  "sha256": "d955276431501e4d965d2cff609b5ffd5c67839e915e244eba0a86a06047ac1f",
+  "state": "QUEUED",
+  "time": "2026-09-16T08:42:48.797444+00:00",
+  "folder": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\relay-runs\\executor\\CPA_SIGNED_E2E_H1_NOFIA_FINALIZE_20260916_v1",
+  "runtime": {
+    "model": "gpt-5.6-luna",
+    "reasoning_effort": "xhigh",
+    "queue_ready": true,
+    "evidence": "logs_2.sqlite row 5969240; exact state/rollout/explicit execution role and live PID/start"
+  },
+  "transport": "codex queue exact existing Luna; scoped model-aware dispatch matching prior Luna deliveries; no model/binding changes",
+  "role_instruction": "astra가 넘겨준 내용 코딩하면 돼 너",
+  "exit_code": 0,
+  "receipt": "Queued message 01a0a962-0794-7dd3-bb19-e6679c0cb1b0 for thread 01a0a799-f1ce-7b31-8c46-b4ddef40aeab.",
+  "error": "",
+  "finished_at": "2026-09-16T08:42:49.170172+00:00"
+}

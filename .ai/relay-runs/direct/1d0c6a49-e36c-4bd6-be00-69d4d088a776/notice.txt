@@ -1,0 +1,9 @@
+[CPA_SAME80_BITS87654_R100_SCREEN3_20260926 v1 — STARTED]
+Status: RUNNING. Existing claim retained by CODEX_EXECUTOR thread 01a0dcd1-66a4-7b52-a6c7-0e9d0a5c096e/PID3140; current Planner binding is Astra thread 01a0dcd0-1857-7f93-840e-fe277062fa63/PID5888.
+Worker: hidden DLG Python PID 14680, started 2026-09-26T10:57:25.093570+00:00; orchestration status is RUNNING/current_phase=run with phase child PID 22048. Runtime: torch=2.13.0+cu132; CUDA=13.2; GPU=NVIDIA GeForce RTX 5060 Ti; free VRAM before launch=15908995072 bytes.
+Resume: existing prepared registration and 25 authenticated packets reused; only registry path separators normalized. prepare was skipped. Existing orchestration phases are 
+un, gate, then 
+eport.
+Worker logs: quantization_aware_cpa/results_private/same80_bits87654_R100_S5k_K3_F25k/worker.stdout.log ; quantization_aware_cpa/results_private/same80_bits87654_R100_S5k_K3_F25k/worker.stderr.log. Run phase logs: quantization_aware_cpa/results_private/same80_bits87654_R100_S5k_K3_F25k/run.stdout.log ; quantization_aware_cpa/results_private/same80_bits87654_R100_S5k_K3_F25k/run.stderr.log; gate/report logs will be written alongside them.
+Callback: hidden helper PID 8300, WAITING_FOR_PROCESS_EXIT on worker PID 14680 at created_ms=1790420245093. Receipt: .ai/relay-runs/completions/CPA_SAME80_BITS87654_R100_SCREEN3_20260926/worker_exit/reservation.json (SHA256 b527ea247d5be27b94a6bccc65b0c88f53f9aad443b5bf4928a3d1e29d1f7507); live state: .ai/relay-runs/completions/CPA_SAME80_BITS87654_R100_SCREEN3_20260926/worker_exit/status.json.
+Prepared registration SHA256: 9d445f925aa43e2cd00a8464e5345a72e489d51a3bd5ffd36956aaa1c8cda235. The updated handoff now records RUNNING state, PID/start time, phase, logs, locks, and callback receipt.

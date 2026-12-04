@@ -1,0 +1,31 @@
+{
+  "task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918",
+  "stage": "real_experiment",
+  "wait_pid": 24724,
+  "process_created_ms": 1789728168506,
+  "executor_thread": "01a0a799-f1ce-7b31-8c46-b4ddef40aeab",
+  "registered_at": "2026-09-18T10:42:49.338466+00:00",
+  "state": "NOTIFICATION_QUEUED",
+  "model_calls_while_waiting": 0,
+  "execution_record": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\execution-results\\CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918\\stage_execution.json",
+  "process_exit_code": 1,
+  "ended_at": "2026-09-18T13:37:39.589778+00:00",
+  "recorded_stage": {
+    "task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918",
+    "status": "FAILED",
+    "pid": 24724,
+    "started_at": "2026-09-18T10:42:48.582832+00:00",
+    "runtime": "C:\\miniconda\\envs\\DLG\\python.exe",
+    "public_root": "C:\\Users\\조상제\\Desktop\\CPA\\quantization_aware_cpa\\results\\signed_int4_gdonly_randomized8_screen3_fia_B16_T10_20260918",
+    "private_root": "C:\\Users\\조상제\\Desktop\\CPA\\quantization_aware_cpa\\results_private\\signed_int4_gdonly_randomized8_screen3_fia_B16_T10_20260918",
+    "exit_status": 1,
+    "model_calls": 0,
+    "ended_at": "2026-09-18T13:37:38.152026+00:00",
+    "error_type": "TypeError",
+    "error": "Cannot handle this data type: (1, 1, 224), |u1"
+  },
+  "queue_exit_code": 0,
+  "queue_stdout": "Queued message 01a0b4bc-b053-7af1-9e7a-cd9e2b18dd2c for thread 01a0a799-f1ce-7b31-8c46-b4ddef40aeab.\n",
+  "queue_stderr": "",
+  "notified_at": "2026-09-18T13:37:39.972369+00:00"
+}

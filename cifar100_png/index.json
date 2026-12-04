@@ -1,0 +1,104 @@
+{
+  "updated_at_utc": "2026-09-21T07:25:55.437691+00:00",
+  "conditions": [
+    {
+      "condition": "bits8",
+      "completed_batches": [
+        0,
+        1,
+        2
+      ],
+      "completed_images": 24,
+      "progress_png": "/root/cifar100_random_experiments_20260920/spatial_random_sweep_20260921/png/bits8_progress.png",
+      "completed_24_png": "/root/cifar100_random_experiments_20260920/spatial_random_sweep_20260921/png/bits8_24.png"
+    },
+    {
+      "condition": "bits7",
+      "completed_batches": [
+        0,
+        1,
+        2
+      ],
+      "completed_images": 24,
+      "progress_png": "/root/cifar100_random_experiments_20260920/spatial_random_sweep_20260921/png/bits7_progress.png",
+      "completed_24_png": "/root/cifar100_random_experiments_20260920/spatial_random_sweep_20260921/png/bits7_24.png"
+    },
+    {
+      "condition": "bits6",
+      "completed_batches": [
+        0,
+        1,
+        2
+      ],
+      "completed_images": 24,
+      "progress_png": "/root/cifar100_random_experiments_20260920/spatial_random_sweep_20260921/png/bits6_progress.png",
+      "completed_24_png": "/root/cifar100_random_experiments_20260920/spatial_random_sweep_20260921/png/bits6_24.png"
+    },
+    {
+      "condition": "bits5",
+      "completed_batches": [
+        0,
+        1,
+        2
+      ],
+      "completed_images": 24,
+      "progress_png": "/root/cifar100_random_experiments_20260920/spatial_random_sweep_20260921/png/bits5_progress.png",
+      "completed_24_png": "/root/cifar100_random_experiments_20260920/spatial_random_sweep_20260921/png/bits5_24.png"
+    },
+    {
+      "condition": "bits4",
+      "completed_batches": [
+        0,
+        1,
+        2
+      ],
+      "completed_images": 24,
+      "progress_png": "/root/cifar100_random_experiments_20260920/spatial_random_sweep_20260921/png/bits4_progress.png",
+      "completed_24_png": "/root/cifar100_random_experiments_20260920/spatial_random_sweep_20260921/png/bits4_24.png"
+    },
+    {
+      "condition": "topk50",
+      "completed_batches": [
+        0,
+        1,
+        2
+      ],
+      "completed_images": 24,
+      "progress_png": "/root/cifar100_random_experiments_20260920/spatial_random_sweep_20260921/png/topk50_progress.png",
+      "completed_24_png": "/root/cifar100_random_experiments_20260920/spatial_random_sweep_20260921/png/topk50_24.png"
+    },
+    {
+      "condition": "topk30",
+      "completed_batches": [
+        0,
+        1,
+        2
+      ],
+      "completed_images": 24,
+      "progress_png": "/root/cifar100_random_experiments_20260920/spatial_random_sweep_20260921/png/topk30_progress.png",
+      "completed_24_png": "/root/cifar100_random_experiments_20260920/spatial_random_sweep_20260921/png/topk30_24.png"
+    },
+    {
+      "condition": "topk20",
+      "completed_batches": [
+        0,
+        1,
+        2
+      ],
+      "completed_images": 24,
+      "progress_png": "/root/cifar100_random_experiments_20260920/spatial_random_sweep_20260921/png/topk20_progress.png",
+      "completed_24_png": "/root/cifar100_random_experiments_20260920/spatial_random_sweep_20260921/png/topk20_24.png"
+    },
+    {
+      "condition": "topk10",
+      "completed_batches": [
+        0,
+        1,
+        2
+      ],
+      "completed_images": 24,
+      "progress_png": "/root/cifar100_random_experiments_20260920/spatial_random_sweep_20260921/png/topk10_progress.png",
+      "completed_24_png": "/root/cifar100_random_experiments_20260920/spatial_random_sweep_20260921/png/topk10_24.png"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+﻿[stage0] collect ds=imagenet model=vgg16 batch_sizes=[256] n_batch=10 seed=42 scope=attack_layer
+[stage0] tf32=False micro_batch=64 cudnn.deterministic=True
+python.exe : C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pret
+rained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+At line:2 char:1
++ & $py stage0\collect_grads_stage0.py --ds=imagenet --model=vgg16 --ba ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\miniconda\en...ights' instead.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight en
+um or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivale
+nt to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most u
+p-to-date weights.
+  warnings.warn(msg)
+
+Using Pretrained model for vgg16
+[stage0] model_type=conv attack_index=26 n_params=138357544
+[stage0] batch_size=256 -> exp\imagenet\vgg16\grads\nodef\256.pickle
+[stage0]   batch 1/10  |dW|_F=2.27503
+[stage0]   batch 2/10  |dW|_F=2.3222
+[stage0]   batch 3/10  |dW|_F=2.26687
+[stage0]   batch 4/10  |dW|_F=2.21509
+[stage0]   batch 5/10  |dW|_F=2.34808
+[stage0]   batch 6/10  |dW|_F=2.13119
+[stage0]   batch 7/10  |dW|_F=2.04868
+[stage0]   batch 8/10  |dW|_F=2.37534
+[stage0]   batch 9/10  |dW|_F=2.44158
+[stage0]   batch 10/10  |dW|_F=1.98005
+[stage0] wrote exp\imagenet\vgg16\grads\nodef\256.pickle (5.50 GB) in 196.3 s
+[stage0] done

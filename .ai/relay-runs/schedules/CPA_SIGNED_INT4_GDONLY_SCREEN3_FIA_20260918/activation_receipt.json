@@ -1,0 +1,21 @@
+{
+  "task_id": "CPA_SIGNED_INT4_GDONLY_SCREEN3_FIA_20260918",
+  "status": "READY_FOR_ACTIVATION_NO_LAUNCH",
+  "activation_receipt_type": "DEFERRED_SCHEDULE_REGISTRATION",
+  "registered_at": "2026-09-18T08:02:32.909889+00:00",
+  "parent_task": "CPA_SIGNED_BITS7654_RECOVERY_20260918",
+  "parent_success_required": true,
+  "parent_success_not_verified": false,
+  "research_launch_receipt": null,
+  "callback": {
+    "mode": "NO_NEW_WAIT_REGISTERED",
+    "existing_parent_callback_reference": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\relay-runs\\schedules\\CPA_SIGNED_BITS7654_SCREEN3_20260918\\status.json",
+    "exact_identity_verified_for_executor": true,
+    "parent_wait_identity_available": false,
+    "model_calls_while_waiting": 0
+  },
+  "next_action": "Adopt the READY INT4 GD-only plan only in a separate authorized activation turn; no research was launched by this parent completion callback.",
+  "no_experiment_started": true,
+  "parent_final_audit": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\execution-results\\CPA_SIGNED_BITS7654_RECOVERY_20260918\\final_audit.json",
+  "ready_at": "2026-09-18T09:56:44.432490+00:00"
+}

@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "C:\Users\조상제\Desktop\CPA\.ai\execution-results\CPA_SIGNED_BITS7654_RECOVERY_20260918\completion_callback.py", line 181, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\.ai\execution-results\CPA_SIGNED_BITS7654_RECOVERY_20260918\completion_callback.py", line 177, in main
+    return run_callback(args.wrapper_pid, args.wrapper_created_ms)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\.ai\execution-results\CPA_SIGNED_BITS7654_RECOVERY_20260918\completion_callback.py", line 137, in run_callback
+    kernel, handle = checked_process(wrapper_pid, wrapper_created_ms, "python.exe")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\.ai\execution-results\CPA_SIGNED_BITS7654_RECOVERY_20260918\completion_callback.py", line 62, in checked_process
+    raise ctypes.WinError(ctypes.get_last_error())
+OSError: [WinError 87] 매개 변수가 틀립니다.

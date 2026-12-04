@@ -1,0 +1,132 @@
+﻿[stage0] collect ds=imagenet model=vgg16 batch_sizes=[8, 16, 32, 64, 128, 256] n_batch=10 seed=42 scope=attack_layer
+[stage0] tf32=False micro_batch=128 cudnn.deterministic=True
+python.exe : C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pret
+rained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+At line:2 char:1
++ & $py stage0\collect_grads_stage0.py --ds=imagenet --model=vgg16 --ba ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\miniconda\en...ights' instead.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight en
+um or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivale
+nt to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most u
+p-to-date weights.
+  warnings.warn(msg)
+
+Using Pretrained model for vgg16
+[stage0] model_type=conv attack_index=26 n_params=138357544
+[stage0] batch_size=8 -> exp\imagenet\vgg16\grads\nodef\8.pickle
+[stage0]   batch 1/10  |dW|_F=15.6997
+[stage0]   batch 2/10  |dW|_F=14.6957
+[stage0]   batch 3/10  |dW|_F=13.1207
+[stage0]   batch 4/10  |dW|_F=12.7636
+[stage0]   batch 5/10  |dW|_F=6.98126
+[stage0]   batch 6/10  |dW|_F=17.2638
+[stage0]   batch 7/10  |dW|_F=6.76292
+[stage0]   batch 8/10  |dW|_F=14.9904
+[stage0]   batch 9/10  |dW|_F=19.4639
+[stage0]   batch 10/10  |dW|_F=13.047
+[stage0] wrote exp\imagenet\vgg16\grads\nodef\8.pickle (3.88 GB) in 29.0 s
+[stage0] batch_size=16 -> exp\imagenet\vgg16\grads\nodef\16.pickle
+[stage0]   batch 1/10  |dW|_F=7.51608
+[stage0]   batch 2/10  |dW|_F=8.08717
+[stage0]   batch 3/10  |dW|_F=11.4959
+[stage0]   batch 4/10  |dW|_F=7.73327
+[stage0]   batch 5/10  |dW|_F=9.70991
+[stage0]   batch 6/10  |dW|_F=10.1644
+[stage0]   batch 7/10  |dW|_F=14.2758
+[stage0]   batch 8/10  |dW|_F=8.69483
+[stage0]   batch 9/10  |dW|_F=6.57618
+[stage0]   batch 10/10  |dW|_F=10.4274
+[stage0] wrote exp\imagenet\vgg16\grads\nodef\16.pickle (3.93 GB) in 32.6 s
+[stage0] batch_size=32 -> exp\imagenet\vgg16\grads\nodef\32.pickle
+[stage0]   batch 1/10  |dW|_F=6.81183
+[stage0]   batch 2/10  |dW|_F=7.69478
+[stage0]   batch 3/10  |dW|_F=5.60107
+[stage0]   batch 4/10  |dW|_F=4.94475
+[stage0]   batch 5/10  |dW|_F=6.82517
+[stage0]   batch 6/10  |dW|_F=6.05679
+[stage0]   batch 7/10  |dW|_F=9.19481
+[stage0]   batch 8/10  |dW|_F=6.07098
+[stage0]   batch 9/10  |dW|_F=6.20297
+[stage0]   batch 10/10  |dW|_F=4.81217
+[stage0] wrote exp\imagenet\vgg16\grads\nodef\32.pickle (4.04 GB) in 47.1 s
+[stage0] batch_size=64 -> exp\imagenet\vgg16\grads\nodef\64.pickle
+[stage0]   batch 1/10  |dW|_F=4.09945
+[stage0]   batch 2/10  |dW|_F=4.5689
+[stage0]   batch 3/10  |dW|_F=3.9786
+[stage0]   batch 4/10  |dW|_F=4.66721
+[stage0]   batch 5/10  |dW|_F=4.47778
+[stage0]   batch 6/10  |dW|_F=4.99787
+[stage0]   batch 7/10  |dW|_F=4.2541
+[stage0]   batch 8/10  |dW|_F=4.05639
+[stage0]   batch 9/10  |dW|_F=4.93104
+[stage0]   batch 10/10  |dW|_F=5.70504
+[stage0] wrote exp\imagenet\vgg16\grads\nodef\64.pickle (4.25 GB) in 62.6 s
+[stage0] batch_size=128 -> exp\imagenet\vgg16\grads\nodef\128.pickle
+[stage0]   batch 1/10  |dW|_F=3.42254
+[stage0]   batch 2/10  |dW|_F=3.1057
+[W902 21:56:30.000000000 CUDACachingAllocator.cpp:3933] memory allocation failed with OOM on device 0 while trying to a
+llocate 3703570432 bytes (free: 0, total: 17102864384).
+[stage0]   batch 3/10  |dW|_F=3.22035
+[stage0]   batch 4/10  |dW|_F=3.3502
+[stage0]   batch 5/10  |dW|_F=3.49956
+[stage0]   batch 6/10  |dW|_F=3.15357
+[stage0]   batch 7/10  |dW|_F=2.87658
+[stage0]   batch 8/10  |dW|_F=3.46927
+[stage0]   batch 9/10  |dW|_F=3.03798
+[stage0]   batch 10/10  |dW|_F=3.381
+[stage0] wrote exp\imagenet\vgg16\grads\nodef\128.pickle (4.67 GB) in 123.6 s
+[stage0] batch_size=256 -> exp\imagenet\vgg16\grads\nodef\256.pickle
+Traceback (most recent call last):
+  File "C:\Users\조상제\Desktop\CPA\stage0\collect_grads_stage0.py", line 287, in <module>
+    main()
+  File "C:\Users\조상제\Desktop\CPA\stage0\collect_grads_stage0.py", line 243, in main
+    pc, zc = model(x=xc, return_z=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\miniconda\envs\DLG\Lib\site-packages\torch\nn\modules\module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\miniconda\envs\DLG\Lib\site-packages\torch\nn\modules\module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\miniconda\envs\DLG\Lib\site-packages\torch\nn\parallel\data_parallel.py", line 194, in forward
+    return self.module(*inputs[0], **module_kwargs[0])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\miniconda\envs\DLG\Lib\site-packages\torch\nn\modules\module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\miniconda\envs\DLG\Lib\site-packages\torch\nn\modules\module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\official_cpa\src\vgg16.py", line 95, in forward
+    x = self.features(x)
+        ^^^^^^^^^^^^^^^^
+  File "C:\miniconda\envs\DLG\Lib\site-packages\torch\nn\modules\module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\miniconda\envs\DLG\Lib\site-packages\torch\nn\modules\module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\miniconda\envs\DLG\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "C:\miniconda\envs\DLG\Lib\site-packages\torch\nn\modules\module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\miniconda\envs\DLG\Lib\site-packages\torch\nn\modules\module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\miniconda\envs\DLG\Lib\site-packages\torch\nn\modules\activation.py", line 143, in forward
+    return F.relu(input, inplace=self.inplace)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\miniconda\envs\DLG\Lib\site-packages\torch\nn\functional.py", line 1769, in relu
+    result = torch.relu_(input)
+             ^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: out of memory
+Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for m
+ore information.
+For more detailed error information, run with CUDA_LOG_FILE=stderr
+

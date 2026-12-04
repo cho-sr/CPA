@@ -1,0 +1,23 @@
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Traceback (most recent call last):
+  File "C:\Users\조상제\Desktop\CPA\cora_round_update_cpa\run_cora_round_update_cpa.py", line 1148, in <module>
+    main()
+  File "C:\Users\조상제\Desktop\CPA\cora_round_update_cpa\run_cora_round_update_cpa.py", line 1133, in main
+    rank_dir = rank_members_by_aggregate_consistency(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\cora_round_update_cpa\run_cora_round_update_cpa.py", line 983, in rank_members_by_aggregate_consistency
+    pred_attack = recompress_reconstruction_round_attack_layer(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\cora_round_update_cpa\run_cora_round_update_cpa.py", line 902, in recompress_reconstruction_round_attack_layer
+    observation = global_topk_attack_layer_observation_from_params_np(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\cora_round_update_cpa\run_cora_round_update_cpa.py", line 283, in global_topk_attack_layer_observation_from_params_np
+    flat_abs[offset : offset + size] = delta_abs_flat(name)
+                                       ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\cora_round_update_cpa\run_cora_round_update_cpa.py", line 265, in delta_abs_flat
+    return np.abs(local_np - global_np).astype(np.float32, copy=False)
+                  ~~~~~~~~~^~~~~~~~~~~
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 392. MiB for an array with shape (102760448,) and data type float32

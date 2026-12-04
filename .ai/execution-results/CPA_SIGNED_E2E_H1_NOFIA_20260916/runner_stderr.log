@@ -1,0 +1,3 @@
+C:\Users\������\Desktop\CPA\quantization_aware_cpa\qacpa\signed_e2e_nofia_runner.py:470: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:823.)
+  "feature_norm_mean": float(calibration_features.norm(dim=1).mean()),

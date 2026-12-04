@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\signed_cell_rank_evaluation.py", line 849, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\signed_cell_rank_evaluation.py", line 841, in main
+    result = evaluate(**vars(args))
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\miniconda\envs\DLG\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\signed_cell_rank_evaluation.py", line 706, in evaluate
+    audit = validate_provenance(
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\signed_cell_rank_evaluation.py", line 452, in validate_provenance
+    naive_result, naive_initial, naive_registration = _check_arm(
+                                                      ^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\quantization_aware_cpa\qacpa\signed_cell_rank_evaluation.py", line 297, in _check_arm
+    elif legacy_naive:
+         ^^^^^^^^^^^^
+NameError: name 'legacy_naive' is not defined

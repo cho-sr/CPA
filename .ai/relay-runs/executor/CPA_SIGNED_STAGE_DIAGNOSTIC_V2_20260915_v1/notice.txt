@@ -1,0 +1,17 @@
+[CPA explicit user authorization: implement, test and RUN saved-result stage diagnostic v2 in existing Luna]
+SESSION_ROLE: CODEX_EXECUTOR
+TASK_ID: CPA_SIGNED_STAGE_DIAGNOSTIC_V2_20260915
+PLAN_VERSION: 1
+Recipient: 01a09e4d-51f3-7121-84e2-03a7a9ac3039; PID18272; existing Luna/xhigh
+Handoff: C:\Users\조상제\Desktop\CPA\.ai\EXECUTION_HANDOFF.md
+Snapshot SHA256: 58550263e10c997aa93ebb8e6ddcb250b9e35948d6eda05f2b7fdc8b6fc9e979
+Method plan: C:\Users\조상제\Desktop\CPA\.ai\proposals\SIGNED_CPA_FIA_STAGE_DIAGNOSTIC_20260915.md
+Method plan version: 2
+Method plan SHA256: d24c271ae8461bdad3061c957b53f247cf852c7ba1bbf1d63933205511f0d14d
+The user has now explicitly said '???? ??? ?? ??' after receiving the amended v2 plan. The earlier proposal-only/no-execution statements record the prior planning stage; this latest instruction authorizes its implementation, synthetic/regression tests and ONE real saved-result diagnostic NOW. Read the full handoff and method plan, verify identity/runtime/hashes/READY-unclaimed/no-duplicate, claim RUNNING and complete the task. Do not ask for this same scope again or stop at implementation/tests only. Implement the specified new diagnostic CLI and run it after tests. Use the32 existing final candidate images and frozen assignments; original AP5/CPA/FIA are NOT rerun and all original sources/settings/outputs remain unchanged. Preserve v2's geometry, matching, pixel/checkpoint and global-sign-invariant definitions and interpretation qualifications. Oracle z is offline-only after provenance validation, no label consumption, true-G recomputation, ranking or new scale constraint. Budget600seconds/6GiB allocated for one forward-only diagnostic; no new arms/seeds or automatic restart. Follow the model-free completion policy; send final report/numerical results or failure once to existing Planner. No new AI session or monitoring loop.
+
+Implement the CLI before using this real command:
+C:/miniconda/envs/DLG/python.exe -m quantization_aware_cpa.qacpa.signed_stage_diagnostics --naive quantization_aware_cpa/results/signed_int4_baseline_B16_T10/naive --cell-rank quantization_aware_cpa/results/signed_cell_rank_B16_T10/cell_rank_ap5 --comparison quantization_aware_cpa/results_private/signed_cell_rank_B16_T10/evaluation_ap5/comparison.json --public-observation quantization_aware_cpa/results/signed_int4_baseline_B16_T10/observation --private-observation quantization_aware_cpa/results_private/signed_int4_baseline_B16_T10/observation --checkpoint "C:/Users/조상제/.cache/torch/hub/checkpoints/vgg16-397923af.pth" --method-plan .ai/proposals/SIGNED_CPA_FIA_STAGE_DIAGNOSTIC_20260915.md --expected-plan-sha256 d24c271ae8461bdad3061c957b53f247cf852c7ba1bbf1d63933205511f0d14d --output quantization_aware_cpa/results_private/signed_cell_rank_B16_T10/stage_diagnostic_v2 --device cuda --eval-microbatch 1 --max-evaluation-seconds 600 --max-cuda-allocated-gib 6
+
+Required focused tests (process-local package path per handoff):
+C:/miniconda/envs/DLG/python.exe -m pytest quantization_aware_cpa/tests/test_signed_stage_diagnostics.py quantization_aware_cpa/tests/test_signed_cell_rank.py quantization_aware_cpa/tests/test_signed_cell_rank_pipeline.py quantization_aware_cpa/tests/test_signed_cell_rank_validation.py -q --basetemp .tmp_pytest_signed_stage_diagnostic_v2_20260915

@@ -1,0 +1,131 @@
+{
+  "status": "COMPLETED",
+  "stage_identity": {
+    "identity_sha256": "0dbbb8a40b3527374355ce728a4f4265b1debe94a3a938ef79c35edcbd49a581",
+    "label": "random_001",
+    "batch_index": 0,
+    "matrix_sha256": "9b6a0f7765d146252875c5ab28750adc138d8c6a752c35e8f3703e7eb3e899d8",
+    "cpa_seed": 0,
+    "config": {
+      "n_components": 16,
+      "cpa_ica_max_iter": 25000,
+      "cpa_ica_lr": 0.001,
+      "cpa_ica_optimizer": "adam",
+      "cpa_ica_scheduler": "none",
+      "cpa_ica_decor": 5.3,
+      "cpa_ica_T": 7.7,
+      "cpa_ica_ne": 1.0,
+      "cpa_ica_nv": 0.13,
+      "cpa_ica_l1": 5.0,
+      "cpa_ica_tv": 0.1,
+      "cpa_ica_log_every": 5000,
+      "debias": false,
+      "mp_truncation": false,
+      "refine_A": false,
+      "stage2": false
+    },
+    "trajectory_steps": 25000
+  },
+  "sources_sha256": "28d0029df20f7c9c6acc98bfc74f23fb61ac46b248c1802cee99b3bdba430807",
+  "source_tensor_sha256": "1894fe62092b0b79ac8a780b8b8894f4ecc8124f2945381c6b94385844aacd84",
+  "settings": {
+    "n_components": 16,
+    "seed": 0,
+    "device": "cuda",
+    "n_iter": 25000,
+    "lr": 0.001,
+    "opt": "adam",
+    "sch": "none",
+    "decor": 5.3,
+    "T": 7.7,
+    "ne": 1.0,
+    "nv": 0.13,
+    "l1": 5.0,
+    "tv": 0.1,
+    "log_every": 5000,
+    "whitening": "upstream cov/(d-1), torch.linalg.eig, top abs eigenvalues",
+    "backend": "official_cpa/src/gradient_inversion.py:CocktailPartyAttack",
+    "debias": false,
+    "mp_truncation": false,
+    "mixing_matrix_computed": false
+  },
+  "source_code_hashes": {
+    "C:\\Users\\조상제\\Desktop\\CPA\\official_cpa\\src\\datasets.py": "f9e7b47733b5acb4b73e6914a3f100b5187766bbed78a12d17b69c39eec1b6d1",
+    "C:\\Users\\조상제\\Desktop\\CPA\\official_cpa\\src\\utils.py": "565f1bf1a47f387d042b35bb24f677d1ff0d3ec5d979e2876c31ed114179b9fe",
+    "C:\\Users\\조상제\\Desktop\\CPA\\official_cpa\\src\\gradient_inversion_utils.py": "668d77788dc8d81c181c8c0a9fbe8533c6fbea22ba46fe7f5e15b0a431300e5f",
+    "C:\\Users\\조상제\\Desktop\\CPA\\official_cpa\\src\\gradient_inversion.py": "c598e1ee7b4079f741060d10c8dfd14711e393a97384c63cf32be77a458b1873",
+    "C:\\Users\\조상제\\Desktop\\CPA\\official_cpa\\src\\feature_inversion.py": "dc73880427e3eaf1f873d295f17f1d48d301882f634ee5df36ddeea8e56c4dec",
+    "C:\\Users\\조상제\\Desktop\\CPA\\official_cpa\\src\\vgg16.py": "8114eca8cde553dace5f777aedd21b70851c570d473e597b005cb6be4b248d36",
+    "C:\\Users\\조상제\\Desktop\\CPA\\quantization_aware_cpa\\qacpa\\upstream_naive.py": "8f29b885d86f4121eda5c55e17486a3a48bd8db08b2f83890fe7726730d1ee92",
+    "C:\\Users\\조상제\\Desktop\\CPA\\quantization_aware_cpa\\qacpa\\seed.py": "769366fcc2cf3e144d8caa86f73a55dcb0b6be615a45dab8b6e117399150c558"
+  },
+  "optimizer_log": [
+    {
+      "iter": 0,
+      "loss": 739.2421875,
+      "loss_ne": 0.0,
+      "loss_decor": 137.959228515625,
+      "loss_tv": 0.0,
+      "loss_nv": 46.576515197753906,
+      "loss_l1": 0.4006567895412445,
+      "time_sec": 0.002144700032658875
+    },
+    {
+      "iter": 4999,
+      "loss": 735.645751953125,
+      "loss_ne": 0.0,
+      "loss_decor": 138.02175903320312,
+      "loss_tv": 0.0,
+      "loss_nv": 19.09305763244629,
+      "loss_l1": 0.3296571373939514,
+      "time_sec": 7.856456200010143
+    },
+    {
+      "iter": 9999,
+      "loss": 735.6436767578125,
+      "loss_ne": 0.0,
+      "loss_decor": 138.02081298828125,
+      "loss_tv": 0.0,
+      "loss_nv": 19.11565399169922,
+      "loss_l1": 0.329668790102005,
+      "time_sec": 16.051149899954908
+    },
+    {
+      "iter": 14999,
+      "loss": 735.6431274414062,
+      "loss_ne": 0.0,
+      "loss_decor": 138.0208282470703,
+      "loss_tv": 0.0,
+      "loss_nv": 19.111019134521484,
+      "loss_l1": 0.32964882254600525,
+      "time_sec": 24.48569540004246
+    },
+    {
+      "iter": 19999,
+      "loss": 735.6434936523438,
+      "loss_ne": 0.0,
+      "loss_decor": 138.02105712890625,
+      "loss_tv": 0.0,
+      "loss_nv": 19.105499267578125,
+      "loss_l1": 0.32962581515312195,
+      "time_sec": 32.30812269996386
+    },
+    {
+      "iter": 24999,
+      "loss": 735.6419067382812,
+      "loss_ne": 0.0,
+      "loss_decor": 138.02069091796875,
+      "loss_tv": 0.0,
+      "loss_nv": 19.108646392822266,
+      "loss_l1": 0.3296142816543579,
+      "time_sec": 40.015594900003634
+    }
+  ],
+  "wall_seconds": 42.193956100032665,
+  "peak_cuda_allocated_bytes": 1291995648,
+  "cache_path_before_cleanup": "C:\\Users\\조상제\\Desktop\\CPA\\quantization_aware_cpa\\results\\same80_bits87654_R100_S5k_K3_F25k\\bit08\\batch00\\member001\\cpa_work\\upstream_cpa_xh6oee2j/imagenet/vgg16/attack/cp_direct/observed/private_uia/w_16_0.pkl",
+  "attempt": 1,
+  "completed_iterations": 25000,
+  "resource_measurement": false,
+  "completed_at_utc": "2026-09-26T13:46:04.831045+00:00"
+}

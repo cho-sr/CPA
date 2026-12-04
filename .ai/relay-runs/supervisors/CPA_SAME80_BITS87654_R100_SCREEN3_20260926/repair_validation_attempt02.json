@@ -1,0 +1,88 @@
+{
+  "schema": "CPA_SAME80_REPAIR_VALIDATION_V1",
+  "task_id": "CPA_SAME80_BITS87654_R100_SCREEN3_20260926",
+  "plan_version": 1,
+  "amendment_id": "CPA_SAME80_SCORE_REPAIR_20260926",
+  "authorization_handoff_sha256": "56fb37ce5f3bc06dc646782880b177ecd213bb49d1d75dedc87c9df258a738e5",
+  "validated_at_utc": "2026-09-26T13:26:00.238519+00:00",
+  "status": "VALIDATED_FOR_REVIEWED_TRANSITION",
+  "scientific_conditions_unchanged": true,
+  "code_change": {
+    "path": "C:/Users/조상제/Desktop/CPA/quantization_aware_cpa/qacpa/run_same80_bits_r100.py",
+    "before_sha256": "b4a8e0fd9f26adde6fe103744226d9e3b191c1acfc2cc0a165127656fa94ae5e",
+    "after_sha256": "a93a587a69a247cf6f296f14c63b2e07934bc9ebd090f3b7a3e9a1356c76f089",
+    "only_registered_code_path_changed": true
+  },
+  "focused_validation": {
+    "command": "C:/miniconda/envs/DLG/python.exe -B -m pytest -q tests/test_same80_bits_r100.py ..\\.ai\\tests\\test_cpa_same80_supervisor.py",
+    "result": "33 passed",
+    "coverage": [
+      "saver wrapper installation and sidecar write",
+      "original saver restoration",
+      "actual staged checkpoint schema public scoring with unchanged image pixels",
+      "reviewed completed checkpoint reuse with zero optimizer steps and unchanged ledger",
+      "checkpoint lineage mismatch rejection",
+      "runner and supervisor transition allowlists",
+      "duplicate-worker exclusion"
+    ],
+    "syntax": "4 focused Python files compiled successfully with DLG Python -S -B"
+  },
+  "preserved_failure_provenance": {
+    "worker_status_path": "quantization_aware_cpa/results_private/same80_bits87654_R100_S5k_K3_F25k/worker_status.json",
+    "worker_status_sha256": "8c2550f4fc82c44ec622afbd846c8be954e92a62561c77aa6fc5020ff756ab6b",
+    "worker_pid": 14680,
+    "worker_created_ms": 1790420245093,
+    "exit_code": 1,
+    "stage_execution_path": "quantization_aware_cpa/results/same80_bits87654_R100_S5k_K3_F25k/stage_execution.json",
+    "stage_execution_sha256": "b635a64e5cb0e6d65ff94188b6c80dbec26157407c20ae13a10c13a7c676e603",
+    "phase_child_pid": 22048,
+    "error": "AttributeError: module 'qacpa.staged_fia' has no attribute '_device_state'"
+  },
+  "checkpoint_provenance": {
+    "task_id": "CPA_SAME80_BITS87654_R100_SCREEN3_20260926",
+    "plan_version": 1,
+    "authorization_handoff_sha256": "56fb37ce5f3bc06dc646782880b177ecd213bb49d1d75dedc87c9df258a738e5",
+    "registration_identity_sha256": "0dbbb8a40b3527374355ce728a4f4265b1debe94a3a938ef79c35edcbd49a581",
+    "stage_identity_sha256": "465704b1867229bf0c4e64eb83a4f9f1e0b87759ebda2a4beccd2b1b2d4f35ef",
+    "source_sha256": "572e882afdacd41002f22f91a1eec68f77dd3af16f8000a93a8be2527aec8e8c",
+    "sources_file_sha256": "a1b83a6096895c07e47cf0ff5cc85568328310457a58b4a8ae053ece6aca79e8",
+    "sources_tensor_sha256": "b68761d8dfb21dd1442a21622efb380aa2616dcaf571621488f253efa33e31e2",
+    "cpa_record_sha256": "187bfa4d5c2fcb0aedb1269a4b5fc88965434c341d9c2d6af0e611abebbcd23f",
+    "fia_manifest_sha256": "9ae62189a3b119f9ac0a462b55dd865dd177179816617ef040b8ac2cadb51ef4",
+    "attempt_ledger_sha256": "bad6ff9763e2e39feb70bb685eae8ff5d5b2a22847b0a93a10245b6dfb7c5bea",
+    "attempt_number": 1,
+    "completed_iterations": 25000,
+    "horizon": 25000,
+    "checkpoint_sha256": "b40e114e85317563996bad4b8e923c6ed1ed0548a3d0034ac9d54d154c65e6ff",
+    "checkpoint_image_sha256": "069720cb271ef4ed991eb6cbd67fd82344ac916be41ad4b984d85230e951f1e8",
+    "checkpoint_wall_time_sec": 1922.509845099994
+  },
+  "registration": {
+    "registration_sha256": "9d445f925aa43e2cd00a8464e5345a72e489d51a3bd5ffd36956aaa1c8cda235",
+    "supervisor_identity_sha256": "992f13929816b69302b08644eb5f5b953a18c0ca265a4f1986fe4a524bad3e57",
+    "runner_identity_sha256": "0dbbb8a40b3527374355ce728a4f4265b1debe94a3a938ef79c35edcbd49a581",
+    "config_sha256": "ceadcebaeb2a50c52a0035e3cebf086ccc044b218e79463ff0c197fbdb79727b"
+  },
+  "pretransition_process_check": {
+    "research_processes": [],
+    "stale_worker_pids_absent": [
+      14680,
+      22048
+    ],
+    "watchdog_pid": 18648,
+    "watchdog_created_ms": 1790425243758,
+    "no_live_task_lock_owner": true
+  },
+  "checkpoint_recovery_policy": {
+    "optimizer_steps_during_recovery": 0,
+    "original_checkpoint_bytes_preserved": true,
+    "original_completion_ledger_bytes_preserved": true,
+    "missing_peak_memory": "unavailable; no value synthesized",
+    "next_regular_candidate_for_forward_resource_measurement": "bit08/batch01 Naive"
+  },
+  "superseded_attempt_archive": {
+    "validation_report": "repair_validation_attempt01.json",
+    "transition": "reviewed_repair_transition_attempt01.json",
+    "cause": "integration verification caught a code-identity adapter argument-shape defect before any research worker launch"
+  }
+}

@@ -1,0 +1,5 @@
+PYTHONPATH: workspace root and workspace/quantization_aware_cpa
+Command: C:/miniconda/envs/DLG/python.exe -B -m pytest -q quantization_aware_cpa/tests/test_signed_baseline_provenance.py -o cache_dir=.ai/execution-results/CPA_SIGNED_BASELINE_B16_T10_20260914/review01-pytest-cache --basetemp=.ai/execution-results/CPA_SIGNED_BASELINE_B16_T10_20260914/review01-pytest-tmp --junitxml=.ai/execution-results/CPA_SIGNED_BASELINE_B16_T10_20260914/review01-pytest.xml
+.........................                                                [100%]
+25 passed in 2.12s
+Exit status: 0

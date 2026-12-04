@@ -1,0 +1,30 @@
+{
+  "notice_received": false,
+  "planner_turn_finished": false,
+  "recent": [
+    {
+      "time": "2026-09-14T08:30:26.231Z",
+      "event": {
+        "type": "turn_aborted",
+        "turn_id": "01a09ef0-3a49-7df2-9b3e-c4aa26db553c",
+        "reason": "interrupted",
+        "started_at": 1789372938,
+        "completed_at": 1789374626,
+        "duration_ms": 1687395
+      }
+    }
+  ],
+  "checked_at": "2026-09-14T08:31:29.090927+00:00",
+  "planner_state": "INTERRUPTED_MONITORING_STOPPED",
+  "policy_notice_state": "QUEUED_NOT_YET_READ",
+  "executor_process_preserved": true,
+  "experiment_pid": 3680,
+  "observed_fia_iteration": 7100,
+  "observed_fia_total": 25000,
+  "policy_files_updated": [
+    ".ai/WORK_MODE.md",
+    ".codex/INSTRUCTIONS.md",
+    ".ai/THREE_CLI_ROLES.md",
+    ".ai/EXECUTOR_CLI.md"
+  ]
+}

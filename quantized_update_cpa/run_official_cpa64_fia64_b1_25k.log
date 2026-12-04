@@ -1,0 +1,79 @@
+[2026-07-25 21:24:29.78] Starting official CPA64/FIA64 25k run, n_batch=1.
+[2026-07-25 21:24:29.78] Collecting official FedSGD gradients batch_size=64 n_batch=1.
+07/25/2026 21:24:37:INFO:Collecting official gradients with vgg16 model on imagenet batch_size=64 n_batch=1
+Collecting official gradients with vgg16 model on imagenet batch_size=64 n_batch=1
+C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+07/25/2026 21:24:41:INFO:
+Using Pretrained model for vgg16
+
+Using Pretrained model for vgg16
+07/25/2026 21:26:07:INFO:Collecting batch 1/1
+Collecting batch 1/1
+07/25/2026 21:26:22:INFO:Done. Data saved in exp\imagenet\vgg16\grads\nodef\64.pickle
+Done. Data saved in exp\imagenet\vgg16\grads\nodef\64.pickle
+Saved gradient pickle: exp\imagenet\vgg16\grads\nodef\64.pickle
+[2026-07-25 21:26:23.74] Running official attack.py CPA+FIA, n_batch=1.
+
+Using Pretrained model for vgg16
+
+
+Traceback (most recent call last):
+  File "C:\Users\조상제\Desktop\CPA\scripts\run_official_cpa.py", line 63, in <module>
+    main()
+  File "C:\Users\조상제\Desktop\CPA\scripts\run_official_cpa.py", line 59, in main
+    runpy.run_path(str(official_src / f"{args.script}.py"), run_name="__main__")
+  File "<frozen runpy>", line 291, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\조상제\Desktop\CPA\official_cpa\src\attack.py", line 387, in <module>
+    attack(args)
+  File "C:\Users\조상제\Desktop\CPA\official_cpa\src\attack.py", line 71, in attack
+    attack_log = AttackLog(
+                 ^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\official_cpa\src\log_utils.py", line 163, in __init__
+    wandb.init(
+  File "C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\wandb\sdk\wandb_init.py", line 1534, in init
+    get_sentry().reraise(e)
+  File "C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\wandb\analytics\sentry.py", line 191, in reraise
+    raise exc.with_traceback(tb)
+  File "C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\wandb\sdk\wandb_init.py", line 1517, in init
+    run = wi.init(run_settings, run_config, run_printer)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\wandb\sdk\wandb_init.py", line 822, in init
+    service = self._wl.ensure_service()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\wandb\sdk\wandb_setup.py", line 392, in ensure_service
+    self._connection = service_connection.connect_to_service(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\wandb\sdk\lib\service\service_connection.py", line 52, in connect_to_service
+    return _start_and_connect_service(asyncer, settings)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\wandb\sdk\lib\service\service_connection.py", line 65, in _start_and_connect_service
+    proc = service_process.start(settings)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\wandb\sdk\lib\service\service_process.py", line 33, in start
+    return _start(
+           ^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\wandb\sdk\lib\service\service_process.py", line 81, in _start
+    get_sentry().reraise(e)
+  File "C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\wandb\analytics\sentry.py", line 191, in reraise
+    raise exc.with_traceback(tb)
+  File "C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\wandb\sdk\lib\service\service_process.py", line 75, in _start
+    return _launch_server(
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\wandb\sdk\lib\service\service_process.py", line 162, in _launch_server
+    token = service_port_file.poll_for_token(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\wandb\sdk\lib\service\service_port_file.py", line 58, in poll_for_token
+    if token := _poll_once(file):
+                ^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\Desktop\CPA\.venv\Lib\site-packages\wandb\sdk\lib\service\service_port_file.py", line 84, in _poll_once
+    text = file.read_text()
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\조상제\AppData\Local\Programs\Python\Python311\Lib\pathlib.py", line 1059, in read_text
+    return f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'cp949' codec can't decode byte 0xec in position 20: illegal multibyte sequence

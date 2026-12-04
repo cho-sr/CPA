@@ -1,0 +1,14 @@
+[CPA explicit user-authorized REAL comparison execution in existing Luna CLI]
+SESSION_ROLE: CODEX_EXECUTOR
+TASK_ID: CPA_SIGNED_CELL_RANK_COMPARISON_B16_T10_20260915
+PLAN_VERSION: 1
+Recipient: 01a09e4d-51f3-7121-84e2-03a7a9ac3039; PID18272; Luna/xhigh
+Handoff: C:\Users\조상제\Desktop\CPA\.ai\EXECUTION_HANDOFF.md
+Snapshot SHA256: d4f3e424a4ad290351ef8409bd0cd8592a001369c62d5a7c6f9d8cf866894b8a
+The user explicitly instructed Luna to RUN the comparison and send execution commands after the validation repair. Read the full current handoff and required docs, verify identity/runtime/pre-claim hash and READY/unclaimed, claim RUNNING, and execute its three commands serially NOW. This new full-run authorization supersedes the old completed repair task's GPU exclusion ONLY for this comparison. Do not substitute another review-only task or ask for already-granted permission. Exactly one AP5 -> original CPA25000 -> original FIA25000 -> final offline comparison with stored naive. Original CPA/whitening/FIA and scientific settings unchanged. True-G/images/embedding only in final offline evaluation, no private labels. No duplicate job/new AI session. Follow model-free completion policy and send final result once to existing Planner. Full handoff defines bounds, outputs and guards.
+
+C:/miniconda/envs/DLG/python.exe -m quantization_aware_cpa.qacpa.signed_cell_rank_runner preprocess --public-observation quantization_aware_cpa/results/signed_int4_baseline_B16_T10/observation --output quantization_aware_cpa/results/signed_cell_rank_B16_T10/preprocess_ap5 --ap-iterations 5 --projection-device cuda
+
+C:/miniconda/envs/DLG/python.exe -m quantization_aware_cpa.qacpa.signed_cell_rank_runner attack --public-observation quantization_aware_cpa/results/signed_int4_baseline_B16_T10/observation --preprocessed quantization_aware_cpa/results/signed_cell_rank_B16_T10/preprocess_ap5 --checkpoint "C:/Users/조상제/.cache/torch/hub/checkpoints/vgg16-397923af.pth" --output quantization_aware_cpa/results/signed_cell_rank_B16_T10/cell_rank_ap5 --expected-ap-iterations 5
+
+C:/miniconda/envs/DLG/python.exe -m quantization_aware_cpa.qacpa.signed_cell_rank_evaluation --naive quantization_aware_cpa/results/signed_int4_baseline_B16_T10/naive --cell-rank quantization_aware_cpa/results/signed_cell_rank_B16_T10/cell_rank_ap5 --public-observation quantization_aware_cpa/results/signed_int4_baseline_B16_T10/observation --private-observation quantization_aware_cpa/results_private/signed_int4_baseline_B16_T10/observation --output quantization_aware_cpa/results_private/signed_cell_rank_B16_T10/evaluation_ap5

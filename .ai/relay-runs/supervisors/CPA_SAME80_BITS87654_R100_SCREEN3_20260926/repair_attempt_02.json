@@ -1,0 +1,29 @@
+{
+  "schema": "CPA_SAME80_REPAIR_ATTEMPT_RECORD_V1",
+  "attempt": 2,
+  "status": "SUPERSEDED_BEFORE_RESTART",
+  "cause": "live scoring/finalization exposed missing attestation_sha256 return metadata; no optimizer steps were repeated",
+  "worker_status_sha256": "75261a788e6a5d99d6ec24eabd4c3f5d667281619229be4094f3534ea6f8c7f2",
+  "stage_execution_sha256": "5c66714d0d40651701ec795168302f4d4d69b08a67469293389ba8b31a0a789c",
+  "run_stderr_sha256": "f45a60495c74357f969a1900f33bb3ba0a96c7d5ba153f92ffc0609866968b4a",
+  "worker_pid": 11808,
+  "phase_child_pid": 6268,
+  "exit_code": 1,
+  "error": "KeyError: 'attestation_sha256'",
+  "prior_transition_sha256": "0a7d49f34803409a262242488ebfe3253edf0c8044beb1d8d41411c53a4c0893",
+  "prior_transition_archive": ".ai/relay-runs/supervisors/CPA_SAME80_BITS87654_R100_SCREEN3_20260926/reviewed_repair_transition_attempt02.json",
+  "archived_attestations": [
+    {
+      "path": "quantization_aware_cpa/results/same80_bits87654_R100_S5k_K3_F25k/bit08/batch00/naive/fia/fia_checkpoint.pt.reviewed_recovery_attempt02.json",
+      "sha256": "1d28298c2db59473071763eeccd04c141895ee0e82fbba874bd1bb655edf6fd3"
+    },
+    {
+      "path": "quantization_aware_cpa/results/same80_bits87654_R100_S5k_K3_F25k/bit08/batch00/naive/fia/checkpoint_25000.pt.reviewed_recovery_attempt02.json",
+      "sha256": "cda2f3d4a34447158a728ef07b03767d39ff45d523c0191129327f3afc350e02"
+    }
+  ],
+  "completed_checkpoint_sha256": "b40e114e85317563996bad4b8e923c6ed1ed0548a3d0034ac9d54d154c65e6ff",
+  "completed_attempt_ledger_sha256": "bad6ff9763e2e39feb70bb685eae8ff5d5b2a22847b0a93a10245b6dfb7c5bea",
+  "original_completion_ledger_preserved": true,
+  "research_worker_started_after_failure": false
+}

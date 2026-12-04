@@ -1,0 +1,24 @@
+{
+  "task_id": "CPA_SIGNED_STAGE_DIAGNOSTIC_REPAIR_20260915",
+  "plan_version": 1,
+  "to": "01a09e4d-51f3-7121-84e2-03a7a9ac3039",
+  "pid": 18272,
+  "started": "/Date(1789362262182)/",
+  "sha256": "fc3ef0d5e2b8448b4d6b9e78dcc310e297391d36f0d6db2d8a221080e854812a",
+  "state": "QUEUED",
+  "time": "2026-09-15T10:45:35.230641+00:00",
+  "runtime": {
+    "model": "gpt-5.6-luna",
+    "reasoning_effort": "xhigh",
+    "evidence": "state_5.sqlite exact thread and latest rollout session_meta/turn_context plus pinned live PID/start",
+    "checked_at": "2026-09-15T10:45:35.218838+00:00",
+    "queue_ready": true
+  },
+  "folder": "C:\\Users\\조상제\\Desktop\\CPA\\.ai\\relay-runs\\executor\\CPA_SIGNED_STAGE_DIAGNOSTIC_REPAIR_20260915_v1",
+  "method_plan_sha256": "d24c271ae8461bdad3061c957b53f247cf852c7ba1bbf1d63933205511f0d14d",
+  "transport": "codex queue exact existing Luna; scoped model-aware dispatch; no binding changes",
+  "exit_code": 0,
+  "receipt": "Queued message 01a0a4ac-12a1-7ce0-8135-3f1ede6092d5 for thread 01a09e4d-51f3-7121-84e2-03a7a9ac3039.",
+  "error": "",
+  "finished_at": "2026-09-15T10:45:35.588631+00:00"
+}

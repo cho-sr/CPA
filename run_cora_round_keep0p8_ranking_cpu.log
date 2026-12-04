@@ -1,0 +1,19 @@
+[round-collect] reuse keep=0.8: C:\Users\조상제\Desktop\CPA\cora_round_update_cpa\outputs_v1\imagenet\vgg16\round_updates\round_observed_clients3_rounds20_spc8_local10_d2939b71f2f9d327\client_topk_then_aggregate_observed_only\global_topk\keep_0p8.pickle
+[round-member] reuse completed member 1/8: C:\Users\조상제\Desktop\CPA\sparsified_update_cpa\outputs_v1\author_runs\imagenet\vgg16\attack\cp_direct\nodef\cora_round_update_cpa_roundagg_keep0p8_n24_round20_R8_seed1234_m000_uia
+[round-member] reuse completed member 2/8: C:\Users\조상제\Desktop\CPA\sparsified_update_cpa\outputs_v1\author_runs\imagenet\vgg16\attack\cp_direct\nodef\cora_round_update_cpa_roundagg_keep0p8_n24_round20_R8_seed1234_m001_uia
+[round-member] reuse completed member 3/8: C:\Users\조상제\Desktop\CPA\sparsified_update_cpa\outputs_v1\author_runs\imagenet\vgg16\attack\cp_direct\nodef\cora_round_update_cpa_roundagg_keep0p8_n24_round20_R8_seed1234_m002_uia
+[round-member] reuse completed member 4/8: C:\Users\조상제\Desktop\CPA\sparsified_update_cpa\outputs_v1\author_runs\imagenet\vgg16\attack\cp_direct\nodef\cora_round_update_cpa_roundagg_keep0p8_n24_round20_R8_seed1234_m003_uia
+[round-member] reuse completed member 5/8: C:\Users\조상제\Desktop\CPA\sparsified_update_cpa\outputs_v1\author_runs\imagenet\vgg16\attack\cp_direct\nodef\cora_round_update_cpa_roundagg_keep0p8_n24_round20_R8_seed1234_m004_uia
+[round-member] reuse completed member 6/8: C:\Users\조상제\Desktop\CPA\sparsified_update_cpa\outputs_v1\author_runs\imagenet\vgg16\attack\cp_direct\nodef\cora_round_update_cpa_roundagg_keep0p8_n24_round20_R8_seed1234_m005_uia
+[round-member] reuse completed member 7/8: C:\Users\조상제\Desktop\CPA\sparsified_update_cpa\outputs_v1\author_runs\imagenet\vgg16\attack\cp_direct\nodef\cora_round_update_cpa_roundagg_keep0p8_n24_round20_R8_seed1234_m006_uia
+[round-member] reuse completed member 8/8: C:\Users\조상제\Desktop\CPA\sparsified_update_cpa\outputs_v1\author_runs\imagenet\vgg16\attack\cp_direct\nodef\cora_round_update_cpa_roundagg_keep0p8_n24_round20_R8_seed1234_m007_uia
+[round-rank] member 1/8 batch 1/1 recon=24
+[round-rank-detail] label inference mode=model_pred n=24 batch_size=8
+[round-rank-detail] client 1/3 samples=8 local train start
+[round-train] client 0 model init
+[round-train] client 0 optimization start
+[round-rank-detail] client 1/3 topk attack-layer start
+[round-rank-detail] client 1/3 done
+[round-rank-detail] client 2/3 samples=8 local train start
+[round-train] client 1 model init
+[round-train] client 1 optimization start

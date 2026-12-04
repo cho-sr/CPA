@@ -1,0 +1,12 @@
+{
+  "peer": {
+    "id": "01a09ac2-0e8d-7f90-94a8-c45be99f4343",
+    "pid": 12728,
+    "started": "/Date(1789302803223)/"
+  },
+  "receipt": {
+    "queued": true,
+    "receipt": "Queued message 01a0a467-fc0c-71f1-9818-b08d51d6d6e9 for thread 01a09ac2-0e8d-7f90-94a8-c45be99f4343."
+  },
+  "notice": "[CPA final result | user-authorized one-time Planner handoff]\nTASK_ID: CPA_SIGNED_STAGE_DIAGNOSTIC_V2_20260915; PLAN_VERSION: 1\nStatus: COMPLETED. The exact v2 CLI ran once on the existing 32 final candidates (16 naive + 16 cell-rank); no CPA/FIA/AP5 rerun, new arm, seed, ranking, or scientific-condition change. Stage wrapper PID 24344 recorded exit 0; callback waited without model calls and queued its receipt.\nFocused tests: 56 passed, 240 warnings, exit 0.\nResults: .ai/execution-results/CPA_SIGNED_STAGE_DIAGNOSTIC_V2_20260915/report.md and results.json. Numerical artifacts: quantization_aware_cpa/results_private/signed_cell_rank_B16_T10/stage_diagnostic_v2/diagnostic.json, all32_per_candidate.csv, paired16_by_truth.csv, stage_diagnostic_v2.png.\nKey measurements (mean naive -> cell-rank): C_fit -0.211733 -> -0.003261; C_image_I 0.117021 -> 0.199139; C_image_E 0.276817 -> 0.310750; MSE 0.0781093 -> 0.0779299; LPIPS 0.822925 -> 0.794168. Image-map agreement 3/16 and embedding-map agreement 8/16; all 64 geometry views defined with zero violations. CUDA peak allocated 663,822,336 bytes; runtime 0.412s naive / 0.127s cell, within 600s/6GiB. Reused inputs and checkpoint hashes unchanged; labels_consumed=false and only oracle z consumed after provenance validation.\nPlease show this result once and end your turn; do not monitor, rerun, or start new work."
+}

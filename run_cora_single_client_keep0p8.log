@@ -1,0 +1,397 @@
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+[single-collect] ds=imagenet model=vgg16 trials=1 client_batch=24 local_steps=1 keep_ratios=0.8
+[single-collect] batch 1/1 start
+[single-collect] batch 1/1 local model init
+[single-collect] batch 1/1 local train start steps=1 batch=24 micro=4
+[single-collect] batch 1/1 keep=0.8 sparsify
+[single-collect] batch 1/1 keep=0.8 attack_obs=75100204/102760448 tau=0
+[single-collect] wrote keep=0.8: C:\Users\조상제\Desktop\CPA\cora_single_client_update_cpa\outputs_v1\single_client_updates\imagenet\vgg16\single_client_n24_steps1_trials1_5947f6b7723b4a18\global_topk\keep_0p8.pickle
+[single-collect] wrote observation keep=0.8: C:\Users\조상제\Desktop\CPA\cora_single_client_update_cpa\outputs_v1\single_client_updates\imagenet\vgg16\single_client_n24_steps1_trials1_5947f6b7723b4a18\global_topk\keep_0p8_attack_layer_observation.pickle
+[single-member] keep=0.8 member 1 batch 1/1 observed=0.7308 tau=0
+[attack] start exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batches=1 cpa_iter=25000 fia_iter=25000
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA start
+C:\Users\조상제\Desktop\CPA\official_cpa\src\gradient_inversion.py:116: UserWarning: Casting complex values to real discards the imaginary part (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\native\Copy.cpp:307.)
+  topk_indices = torch.topk(eig_vals.float().abs(), self.n_comp)[1]
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 1/25000 loss=492.7930603027344
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 1001/25000 loss=489.2752990722656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 2001/25000 loss=489.2757568359375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 3001/25000 loss=489.2760009765625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 4001/25000 loss=489.27581787109375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 5001/25000 loss=489.27545166015625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 6001/25000 loss=489.2752685546875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 7001/25000 loss=489.2752380371094
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 8001/25000 loss=489.2749938964844
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 9001/25000 loss=489.27496337890625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 10001/25000 loss=489.2744140625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 11001/25000 loss=489.27459716796875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 12001/25000 loss=489.274658203125
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 13001/25000 loss=489.27484130859375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 14001/25000 loss=489.2743835449219
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 15001/25000 loss=489.274169921875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 16001/25000 loss=489.2740478515625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 17001/25000 loss=489.2741394042969
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 18001/25000 loss=489.2743225097656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 19001/25000 loss=489.2739562988281
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 20001/25000 loss=489.2737121582031
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 21001/25000 loss=489.27362060546875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 22001/25000 loss=489.2735595703125
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 23001/25000 loss=489.2733459472656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 24001/25000 loss=489.2732238769531
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 25000/25000 loss=489.2732849121094
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.116454839706421
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA iter 2001/25000 loss=0.07368619740009308
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA iter 4001/25000 loss=0.06958910822868347
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA iter 6001/25000 loss=0.06550617516040802
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA iter 8001/25000 loss=0.06051740050315857
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.05756296217441559
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA iter 12001/25000 loss=0.05368608981370926
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA iter 14001/25000 loss=0.048914261162281036
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA iter 16001/25000 loss=0.042238276451826096
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA iter 18001/25000 loss=0.03834633156657219
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.03450135141611099
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA iter 22001/25000 loss=0.03220486640930176
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA iter 24001/25000 loss=0.031922996044158936
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.031906433403491974
+C:\miniconda\envs\DLG\Lib\site-packages\torchmetrics\utilities\prints.py:70: FutureWarning: Importing `spectral_angle_mapper` from `torchmetrics.functional` was deprecated and will be removed in 2.0. Import `spectral_angle_mapper` from `torchmetrics.image` instead.
+  _future_warning(
+[single-member] keep=0.8 member 2 batch 1/1 observed=0.7308 tau=0
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+[attack] start exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batches=1 cpa_iter=25000 fia_iter=25000
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA start
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 1/25000 loss=492.7930603027344
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 1001/25000 loss=489.2752990722656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 2001/25000 loss=489.2757568359375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 3001/25000 loss=489.2760009765625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 4001/25000 loss=489.27581787109375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 5001/25000 loss=489.27545166015625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 6001/25000 loss=489.2752685546875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 7001/25000 loss=489.2752380371094
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 8001/25000 loss=489.2749938964844
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 9001/25000 loss=489.27496337890625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 10001/25000 loss=489.2744140625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 11001/25000 loss=489.27459716796875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 12001/25000 loss=489.274658203125
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 13001/25000 loss=489.27484130859375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 14001/25000 loss=489.2743835449219
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 15001/25000 loss=489.274169921875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 16001/25000 loss=489.2740478515625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 17001/25000 loss=489.2741394042969
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 18001/25000 loss=489.2743225097656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 19001/25000 loss=489.2739562988281
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 20001/25000 loss=489.2737121582031
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 21001/25000 loss=489.27362060546875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 22001/25000 loss=489.2735595703125
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 23001/25000 loss=489.2733459472656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 24001/25000 loss=489.2732238769531
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 25000/25000 loss=489.2732849121094
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.116454839706421
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA iter 2001/25000 loss=0.07348240911960602
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA iter 4001/25000 loss=0.06765422224998474
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA iter 6001/25000 loss=0.06608792394399643
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA iter 8001/25000 loss=0.06131651625037193
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.05614852160215378
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA iter 12001/25000 loss=0.05291043967008591
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA iter 14001/25000 loss=0.048833541572093964
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA iter 16001/25000 loss=0.042254917323589325
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA iter 18001/25000 loss=0.03801175206899643
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.03413066640496254
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA iter 22001/25000 loss=0.03242380544543266
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA iter 24001/25000 loss=0.03209080174565315
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.03207419067621231
+[single-member] keep=0.8 member 3 batch 1/1 observed=0.7308 tau=0
+[attack] start exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batches=1 cpa_iter=25000 fia_iter=25000
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA start
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 1/25000 loss=492.7930603027344
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 1001/25000 loss=489.2752990722656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 2001/25000 loss=489.2757568359375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 3001/25000 loss=489.2760009765625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 4001/25000 loss=489.27581787109375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 5001/25000 loss=489.27545166015625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 6001/25000 loss=489.2752685546875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 7001/25000 loss=489.2752380371094
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 8001/25000 loss=489.2749938964844
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 9001/25000 loss=489.27496337890625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 10001/25000 loss=489.2744140625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 11001/25000 loss=489.27459716796875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 12001/25000 loss=489.274658203125
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 13001/25000 loss=489.27484130859375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 14001/25000 loss=489.2743835449219
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 15001/25000 loss=489.274169921875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 16001/25000 loss=489.2740478515625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 17001/25000 loss=489.2741394042969
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 18001/25000 loss=489.2743225097656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 19001/25000 loss=489.2739562988281
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 20001/25000 loss=489.2737121582031
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 21001/25000 loss=489.27362060546875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 22001/25000 loss=489.2735595703125
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 23001/25000 loss=489.2733459472656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 24001/25000 loss=489.2732238769531
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 25000/25000 loss=489.2732849121094
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.116454839706421
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA iter 2001/25000 loss=0.07355852425098419
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA iter 4001/25000 loss=0.06828951090574265
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA iter 6001/25000 loss=0.06492212414741516
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA iter 8001/25000 loss=0.061791665852069855
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.05713865906000137
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA iter 12001/25000 loss=0.05195076763629913
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA iter 14001/25000 loss=0.048944249749183655
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA iter 16001/25000 loss=0.042142126709222794
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA iter 18001/25000 loss=0.03795145824551582
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.03451404348015785
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA iter 22001/25000 loss=0.032494787126779556
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA iter 24001/25000 loss=0.03218986093997955
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.032173074781894684
+[single-member] keep=0.8 member 4 batch 1/1 observed=0.7308 tau=0
+[attack] start exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batches=1 cpa_iter=25000 fia_iter=25000
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA start
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 1/25000 loss=492.7930603027344
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 1001/25000 loss=489.2752990722656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 2001/25000 loss=489.2757568359375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 3001/25000 loss=489.2760009765625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 4001/25000 loss=489.27581787109375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 5001/25000 loss=489.27545166015625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 6001/25000 loss=489.2752685546875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 7001/25000 loss=489.2752380371094
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 8001/25000 loss=489.2749938964844
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 9001/25000 loss=489.27496337890625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 10001/25000 loss=489.2744140625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 11001/25000 loss=489.27459716796875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 12001/25000 loss=489.274658203125
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 13001/25000 loss=489.27484130859375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 14001/25000 loss=489.2743835449219
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 15001/25000 loss=489.274169921875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 16001/25000 loss=489.2740478515625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 17001/25000 loss=489.2741394042969
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 18001/25000 loss=489.2743225097656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 19001/25000 loss=489.2739562988281
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 20001/25000 loss=489.2737121582031
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 21001/25000 loss=489.27362060546875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 22001/25000 loss=489.2735595703125
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 23001/25000 loss=489.2733459472656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 24001/25000 loss=489.2732238769531
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 25000/25000 loss=489.2732849121094
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.116454839706421
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA iter 2001/25000 loss=0.07382714748382568
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA iter 4001/25000 loss=0.06758283078670502
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA iter 6001/25000 loss=0.06426818668842316
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA iter 8001/25000 loss=0.05993865430355072
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.05869843810796738
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA iter 12001/25000 loss=0.05245949327945709
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA iter 14001/25000 loss=0.046764910221099854
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA iter 16001/25000 loss=0.043041594326496124
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA iter 18001/25000 loss=0.03808242827653885
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.034098170697689056
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA iter 22001/25000 loss=0.03219931572675705
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA iter 24001/25000 loss=0.03189588710665703
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.03187903016805649
+[single-member] keep=0.8 member 5 batch 1/1 observed=0.7308 tau=0
+[attack] start exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batches=1 cpa_iter=25000 fia_iter=25000
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA start
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 1/25000 loss=492.7930603027344
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 1001/25000 loss=489.2752990722656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 2001/25000 loss=489.2757568359375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 3001/25000 loss=489.2760009765625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 4001/25000 loss=489.27581787109375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 5001/25000 loss=489.27545166015625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 6001/25000 loss=489.2752685546875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 7001/25000 loss=489.2752380371094
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 8001/25000 loss=489.2749938964844
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 9001/25000 loss=489.27496337890625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 10001/25000 loss=489.2744140625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 11001/25000 loss=489.27459716796875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 12001/25000 loss=489.274658203125
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 13001/25000 loss=489.27484130859375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 14001/25000 loss=489.2743835449219
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 15001/25000 loss=489.274169921875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 16001/25000 loss=489.2740478515625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 17001/25000 loss=489.2741394042969
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 18001/25000 loss=489.2743225097656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 19001/25000 loss=489.2739562988281
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 20001/25000 loss=489.2737121582031
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 21001/25000 loss=489.27362060546875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 22001/25000 loss=489.2735595703125
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 23001/25000 loss=489.2733459472656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 24001/25000 loss=489.2732238769531
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 25000/25000 loss=489.2732849121094
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.116454839706421
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA iter 2001/25000 loss=0.07485151290893555
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA iter 4001/25000 loss=0.06856408715248108
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA iter 6001/25000 loss=0.0643710047006607
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA iter 8001/25000 loss=0.061941228806972504
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.0562167763710022
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA iter 12001/25000 loss=0.052438847720623016
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA iter 14001/25000 loss=0.04770296439528465
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA iter 16001/25000 loss=0.043053314089775085
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA iter 18001/25000 loss=0.038647446781396866
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.0343920961022377
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA iter 22001/25000 loss=0.032292529940605164
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA iter 24001/25000 loss=0.03199759125709534
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.03198080509901047
+[single-member] keep=0.8 member 6 batch 1/1 observed=0.7308 tau=0
+[attack] start exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batches=1 cpa_iter=25000 fia_iter=25000
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA start
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 1/25000 loss=492.7930603027344
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 1001/25000 loss=489.2752990722656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 2001/25000 loss=489.2757568359375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 3001/25000 loss=489.2760009765625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 4001/25000 loss=489.27581787109375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 5001/25000 loss=489.27545166015625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 6001/25000 loss=489.2752685546875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 7001/25000 loss=489.2752380371094
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 8001/25000 loss=489.2749938964844
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 9001/25000 loss=489.27496337890625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 10001/25000 loss=489.2744140625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 11001/25000 loss=489.27459716796875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 12001/25000 loss=489.274658203125
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 13001/25000 loss=489.27484130859375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 14001/25000 loss=489.2743835449219
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 15001/25000 loss=489.274169921875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 16001/25000 loss=489.2740478515625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 17001/25000 loss=489.2741394042969
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 18001/25000 loss=489.2743225097656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 19001/25000 loss=489.2739562988281
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 20001/25000 loss=489.2737121582031
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 21001/25000 loss=489.27362060546875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 22001/25000 loss=489.2735595703125
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 23001/25000 loss=489.2733459472656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 24001/25000 loss=489.2732238769531
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 25000/25000 loss=489.2732849121094
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.116454839706421
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA iter 2001/25000 loss=0.07241860032081604
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA iter 4001/25000 loss=0.06789043545722961
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA iter 6001/25000 loss=0.06512876600027084
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA iter 8001/25000 loss=0.062341056764125824
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.05790921673178673
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA iter 12001/25000 loss=0.05152108520269394
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA iter 14001/25000 loss=0.04663819819688797
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA iter 16001/25000 loss=0.0426531657576561
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA iter 18001/25000 loss=0.03792249411344528
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.03415548428893089
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA iter 22001/25000 loss=0.032257452607154846
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA iter 24001/25000 loss=0.03193769231438637
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.03192088380455971
+[single-member] keep=0.8 member 7 batch 1/1 observed=0.7308 tau=0
+[attack] start exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batches=1 cpa_iter=25000 fia_iter=25000
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA start
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 1/25000 loss=492.7930603027344
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 1001/25000 loss=489.2752990722656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 2001/25000 loss=489.2757568359375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 3001/25000 loss=489.2760009765625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 4001/25000 loss=489.27581787109375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 5001/25000 loss=489.27545166015625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 6001/25000 loss=489.2752685546875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 7001/25000 loss=489.2752380371094
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 8001/25000 loss=489.2749938964844
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 9001/25000 loss=489.27496337890625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 10001/25000 loss=489.2744140625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 11001/25000 loss=489.27459716796875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 12001/25000 loss=489.274658203125
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 13001/25000 loss=489.27484130859375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 14001/25000 loss=489.2743835449219
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 15001/25000 loss=489.274169921875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 16001/25000 loss=489.2740478515625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 17001/25000 loss=489.2741394042969
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 18001/25000 loss=489.2743225097656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 19001/25000 loss=489.2739562988281
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 20001/25000 loss=489.2737121582031
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 21001/25000 loss=489.27362060546875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 22001/25000 loss=489.2735595703125
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 23001/25000 loss=489.2733459472656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 24001/25000 loss=489.2732238769531
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 25000/25000 loss=489.2732849121094
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.116454839706421
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA iter 2001/25000 loss=0.07332669198513031
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA iter 4001/25000 loss=0.06927576661109924
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA iter 6001/25000 loss=0.06467873603105545
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA iter 8001/25000 loss=0.0607842393219471
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.05707084760069847
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA iter 12001/25000 loss=0.05236785113811493
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA iter 14001/25000 loss=0.04684143513441086
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA iter 16001/25000 loss=0.04232916980981827
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA iter 18001/25000 loss=0.039070021361112595
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.03430229425430298
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA iter 22001/25000 loss=0.03223031759262085
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA iter 24001/25000 loss=0.0319429412484169
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.03192616626620293
+[single-member] keep=0.8 member 8 batch 1/1 observed=0.7308 tau=0
+[attack] start exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batches=1 cpa_iter=25000 fia_iter=25000
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA start
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 1/25000 loss=492.7930603027344
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 1001/25000 loss=489.2752990722656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 2001/25000 loss=489.2757568359375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 3001/25000 loss=489.2760009765625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 4001/25000 loss=489.27581787109375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 5001/25000 loss=489.27545166015625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 6001/25000 loss=489.2752685546875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 7001/25000 loss=489.2752380371094
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 8001/25000 loss=489.2749938964844
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 9001/25000 loss=489.27496337890625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 10001/25000 loss=489.2744140625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 11001/25000 loss=489.27459716796875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 12001/25000 loss=489.274658203125
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 13001/25000 loss=489.27484130859375
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 14001/25000 loss=489.2743835449219
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 15001/25000 loss=489.274169921875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 16001/25000 loss=489.2740478515625
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 17001/25000 loss=489.2741394042969
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 18001/25000 loss=489.2743225097656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 19001/25000 loss=489.2739562988281
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 20001/25000 loss=489.2737121582031
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 21001/25000 loss=489.27362060546875
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 22001/25000 loss=489.2735595703125
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 23001/25000 loss=489.2733459472656
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 24001/25000 loss=489.2732238769531
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 25000/25000 loss=489.2732849121094
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.116454839706421
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA iter 2001/25000 loss=0.07515762001276016
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA iter 4001/25000 loss=0.06861579418182373
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA iter 6001/25000 loss=0.0639006718993187
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA iter 8001/25000 loss=0.06026046350598335
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.058112215250730515
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA iter 12001/25000 loss=0.05252858251333237
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA iter 14001/25000 loss=0.04925944656133652
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA iter 16001/25000 loss=0.04309225454926491
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA iter 18001/25000 loss=0.03850920498371124
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.03451653942465782
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA iter 22001/25000 loss=0.03240815922617912
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA iter 24001/25000 loss=0.03211776167154312
+[attack] exp=cora_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.032101213932037354
+[single-rank] member 1/8 batch 1/1 recompress n=24
+[single-rank] local model init
+[single-rank] local train start steps=1 batch=24 micro=4
+[single-rank] member 2/8 batch 1/1 recompress n=24
+[single-rank] local model init
+[single-rank] local train start steps=1 batch=24 micro=4
+[single-rank] member 3/8 batch 1/1 recompress n=24
+[single-rank] local model init
+[single-rank] local train start steps=1 batch=24 micro=4
+[single-rank] member 4/8 batch 1/1 recompress n=24
+[single-rank] local model init
+[single-rank] local train start steps=1 batch=24 micro=4
+[single-rank] member 5/8 batch 1/1 recompress n=24
+[single-rank] local model init
+[single-rank] local train start steps=1 batch=24 micro=4
+[single-rank] member 6/8 batch 1/1 recompress n=24
+[single-rank] local model init
+[single-rank] local train start steps=1 batch=24 micro=4
+[single-rank] member 7/8 batch 1/1 recompress n=24
+[single-rank] local model init
+[single-rank] local train start steps=1 batch=24 micro=4
+[single-rank] member 8/8 batch 1/1 recompress n=24
+[single-rank] local model init
+[single-rank] local train start steps=1 batch=24 micro=4
+[single-rank] keep=0.8 ranking saved: C:\Users\조상제\Desktop\CPA\cora_single_client_update_cpa\outputs_v1\imagenet\vgg16\single_client_n24_steps1_trials1_5947f6b7723b4a18\global_topk\keep_0p8\R8_seed1234_model_pred

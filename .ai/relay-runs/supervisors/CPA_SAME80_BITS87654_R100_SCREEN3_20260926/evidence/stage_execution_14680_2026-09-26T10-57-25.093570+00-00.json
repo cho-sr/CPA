@@ -1,0 +1,11 @@
+{
+  "task_id": "CPA_SAME80_BITS87654_R100_SCREEN3_20260926",
+  "plan_version": 1,
+  "pid": 22048,
+  "updated_at_utc": "2026-09-26T11:30:24.517907+00:00",
+  "state": "FAILED",
+  "stage": "public_attack",
+  "error": "AttributeError: module 'qacpa.staged_fia' has no attribute '_device_state'",
+  "worker_count": 1,
+  "failed_at_utc": "2026-09-26T11:30:24.517907+00:00"
+}

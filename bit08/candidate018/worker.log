@@ -1,0 +1,16 @@
+/root/same80/CPA/official_cpa/src/gradient_inversion.py:116: UserWarning: Casting complex values to real discards the imaginary part (Triggered internally at /opt/conda/conda-bld/pytorch_1704987394225/work/aten/src/ATen/native/Copy.cpp:301.)
+  topk_indices = torch.topk(eig_vals.float().abs(), self.n_comp)[1]
+upstream cpa iter=1/25000 loss=741.165 time=0.3s
+upstream cpa iter=5000/25000 loss=735.123 time=35.6s
+upstream cpa iter=10000/25000 loss=735.123 time=71.1s
+upstream cpa iter=15000/25000 loss=735.123 time=106.9s
+upstream cpa iter=20000/25000 loss=735.122 time=142.6s
+upstream cpa iter=25000/25000 loss=735.121 time=178.2s
+/opt/conda/lib/python3.10/site-packages/torch/autograd/__init__.py:266: UserWarning: adaptive_avg_pool2d_backward_cuda does not have a deterministic implementation, but you set 'torch.use_deterministic_algorithms(True, warn_only=True)'. You can file an issue at https://github.com/pytorch/pytorch/issues to help us prioritize adding deterministic support for this operation. (Triggered internally at /opt/conda/conda-bld/pytorch_1704987394225/work/aten/src/ATen/Context.cpp:79.)
+  Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+staged FIA iter=1/25000 stop=25000 loss=1.13073 time=1.8s
+staged FIA iter=5000/25000 stop=25000 loss=0.0630158 time=265.9s
+staged FIA iter=10000/25000 stop=25000 loss=0.0526922 time=533.5s
+staged FIA iter=15000/25000 stop=25000 loss=0.0391172 time=800.8s
+staged FIA iter=20000/25000 stop=25000 loss=0.0283964 time=1067.8s
+staged FIA iter=25000/25000 stop=25000 loss=0.0258272 time=1335.0s

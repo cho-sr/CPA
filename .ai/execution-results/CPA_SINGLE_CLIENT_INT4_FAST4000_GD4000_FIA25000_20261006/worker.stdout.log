@@ -1,0 +1,6 @@
+upstream fia iter=1/25000 loss=1.18071 time=4.1s
+upstream fia iter=5000/25000 loss=0.147472 time=403.1s
+upstream fia iter=10000/25000 loss=0.126909 time=803.0s
+upstream fia iter=15000/25000 loss=0.110469 time=1202.5s
+upstream fia iter=20000/25000 loss=0.0850271 time=1602.2s
+upstream fia iter=25000/25000 loss=0.0797728 time=2002.1s

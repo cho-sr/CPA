@@ -1,0 +1,17 @@
+
+Using Pretrained model for vgg16
+
+
+
+Wandb: disabled
+
+exp_path: ./exp/imagenet/vgg16/attack/gm/nodef/m6_gma_fp32_B16_speed100
+
+Reading gradient data from ./exp/imagenet/vgg16/grads/nodef/16.pickle
+
+===Starting Gradient Matching Attack on batch: 0 with batch_size: 16 and n_iter=100===
+
+batch: 0  iter: 0  loss: 1.001  loss_cd: 0.998  loss_tv: 2.207  psnr: 19.881  ssim: 0.017  lpips: 0.816  time: 9
+batch: 0  iter: 99  loss: 0.601  loss_cd: 0.599  loss_tv: 2.365  psnr: 19.193  ssim: 0.014  lpips: 0.803  time: 40
+
+Runtime: 56.44 s

@@ -1,0 +1,310 @@
+[fedavg-single-collect] ds=imagenet model=vgg16 rounds=20 observe_round=20 clients=3 samples_per_client=24 target_client=0 local_steps=1 keep_ratios=0.8
+[fedavg-single-collect] keep=0.8 trajectory start
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+[fedavg-single-collect] keep=0.8 round 1/20 client 1/3 local model init
+[fedavg-single-collect] keep=0.8 round 1/20 client 1/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 1/20 client 2/3 local model init
+[fedavg-single-collect] keep=0.8 round 1/20 client 2/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 1/20 client 3/3 local model init
+[fedavg-single-collect] keep=0.8 round 1/20 client 3/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 1/20 l2=0.0117448 time=96.9s
+[fedavg-single-collect] keep=0.8 round 2/20 client 1/3 local model init
+[fedavg-single-collect] keep=0.8 round 2/20 client 1/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 2/20 client 2/3 local model init
+[fedavg-single-collect] keep=0.8 round 2/20 client 2/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 2/20 client 3/3 local model init
+[fedavg-single-collect] keep=0.8 round 2/20 client 3/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 2/20 l2=0.0109278 time=101.6s
+[fedavg-single-collect] keep=0.8 round 3/20 client 1/3 local model init
+[fedavg-single-collect] keep=0.8 round 3/20 client 1/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 3/20 client 2/3 local model init
+[fedavg-single-collect] keep=0.8 round 3/20 client 2/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 3/20 client 3/3 local model init
+[fedavg-single-collect] keep=0.8 round 3/20 client 3/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 3/20 l2=0.00998495 time=96.3s
+[fedavg-single-collect] keep=0.8 round 4/20 client 1/3 local model init
+[fedavg-single-collect] keep=0.8 round 4/20 client 1/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 4/20 client 2/3 local model init
+[fedavg-single-collect] keep=0.8 round 4/20 client 2/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 4/20 client 3/3 local model init
+[fedavg-single-collect] keep=0.8 round 4/20 client 3/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 4/20 l2=0.00912812 time=82.2s
+[fedavg-single-collect] keep=0.8 round 5/20 client 1/3 local model init
+[fedavg-single-collect] keep=0.8 round 5/20 client 1/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 5/20 client 2/3 local model init
+[fedavg-single-collect] keep=0.8 round 5/20 client 2/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 5/20 client 3/3 local model init
+[fedavg-single-collect] keep=0.8 round 5/20 client 3/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 5/20 l2=0.00830993 time=103.9s
+[fedavg-single-collect] keep=0.8 round 6/20 client 1/3 local model init
+[fedavg-single-collect] keep=0.8 round 6/20 client 1/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 6/20 client 2/3 local model init
+[fedavg-single-collect] keep=0.8 round 6/20 client 2/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 6/20 client 3/3 local model init
+[fedavg-single-collect] keep=0.8 round 6/20 client 3/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 6/20 l2=0.0077422 time=106.9s
+[fedavg-single-collect] keep=0.8 round 7/20 client 1/3 local model init
+[fedavg-single-collect] keep=0.8 round 7/20 client 1/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 7/20 client 2/3 local model init
+[fedavg-single-collect] keep=0.8 round 7/20 client 2/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 7/20 client 3/3 local model init
+[fedavg-single-collect] keep=0.8 round 7/20 client 3/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 7/20 l2=0.00714125 time=109.0s
+[fedavg-single-collect] keep=0.8 round 8/20 client 1/3 local model init
+[fedavg-single-collect] keep=0.8 round 8/20 client 1/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 8/20 client 2/3 local model init
+[fedavg-single-collect] keep=0.8 round 8/20 client 2/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 8/20 client 3/3 local model init
+[fedavg-single-collect] keep=0.8 round 8/20 client 3/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 8/20 l2=0.00659666 time=105.9s
+[fedavg-single-collect] keep=0.8 round 9/20 client 1/3 local model init
+[fedavg-single-collect] keep=0.8 round 9/20 client 1/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 9/20 client 2/3 local model init
+[fedavg-single-collect] keep=0.8 round 9/20 client 2/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 9/20 client 3/3 local model init
+[fedavg-single-collect] keep=0.8 round 9/20 client 3/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 9/20 l2=0.00614025 time=109.5s
+[fedavg-single-collect] keep=0.8 round 10/20 client 1/3 local model init
+[fedavg-single-collect] keep=0.8 round 10/20 client 1/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 10/20 client 2/3 local model init
+[fedavg-single-collect] keep=0.8 round 10/20 client 2/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 10/20 client 3/3 local model init
+[fedavg-single-collect] keep=0.8 round 10/20 client 3/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 10/20 l2=0.00570617 time=82.1s
+[fedavg-single-collect] keep=0.8 round 11/20 client 1/3 local model init
+[fedavg-single-collect] keep=0.8 round 11/20 client 1/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 11/20 client 2/3 local model init
+[fedavg-single-collect] keep=0.8 round 11/20 client 2/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 11/20 client 3/3 local model init
+[fedavg-single-collect] keep=0.8 round 11/20 client 3/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 11/20 l2=0.00537037 time=72.1s
+[fedavg-single-collect] keep=0.8 round 12/20 client 1/3 local model init
+[fedavg-single-collect] keep=0.8 round 12/20 client 1/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 12/20 client 2/3 local model init
+[fedavg-single-collect] keep=0.8 round 12/20 client 2/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 12/20 client 3/3 local model init
+[fedavg-single-collect] keep=0.8 round 12/20 client 3/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 12/20 l2=0.00505712 time=69.9s
+[fedavg-single-collect] keep=0.8 round 13/20 client 1/3 local model init
+[fedavg-single-collect] keep=0.8 round 13/20 client 1/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 13/20 client 2/3 local model init
+[fedavg-single-collect] keep=0.8 round 13/20 client 2/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 13/20 client 3/3 local model init
+[fedavg-single-collect] keep=0.8 round 13/20 client 3/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 13/20 l2=0.00478611 time=67.9s
+[fedavg-single-collect] keep=0.8 round 14/20 client 1/3 local model init
+[fedavg-single-collect] keep=0.8 round 14/20 client 1/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 14/20 client 2/3 local model init
+[fedavg-single-collect] keep=0.8 round 14/20 client 2/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 14/20 client 3/3 local model init
+[fedavg-single-collect] keep=0.8 round 14/20 client 3/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 14/20 l2=0.00450503 time=84.0s
+[fedavg-single-collect] keep=0.8 round 15/20 client 1/3 local model init
+[fedavg-single-collect] keep=0.8 round 15/20 client 1/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 15/20 client 2/3 local model init
+[fedavg-single-collect] keep=0.8 round 15/20 client 2/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 15/20 client 3/3 local model init
+[fedavg-single-collect] keep=0.8 round 15/20 client 3/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 15/20 l2=0.00427917 time=94.9s
+[fedavg-single-collect] keep=0.8 round 16/20 client 1/3 local model init
+[fedavg-single-collect] keep=0.8 round 16/20 client 1/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 16/20 client 2/3 local model init
+[fedavg-single-collect] keep=0.8 round 16/20 client 2/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 16/20 client 3/3 local model init
+[fedavg-single-collect] keep=0.8 round 16/20 client 3/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 16/20 l2=0.00405044 time=82.2s
+[fedavg-single-collect] keep=0.8 round 17/20 client 1/3 local model init
+[fedavg-single-collect] keep=0.8 round 17/20 client 1/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 17/20 client 2/3 local model init
+[fedavg-single-collect] keep=0.8 round 17/20 client 2/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 17/20 client 3/3 local model init
+[fedavg-single-collect] keep=0.8 round 17/20 client 3/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 17/20 l2=0.00388495 time=92.7s
+[fedavg-single-collect] keep=0.8 round 18/20 client 1/3 local model init
+[fedavg-single-collect] keep=0.8 round 18/20 client 1/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 18/20 client 2/3 local model init
+[fedavg-single-collect] keep=0.8 round 18/20 client 2/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 18/20 client 3/3 local model init
+[fedavg-single-collect] keep=0.8 round 18/20 client 3/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 18/20 l2=0.00372265 time=89.0s
+[fedavg-single-collect] keep=0.8 round 19/20 client 1/3 local model init
+[fedavg-single-collect] keep=0.8 round 19/20 client 1/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 19/20 client 2/3 local model init
+[fedavg-single-collect] keep=0.8 round 19/20 client 2/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 19/20 client 3/3 local model init
+[fedavg-single-collect] keep=0.8 round 19/20 client 3/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 19/20 l2=0.00357279 time=102.0s
+[fedavg-single-collect] keep=0.8 round 20/20 client 1/3 local model init
+[fedavg-single-collect] keep=0.8 round 20/20 client 1/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 observed round=20 client=0 attack_obs=75112453/102760448 tau=0
+[fedavg-single-collect] keep=0.8 round 20/20 client 2/3 local model init
+[fedavg-single-collect] keep=0.8 round 20/20 client 2/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 20/20 client 3/3 local model init
+[fedavg-single-collect] keep=0.8 round 20/20 client 3/3 local train start steps=1 batch=24 micro=4
+[fedavg-single-collect] keep=0.8 round 20/20 l2=0.00342853 time=105.3s
+[fedavg-single-collect] wrote keep=0.8: C:\Users\조상제\Desktop\CPA\cora_fedavg_single_client_cpa\outputs_v1\fedavg_single_client_updates\imagenet\vgg16\fedavg_single_client_clients3_round20of20_spc24_target0_local1_e920201510be97a8\global_topk\keep_0p8.pickle
+[fedavg-single-collect] wrote observation keep=0.8: C:\Users\조상제\Desktop\CPA\cora_fedavg_single_client_cpa\outputs_v1\fedavg_single_client_updates\imagenet\vgg16\fedavg_single_client_clients3_round20of20_spc24_target0_local1_e920201510be97a8\global_topk\keep_0p8_attack_layer_observation.pickle
+[single-member] keep=0.8 member 1 batch 1/1 observed=0.7309 tau=0
+[attack] start exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batches=1 cpa_iter=25000 fia_iter=25000
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA start
+C:\Users\조상제\Desktop\CPA\official_cpa\src\gradient_inversion.py:116: UserWarning: Casting complex values to real discards the imaginary part (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\native\Copy.cpp:307.)
+  topk_indices = torch.topk(eig_vals.float().abs(), self.n_comp)[1]
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 1/25000 loss=495.4623718261719
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 5001/25000 loss=489.3586730957031
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 10001/25000 loss=489.3566589355469
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 15001/25000 loss=489.3569030761719
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 20001/25000 loss=489.3564147949219
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 CPA iter 25000/25000 loss=489.3561096191406
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.1035783290863037
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA iter 5001/25000 loss=0.07070254534482956
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.061009183526039124
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA iter 15001/25000 loss=0.047926485538482666
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.0384361632168293
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m000_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.035962022840976715
+C:\miniconda\envs\DLG\Lib\site-packages\torchmetrics\utilities\prints.py:70: FutureWarning: Importing `spectral_angle_mapper` from `torchmetrics.functional` was deprecated and will be removed in 2.0. Import `spectral_angle_mapper` from `torchmetrics.image` instead.
+  _future_warning(
+[single-member] keep=0.8 member 2 batch 1/1 observed=0.7309 tau=0
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+[attack] start exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batches=1 cpa_iter=25000 fia_iter=25000
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA start
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 1/25000 loss=495.4623718261719
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 5001/25000 loss=489.3586730957031
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 10001/25000 loss=489.3566589355469
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 15001/25000 loss=489.3569030761719
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 20001/25000 loss=489.3564147949219
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 CPA iter 25000/25000 loss=489.3561096191406
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.1035783290863037
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA iter 5001/25000 loss=0.07100450992584229
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.059845298528671265
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA iter 15001/25000 loss=0.04846913367509842
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.03805779293179512
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m001_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.03603007271885872
+[single-member] keep=0.8 member 3 batch 1/1 observed=0.7309 tau=0
+[attack] start exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batches=1 cpa_iter=25000 fia_iter=25000
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA start
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 1/25000 loss=495.4623718261719
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 5001/25000 loss=489.3586730957031
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 10001/25000 loss=489.3566589355469
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 15001/25000 loss=489.3569030761719
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 20001/25000 loss=489.3564147949219
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 CPA iter 25000/25000 loss=489.3561096191406
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.1035783290863037
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA iter 5001/25000 loss=0.07001534104347229
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.06017438322305679
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA iter 15001/25000 loss=0.04876396432518959
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.038449376821517944
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m002_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.03619544208049774
+[single-member] keep=0.8 member 4 batch 1/1 observed=0.7309 tau=0
+[attack] start exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batches=1 cpa_iter=25000 fia_iter=25000
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA start
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 1/25000 loss=495.4623718261719
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 5001/25000 loss=489.3586730957031
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 10001/25000 loss=489.3566589355469
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 15001/25000 loss=489.3569030761719
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 20001/25000 loss=489.3564147949219
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 CPA iter 25000/25000 loss=489.3561096191406
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.1035783290863037
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA iter 5001/25000 loss=0.07142146676778793
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.05876588821411133
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA iter 15001/25000 loss=0.04887394607067108
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.03908446058630943
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m003_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.036107562482357025
+[single-member] keep=0.8 member 5 batch 1/1 observed=0.7309 tau=0
+[attack] start exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batches=1 cpa_iter=25000 fia_iter=25000
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA start
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 1/25000 loss=495.4623718261719
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 5001/25000 loss=489.3586730957031
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 10001/25000 loss=489.3566589355469
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 15001/25000 loss=489.3569030761719
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 20001/25000 loss=489.3564147949219
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 CPA iter 25000/25000 loss=489.3561096191406
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.1035783290863037
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA iter 5001/25000 loss=0.07077573984861374
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.06114257127046585
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA iter 15001/25000 loss=0.05041307210922241
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.03840874880552292
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m004_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.0361829474568367
+[single-member] keep=0.8 member 6 batch 1/1 observed=0.7309 tau=0
+[attack] start exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batches=1 cpa_iter=25000 fia_iter=25000
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA start
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 1/25000 loss=495.4623718261719
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 5001/25000 loss=489.3586730957031
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 10001/25000 loss=489.3566589355469
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 15001/25000 loss=489.3569030761719
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 20001/25000 loss=489.3564147949219
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 CPA iter 25000/25000 loss=489.3561096191406
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.1035783290863037
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA iter 5001/25000 loss=0.07053392380475998
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.06047283858060837
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA iter 15001/25000 loss=0.05078783631324768
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.03869898244738579
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m005_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.03593995422124863
+[single-member] keep=0.8 member 7 batch 1/1 observed=0.7309 tau=0
+[attack] start exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batches=1 cpa_iter=25000 fia_iter=25000
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA start
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 1/25000 loss=495.4623718261719
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 5001/25000 loss=489.3586730957031
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 10001/25000 loss=489.3566589355469
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 15001/25000 loss=489.3569030761719
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 20001/25000 loss=489.3564147949219
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 CPA iter 25000/25000 loss=489.3561096191406
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.1035783290863037
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA iter 5001/25000 loss=0.07177247852087021
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.06033939868211746
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA iter 15001/25000 loss=0.04816702753305435
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.03874581307172775
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m006_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.03590010106563568
+[single-member] keep=0.8 member 8 batch 1/1 observed=0.7309 tau=0
+[attack] start exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batches=1 cpa_iter=25000 fia_iter=25000
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA start
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 1/25000 loss=495.4623718261719
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 5001/25000 loss=489.3586730957031
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 10001/25000 loss=489.3566589355469
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 15001/25000 loss=489.3569030761719
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 20001/25000 loss=489.3564147949219
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 CPA iter 25000/25000 loss=489.3561096191406
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA start samples=24
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA iter 1/25000 loss=1.1035783290863037
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA iter 5001/25000 loss=0.0692451223731041
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA iter 10001/25000 loss=0.06057116389274597
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA iter 15001/25000 loss=0.04815608263015747
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA iter 20001/25000 loss=0.03835943341255188
+[attack] exp=cora_fedavg_single_client_cpa_keep0p8_n24_steps1_trials1_R8_seed1234_m007_uia batch 1/1 Direct-FIA iter 25000/25000 loss=0.03584011644124985
+[single-rank] member 1/8 batch 1/1 recompress n=24
+[single-rank] local model init
+[single-rank] local train start steps=1 batch=24 micro=4
+[single-rank] member 2/8 batch 1/1 recompress n=24
+[single-rank] local model init
+[single-rank] local train start steps=1 batch=24 micro=4
+[single-rank] member 3/8 batch 1/1 recompress n=24
+[single-rank] local model init
+[single-rank] local train start steps=1 batch=24 micro=4
+[single-rank] member 4/8 batch 1/1 recompress n=24
+[single-rank] local model init
+[single-rank] local train start steps=1 batch=24 micro=4
+[single-rank] member 5/8 batch 1/1 recompress n=24
+[single-rank] local model init
+[single-rank] local train start steps=1 batch=24 micro=4
+[single-rank] member 6/8 batch 1/1 recompress n=24
+[single-rank] local model init
+[single-rank] local train start steps=1 batch=24 micro=4
+[single-rank] member 7/8 batch 1/1 recompress n=24
+[single-rank] local model init
+[single-rank] local train start steps=1 batch=24 micro=4
+[single-rank] member 8/8 batch 1/1 recompress n=24
+[single-rank] local model init
+[single-rank] local train start steps=1 batch=24 micro=4
+[fedavg-single-rank] keep=0.8 ranking saved: C:\Users\조상제\Desktop\CPA\cora_fedavg_single_client_cpa\outputs_v1\imagenet\vgg16\fedavg_single_client_clients3_round20of20_spc24_target0_local1_e920201510be97a8\global_topk\keep_0p8\R8_seed1234_model_pred

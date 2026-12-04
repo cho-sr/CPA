@@ -1,0 +1,922 @@
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+[sparse-observe] reusing existing aggregate artifacts; writing sharded fixed attack-layer observations ds=imagenet model=vgg16 trials=3 clients_per_trial=64 local_epochs=10 keep_ratios=0.3 0.5 0.8
+[sparse-observe] trial 1/3 start
+[sparse-observe] trial 1/3 client 1/64
+[sparse-observe] trial 1/3 client 2/64
+[sparse-observe] trial 1/3 client 3/64
+[sparse-observe] trial 1/3 client 4/64
+[sparse-observe] trial 1/3 client 5/64
+[sparse-observe] trial 1/3 client 6/64
+[sparse-observe] trial 1/3 client 7/64
+[sparse-observe] trial 1/3 client 8/64
+[sparse-observe] trial 1/3 client 9/64
+[sparse-observe] trial 1/3 client 10/64
+[sparse-observe] trial 1/3 client 11/64
+[sparse-observe] trial 1/3 client 12/64
+[sparse-observe] trial 1/3 client 13/64
+[sparse-observe] trial 1/3 client 14/64
+[sparse-observe] trial 1/3 client 15/64
+[sparse-observe] trial 1/3 client 16/64
+[sparse-observe] trial 1/3 client 17/64
+[sparse-observe] trial 1/3 client 18/64
+[sparse-observe] trial 1/3 client 19/64
+[sparse-observe] trial 1/3 client 20/64
+[sparse-observe] trial 1/3 client 21/64
+[sparse-observe] trial 1/3 client 22/64
+[sparse-observe] trial 1/3 client 23/64
+[sparse-observe] trial 1/3 client 24/64
+[sparse-observe] trial 1/3 client 25/64
+[sparse-observe] trial 1/3 client 26/64
+[sparse-observe] trial 1/3 client 27/64
+[sparse-observe] trial 1/3 client 28/64
+[sparse-observe] trial 1/3 client 29/64
+[sparse-observe] trial 1/3 client 30/64
+[sparse-observe] trial 1/3 client 31/64
+[sparse-observe] trial 1/3 client 32/64
+[sparse-observe] trial 1/3 client 33/64
+[sparse-observe] trial 1/3 client 34/64
+[sparse-observe] trial 1/3 client 35/64
+[sparse-observe] trial 1/3 client 36/64
+[sparse-observe] trial 1/3 client 37/64
+[sparse-observe] trial 1/3 client 38/64
+[sparse-observe] trial 1/3 client 39/64
+[sparse-observe] trial 1/3 client 40/64
+[sparse-observe] trial 1/3 client 41/64
+[sparse-observe] trial 1/3 client 42/64
+[sparse-observe] trial 1/3 client 43/64
+[sparse-observe] trial 1/3 client 44/64
+[sparse-observe] trial 1/3 client 45/64
+[sparse-observe] trial 1/3 client 46/64
+[sparse-observe] trial 1/3 client 47/64
+[sparse-observe] trial 1/3 client 48/64
+[sparse-observe] trial 1/3 client 49/64
+[sparse-observe] trial 1/3 client 50/64
+[sparse-observe] trial 1/3 client 51/64
+[sparse-observe] trial 1/3 client 52/64
+[sparse-observe] trial 1/3 client 53/64
+[sparse-observe] trial 1/3 client 54/64
+[sparse-observe] trial 1/3 client 55/64
+[sparse-observe] trial 1/3 client 56/64
+[sparse-observe] trial 1/3 client 57/64
+[sparse-observe] trial 1/3 client 58/64
+[sparse-observe] trial 1/3 client 59/64
+[sparse-observe] trial 1/3 client 60/64
+[sparse-observe] trial 1/3 client 61/64
+[sparse-observe] trial 1/3 client 62/64
+[sparse-observe] trial 1/3 client 63/64
+[sparse-observe] trial 1/3 client 64/64
+[sparse-observe] trial 2/3 start
+[sparse-observe] trial 2/3 client 1/64
+[sparse-observe] trial 2/3 client 2/64
+[sparse-observe] trial 2/3 client 3/64
+[sparse-observe] trial 2/3 client 4/64
+[sparse-observe] trial 2/3 client 5/64
+[sparse-observe] trial 2/3 client 6/64
+[sparse-observe] trial 2/3 client 7/64
+[sparse-observe] trial 2/3 client 8/64
+[sparse-observe] trial 2/3 client 9/64
+[sparse-observe] trial 2/3 client 10/64
+[sparse-observe] trial 2/3 client 11/64
+[sparse-observe] trial 2/3 client 12/64
+[sparse-observe] trial 2/3 client 13/64
+[sparse-observe] trial 2/3 client 14/64
+[sparse-observe] trial 2/3 client 15/64
+[sparse-observe] trial 2/3 client 16/64
+[sparse-observe] trial 2/3 client 17/64
+[sparse-observe] trial 2/3 client 18/64
+[sparse-observe] trial 2/3 client 19/64
+[sparse-observe] trial 2/3 client 20/64
+[sparse-observe] trial 2/3 client 21/64
+[sparse-observe] trial 2/3 client 22/64
+[sparse-observe] trial 2/3 client 23/64
+[sparse-observe] trial 2/3 client 24/64
+[sparse-observe] trial 2/3 client 25/64
+[sparse-observe] trial 2/3 client 26/64
+[sparse-observe] trial 2/3 client 27/64
+[sparse-observe] trial 2/3 client 28/64
+[sparse-observe] trial 2/3 client 29/64
+[sparse-observe] trial 2/3 client 30/64
+[sparse-observe] trial 2/3 client 31/64
+[sparse-observe] trial 2/3 client 32/64
+[sparse-observe] trial 2/3 client 33/64
+[sparse-observe] trial 2/3 client 34/64
+[sparse-observe] trial 2/3 client 35/64
+[sparse-observe] trial 2/3 client 36/64
+[sparse-observe] trial 2/3 client 37/64
+[sparse-observe] trial 2/3 client 38/64
+[sparse-observe] trial 2/3 client 39/64
+[sparse-observe] trial 2/3 client 40/64
+[sparse-observe] trial 2/3 client 41/64
+[sparse-observe] trial 2/3 client 42/64
+[sparse-observe] trial 2/3 client 43/64
+[sparse-observe] trial 2/3 client 44/64
+[sparse-observe] trial 2/3 client 45/64
+[sparse-observe] trial 2/3 client 46/64
+[sparse-observe] trial 2/3 client 47/64
+[sparse-observe] trial 2/3 client 48/64
+[sparse-observe] trial 2/3 client 49/64
+[sparse-observe] trial 2/3 client 50/64
+[sparse-observe] trial 2/3 client 51/64
+[sparse-observe] trial 2/3 client 52/64
+[sparse-observe] trial 2/3 client 53/64
+[sparse-observe] trial 2/3 client 54/64
+[sparse-observe] trial 2/3 client 55/64
+[sparse-observe] trial 2/3 client 56/64
+[sparse-observe] trial 2/3 client 57/64
+[sparse-observe] trial 2/3 client 58/64
+[sparse-observe] trial 2/3 client 59/64
+[sparse-observe] trial 2/3 client 60/64
+[sparse-observe] trial 2/3 client 61/64
+[sparse-observe] trial 2/3 client 62/64
+[sparse-observe] trial 2/3 client 63/64
+[sparse-observe] trial 2/3 client 64/64
+[sparse-observe] trial 3/3 start
+[sparse-observe] trial 3/3 client 1/64
+[sparse-observe] trial 3/3 client 2/64
+[sparse-observe] trial 3/3 client 3/64
+[sparse-observe] trial 3/3 client 4/64
+[sparse-observe] trial 3/3 client 5/64
+[sparse-observe] trial 3/3 client 6/64
+[sparse-observe] trial 3/3 client 7/64
+[sparse-observe] trial 3/3 client 8/64
+[sparse-observe] trial 3/3 client 9/64
+[sparse-observe] trial 3/3 client 10/64
+[sparse-observe] trial 3/3 client 11/64
+[sparse-observe] trial 3/3 client 12/64
+[sparse-observe] trial 3/3 client 13/64
+[sparse-observe] trial 3/3 client 14/64
+[sparse-observe] trial 3/3 client 15/64
+[sparse-observe] trial 3/3 client 16/64
+[sparse-observe] trial 3/3 client 17/64
+[sparse-observe] trial 3/3 client 18/64
+[sparse-observe] trial 3/3 client 19/64
+[sparse-observe] trial 3/3 client 20/64
+[sparse-observe] trial 3/3 client 21/64
+[sparse-observe] trial 3/3 client 22/64
+[sparse-observe] trial 3/3 client 23/64
+[sparse-observe] trial 3/3 client 24/64
+[sparse-observe] trial 3/3 client 25/64
+[sparse-observe] trial 3/3 client 26/64
+[sparse-observe] trial 3/3 client 27/64
+[sparse-observe] trial 3/3 client 28/64
+[sparse-observe] trial 3/3 client 29/64
+[sparse-observe] trial 3/3 client 30/64
+[sparse-observe] trial 3/3 client 31/64
+[sparse-observe] trial 3/3 client 32/64
+[sparse-observe] trial 3/3 client 33/64
+[sparse-observe] trial 3/3 client 34/64
+[sparse-observe] trial 3/3 client 35/64
+[sparse-observe] trial 3/3 client 36/64
+[sparse-observe] trial 3/3 client 37/64
+[sparse-observe] trial 3/3 client 38/64
+[sparse-observe] trial 3/3 client 39/64
+[sparse-observe] trial 3/3 client 40/64
+[sparse-observe] trial 3/3 client 41/64
+[sparse-observe] trial 3/3 client 42/64
+[sparse-observe] trial 3/3 client 43/64
+[sparse-observe] trial 3/3 client 44/64
+[sparse-observe] trial 3/3 client 45/64
+[sparse-observe] trial 3/3 client 46/64
+[sparse-observe] trial 3/3 client 47/64
+[sparse-observe] trial 3/3 client 48/64
+[sparse-observe] trial 3/3 client 49/64
+[sparse-observe] trial 3/3 client 50/64
+[sparse-observe] trial 3/3 client 51/64
+[sparse-observe] trial 3/3 client 52/64
+[sparse-observe] trial 3/3 client 53/64
+[sparse-observe] trial 3/3 client 54/64
+[sparse-observe] trial 3/3 client 55/64
+[sparse-observe] trial 3/3 client 56/64
+[sparse-observe] trial 3/3 client 57/64
+[sparse-observe] trial 3/3 client 58/64
+[sparse-observe] trial 3/3 client 59/64
+[sparse-observe] trial 3/3 client 60/64
+[sparse-observe] trial 3/3 client 61/64
+[sparse-observe] trial 3/3 client 62/64
+[sparse-observe] trial 3/3 client 63/64
+[sparse-observe] trial 3/3 client 64/64
+[sparse-observe] wrote keep=0.3 sharded attack-layer observations: C:\Users\조상제\Desktop\CPA\sparsified_update_cpa\outputs_v1\02_randomized_desparse_ensemble_cpa\imagenet\vgg16\fixed_observations\client_then_aggregate_n64_steps10_trials3_bca2bd0339eeccbf\client_then_aggregate\global_topk\keep_0p3_attack_layer_observations.pickle
+[sparse-observe] wrote keep=0.5 sharded attack-layer observations: C:\Users\조상제\Desktop\CPA\sparsified_update_cpa\outputs_v1\02_randomized_desparse_ensemble_cpa\imagenet\vgg16\fixed_observations\client_then_aggregate_n64_steps10_trials3_bca2bd0339eeccbf\client_then_aggregate\global_topk\keep_0p5_attack_layer_observations.pickle
+[sparse-observe] wrote keep=0.8 sharded attack-layer observations: C:\Users\조상제\Desktop\CPA\sparsified_update_cpa\outputs_v1\02_randomized_desparse_ensemble_cpa\imagenet\vgg16\fixed_observations\client_then_aggregate_n64_steps10_trials3_bca2bd0339eeccbf\client_then_aggregate\global_topk\keep_0p8_attack_layer_observations.pickle
+[CoRA-member] keep=0.8 member 1/8 desparse_seed=1234 start
+[attack] start exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batches=3 cpa_iter=25000 fia_iter=25000
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA start
+C:\Users\조상제\Desktop\CPA\official_cpa\src\gradient_inversion.py:116: UserWarning: Casting complex values to real discards the imaginary part (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\native\Copy.cpp:307.)
+  topk_indices = torch.topk(eig_vals.float().abs(), self.n_comp)[1]
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 1/25000 loss=195.3571014404297
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 501/25000 loss=186.95521545410156
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 1001/25000 loss=186.7515869140625
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 1501/25000 loss=186.751953125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 2001/25000 loss=186.75146484375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 2501/25000 loss=186.75164794921875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 3001/25000 loss=186.7513427734375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 3501/25000 loss=186.75143432617188
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 4001/25000 loss=186.7516632080078
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 4501/25000 loss=186.7513885498047
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 5001/25000 loss=186.7511444091797
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 5501/25000 loss=186.75146484375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 6001/25000 loss=186.75146484375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 6501/25000 loss=186.7512664794922
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 7001/25000 loss=186.7511749267578
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 7501/25000 loss=186.7513885498047
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 8001/25000 loss=186.7510528564453
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 8501/25000 loss=186.75132751464844
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 9001/25000 loss=186.7513427734375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 9501/25000 loss=186.75131225585938
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 10001/25000 loss=186.75096130371094
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 10501/25000 loss=186.7509765625
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 11001/25000 loss=186.75086975097656
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 11501/25000 loss=186.75083923339844
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 12001/25000 loss=186.75100708007812
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 12501/25000 loss=186.75082397460938
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 13001/25000 loss=186.75096130371094
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 13501/25000 loss=186.750732421875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 14001/25000 loss=186.75088500976562
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 14501/25000 loss=186.7507781982422
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 15001/25000 loss=186.75086975097656
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 15501/25000 loss=186.75070190429688
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 16001/25000 loss=186.7506866455078
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 16501/25000 loss=186.75064086914062
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 17001/25000 loss=186.75062561035156
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 17501/25000 loss=186.75059509277344
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 18001/25000 loss=186.7504119873047
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 18501/25000 loss=186.75047302246094
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 19001/25000 loss=186.750732421875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 19501/25000 loss=186.75022888183594
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 20001/25000 loss=186.7504425048828
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 20501/25000 loss=186.75035095214844
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 21001/25000 loss=186.75045776367188
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 21501/25000 loss=186.75057983398438
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 22001/25000 loss=186.7504119873047
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 22501/25000 loss=186.75048828125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 23001/25000 loss=186.75025939941406
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 23501/25000 loss=186.7505340576172
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 24001/25000 loss=186.75025939941406
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 24501/25000 loss=186.75021362304688
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 CPA iter 25000/25000 loss=186.75035095214844
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA start samples=8
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 1/25000 loss=1.1284089088439941
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 501/25000 loss=0.06934826076030731
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 1001/25000 loss=0.05970056727528572
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 1501/25000 loss=0.055990155786275864
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 2001/25000 loss=0.051582831889390945
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 2501/25000 loss=0.053499966859817505
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 3001/25000 loss=0.04928775876760483
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 3501/25000 loss=0.04697173088788986
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 4001/25000 loss=0.047795746475458145
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 4501/25000 loss=0.04992513731122017
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 5001/25000 loss=0.04795367270708084
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 5501/25000 loss=0.04737338423728943
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 6001/25000 loss=0.044041700661182404
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 6501/25000 loss=0.042877789586782455
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 7001/25000 loss=0.04286014288663864
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 7501/25000 loss=0.04087255895137787
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 8001/25000 loss=0.04054507613182068
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 8501/25000 loss=0.04018933326005936
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 9001/25000 loss=0.03700823336839676
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 9501/25000 loss=0.03947145491838455
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 10001/25000 loss=0.03661796450614929
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 10501/25000 loss=0.03438357263803482
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 11001/25000 loss=0.03447540104389191
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 11501/25000 loss=0.033114127814769745
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 12001/25000 loss=0.03149298578500748
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 12501/25000 loss=0.030129188671708107
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 13001/25000 loss=0.03061160445213318
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 13501/25000 loss=0.02656088024377823
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 14001/25000 loss=0.028168819844722748
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 14501/25000 loss=0.027575556188821793
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 15001/25000 loss=0.026345688849687576
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 15501/25000 loss=0.02305326983332634
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 16001/25000 loss=0.021494165062904358
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 16501/25000 loss=0.02187006175518036
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 17001/25000 loss=0.019564632326364517
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 17501/25000 loss=0.018834255635738373
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 18001/25000 loss=0.018643278628587723
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 18501/25000 loss=0.018186938017606735
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 19001/25000 loss=0.01604464277625084
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 19501/25000 loss=0.01579987443983555
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 20001/25000 loss=0.01585445925593376
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 20501/25000 loss=0.013442536816000938
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 21001/25000 loss=0.013049555011093616
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 21501/25000 loss=0.012759409844875336
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 22001/25000 loss=0.012590581551194191
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 22501/25000 loss=0.012433302588760853
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 23001/25000 loss=0.012355846352875233
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 23501/25000 loss=0.012310813181102276
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 24001/25000 loss=0.012286683544516563
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 24501/25000 loss=0.012275275774300098
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 1/3 Direct-FIA iter 25000/25000 loss=0.012272212654352188
+C:\miniconda\envs\DLG\Lib\site-packages\torchmetrics\utilities\prints.py:70: FutureWarning: Importing `spectral_angle_mapper` from `torchmetrics.functional` was deprecated and will be removed in 2.0. Import `spectral_angle_mapper` from `torchmetrics.image` instead.
+  _future_warning(
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA start
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 1/25000 loss=194.686767578125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 501/25000 loss=186.1935272216797
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 1001/25000 loss=186.1885986328125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 1501/25000 loss=186.18849182128906
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 2001/25000 loss=186.1887969970703
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 2501/25000 loss=186.18865966796875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 3001/25000 loss=186.1885223388672
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 3501/25000 loss=186.18849182128906
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 4001/25000 loss=186.1885223388672
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 4501/25000 loss=186.1884002685547
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 5001/25000 loss=186.1886444091797
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 5501/25000 loss=186.18856811523438
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 6001/25000 loss=186.1882781982422
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 6501/25000 loss=186.1884765625
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 7001/25000 loss=186.1883544921875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 7501/25000 loss=186.18836975097656
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 8001/25000 loss=186.18829345703125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 8501/25000 loss=186.1884002685547
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 9001/25000 loss=186.18829345703125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 9501/25000 loss=186.188232421875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 10001/25000 loss=186.18795776367188
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 10501/25000 loss=186.1879119873047
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 11001/25000 loss=186.18812561035156
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 11501/25000 loss=186.18820190429688
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 12001/25000 loss=186.1881561279297
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 12501/25000 loss=186.1880340576172
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 13001/25000 loss=186.1881103515625
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 13501/25000 loss=186.18788146972656
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 14001/25000 loss=186.18801879882812
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 14501/25000 loss=186.18780517578125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 15001/25000 loss=186.18777465820312
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 15501/25000 loss=186.18792724609375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 16001/25000 loss=186.18783569335938
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 16501/25000 loss=186.18795776367188
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 17001/25000 loss=186.1877899169922
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 17501/25000 loss=186.18771362304688
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 18001/25000 loss=186.187744140625
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 18501/25000 loss=186.18768310546875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 19001/25000 loss=186.18780517578125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 19501/25000 loss=186.1875762939453
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 20001/25000 loss=186.1875457763672
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 20501/25000 loss=186.18763732910156
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 21001/25000 loss=186.18789672851562
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 21501/25000 loss=186.18740844726562
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 22001/25000 loss=186.18739318847656
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 22501/25000 loss=186.18739318847656
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 23001/25000 loss=186.18751525878906
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 23501/25000 loss=186.18734741210938
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 24001/25000 loss=186.18759155273438
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 24501/25000 loss=186.18746948242188
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 CPA iter 25000/25000 loss=186.1875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA start samples=8
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 1/25000 loss=1.130817174911499
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 501/25000 loss=0.068373903632164
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 1001/25000 loss=0.05358615890145302
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 1501/25000 loss=0.047556210309267044
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 2001/25000 loss=0.047382254153490067
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 2501/25000 loss=0.04545384645462036
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 3001/25000 loss=0.0444561243057251
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 3501/25000 loss=0.04643712565302849
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 4001/25000 loss=0.04223864525556564
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 4501/25000 loss=0.04173315316438675
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 5001/25000 loss=0.04143469035625458
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 5501/25000 loss=0.041726723313331604
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 6001/25000 loss=0.040078721940517426
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 6501/25000 loss=0.037763215601444244
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 7001/25000 loss=0.039695851504802704
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 7501/25000 loss=0.03681275621056557
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 8001/25000 loss=0.034825194627046585
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 8501/25000 loss=0.035644542425870895
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 9001/25000 loss=0.035228002816438675
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 9501/25000 loss=0.03324568271636963
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 10001/25000 loss=0.03344058245420456
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 10501/25000 loss=0.030993632972240448
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 11001/25000 loss=0.02788797952234745
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 11501/25000 loss=0.029940463602542877
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 12001/25000 loss=0.027795521542429924
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 12501/25000 loss=0.02702474780380726
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 13001/25000 loss=0.024333884939551353
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 13501/25000 loss=0.02409767173230648
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 14001/25000 loss=0.025111574679613113
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 14501/25000 loss=0.022088944911956787
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 15001/25000 loss=0.023260224610567093
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 15501/25000 loss=0.024280890822410583
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 16001/25000 loss=0.019079916179180145
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 16501/25000 loss=0.01693553850054741
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 17001/25000 loss=0.017864931374788284
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 17501/25000 loss=0.015171410515904427
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 18001/25000 loss=0.014509073458611965
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 18501/25000 loss=0.012835411354899406
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 19001/25000 loss=0.012563813477754593
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 19501/25000 loss=0.010596582666039467
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 20001/25000 loss=0.010070228949189186
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 20501/25000 loss=0.010029129683971405
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 21001/25000 loss=0.009097898378968239
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 21501/25000 loss=0.008989224210381508
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 22001/25000 loss=0.008536617271602154
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 22501/25000 loss=0.008390645496547222
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 23001/25000 loss=0.008308271877467632
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 23501/25000 loss=0.008262360468506813
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 24001/25000 loss=0.008239456452429295
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 24501/25000 loss=0.008228852413594723
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 2/3 Direct-FIA iter 25000/25000 loss=0.008226361125707626
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA start
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 1/25000 loss=196.16647338867188
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 501/25000 loss=186.97085571289062
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 1001/25000 loss=186.8849639892578
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 1501/25000 loss=186.88510131835938
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 2001/25000 loss=186.88497924804688
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 2501/25000 loss=186.8850555419922
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 3001/25000 loss=186.88502502441406
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 3501/25000 loss=186.88490295410156
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 4001/25000 loss=186.88470458984375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 4501/25000 loss=186.8848114013672
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 5001/25000 loss=186.884521484375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 5501/25000 loss=186.8848114013672
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 6001/25000 loss=186.88458251953125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 6501/25000 loss=186.8847198486328
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 7001/25000 loss=186.88475036621094
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 7501/25000 loss=186.88449096679688
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 8001/25000 loss=186.8845672607422
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 8501/25000 loss=186.88461303710938
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 9001/25000 loss=186.88441467285156
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 9501/25000 loss=186.88406372070312
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 10001/25000 loss=186.8845672607422
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 10501/25000 loss=186.88438415527344
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 11001/25000 loss=186.884521484375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 11501/25000 loss=186.88424682617188
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 12001/25000 loss=186.8843994140625
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 12501/25000 loss=186.8843994140625
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 13001/25000 loss=186.88441467285156
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 13501/25000 loss=186.88430786132812
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 14001/25000 loss=186.88412475585938
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 14501/25000 loss=186.88414001464844
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 15001/25000 loss=186.8839569091797
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 15501/25000 loss=186.88389587402344
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 16001/25000 loss=186.88429260253906
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 16501/25000 loss=186.88389587402344
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 17001/25000 loss=186.8839111328125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 17501/25000 loss=186.88400268554688
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 18001/25000 loss=186.884033203125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 18501/25000 loss=186.88427734375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 19001/25000 loss=186.8839874267578
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 19501/25000 loss=186.88401794433594
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 20001/25000 loss=186.88385009765625
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 20501/25000 loss=186.88418579101562
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 21001/25000 loss=186.884033203125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 21501/25000 loss=186.88388061523438
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 22001/25000 loss=186.88372802734375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 22501/25000 loss=186.88381958007812
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 23001/25000 loss=186.88380432128906
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 23501/25000 loss=186.8838348388672
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 24001/25000 loss=186.88369750976562
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 24501/25000 loss=186.88365173339844
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 CPA iter 25000/25000 loss=186.8836669921875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA start samples=8
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 1/25000 loss=1.132150650024414
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 501/25000 loss=0.07235397398471832
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 1001/25000 loss=0.06284554302692413
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 1501/25000 loss=0.058282483369112015
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 2001/25000 loss=0.057674285024404526
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 2501/25000 loss=0.05139961466193199
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 3001/25000 loss=0.0528283566236496
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 3501/25000 loss=0.05016951635479927
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 4001/25000 loss=0.04970905929803848
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 4501/25000 loss=0.04904656112194061
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 5001/25000 loss=0.04727362096309662
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 5501/25000 loss=0.04953693225979805
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 6001/25000 loss=0.047274600714445114
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 6501/25000 loss=0.04422098398208618
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 7001/25000 loss=0.04253087937831879
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 7501/25000 loss=0.04422108083963394
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 8001/25000 loss=0.04468272626399994
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 8501/25000 loss=0.04261219874024391
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 9001/25000 loss=0.04528149962425232
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 9501/25000 loss=0.039326250553131104
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 10001/25000 loss=0.038698434829711914
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 10501/25000 loss=0.036509886384010315
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 11001/25000 loss=0.035887040197849274
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 11501/25000 loss=0.038136083632707596
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 12001/25000 loss=0.03506377339363098
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 12501/25000 loss=0.033170800656080246
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 13001/25000 loss=0.03394582122564316
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 13501/25000 loss=0.03015783056616783
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 14001/25000 loss=0.029526060447096825
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 14501/25000 loss=0.02669098600745201
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 15001/25000 loss=0.02563135325908661
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 15501/25000 loss=0.0241659227758646
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 16001/25000 loss=0.024243123829364777
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 16501/25000 loss=0.02179008349776268
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 17001/25000 loss=0.021768923848867416
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 17501/25000 loss=0.01988832652568817
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 18001/25000 loss=0.019298609346151352
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 18501/25000 loss=0.01782720535993576
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 19001/25000 loss=0.01667475514113903
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 19501/25000 loss=0.016600418835878372
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 20001/25000 loss=0.01506049931049347
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 20501/25000 loss=0.014041909016668797
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 21001/25000 loss=0.013404615223407745
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 21501/25000 loss=0.012991378083825111
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 22001/25000 loss=0.012749901041388512
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 22501/25000 loss=0.01259712502360344
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 23001/25000 loss=0.012502692639827728
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 23501/25000 loss=0.012448757886886597
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 24001/25000 loss=0.012420138344168663
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 24501/25000 loss=0.012407055124640465
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia batch 3/3 Direct-FIA iter 25000/25000 loss=0.012403752654790878
+[CoRA-member] keep=0.8 member 1/8 done: C:\Users\조상제\Desktop\CPA\sparsified_update_cpa\outputs_v1\author_runs\imagenet\vgg16\attack\cp_direct\nodef\cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m000_uia
+[CoRA-member] keep=0.8 member 2/8 desparse_seed=1001237 start
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\miniconda\envs\DLG\Lib\site-packages\torchvision\models\_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+[attack] start exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batches=3 cpa_iter=25000 fia_iter=25000
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA start
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 1/25000 loss=195.3571014404297
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 501/25000 loss=186.95521545410156
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 1001/25000 loss=186.7515869140625
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 1501/25000 loss=186.751953125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 2001/25000 loss=186.75146484375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 2501/25000 loss=186.75164794921875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 3001/25000 loss=186.7513427734375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 3501/25000 loss=186.75143432617188
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 4001/25000 loss=186.7516632080078
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 4501/25000 loss=186.7513885498047
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 5001/25000 loss=186.7511444091797
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 5501/25000 loss=186.75146484375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 6001/25000 loss=186.75146484375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 6501/25000 loss=186.7512664794922
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 7001/25000 loss=186.7511749267578
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 7501/25000 loss=186.7513885498047
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 8001/25000 loss=186.7510528564453
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 8501/25000 loss=186.75132751464844
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 9001/25000 loss=186.7513427734375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 9501/25000 loss=186.75131225585938
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 10001/25000 loss=186.75096130371094
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 10501/25000 loss=186.7509765625
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 11001/25000 loss=186.75086975097656
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 11501/25000 loss=186.75083923339844
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 12001/25000 loss=186.75100708007812
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 12501/25000 loss=186.75082397460938
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 13001/25000 loss=186.75096130371094
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 13501/25000 loss=186.750732421875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 14001/25000 loss=186.75088500976562
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 14501/25000 loss=186.7507781982422
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 15001/25000 loss=186.75086975097656
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 15501/25000 loss=186.75070190429688
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 16001/25000 loss=186.7506866455078
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 16501/25000 loss=186.75064086914062
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 17001/25000 loss=186.75062561035156
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 17501/25000 loss=186.75059509277344
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 18001/25000 loss=186.7504119873047
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 18501/25000 loss=186.75047302246094
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 19001/25000 loss=186.750732421875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 19501/25000 loss=186.75022888183594
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 20001/25000 loss=186.7504425048828
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 20501/25000 loss=186.75035095214844
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 21001/25000 loss=186.75045776367188
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 21501/25000 loss=186.75057983398438
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 22001/25000 loss=186.7504119873047
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 22501/25000 loss=186.75048828125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 23001/25000 loss=186.75025939941406
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 23501/25000 loss=186.7505340576172
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 24001/25000 loss=186.75025939941406
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 24501/25000 loss=186.75021362304688
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 CPA iter 25000/25000 loss=186.75035095214844
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA start samples=8
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 1/25000 loss=1.1284089088439941
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 501/25000 loss=0.06894239783287048
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 1001/25000 loss=0.057649534195661545
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 1501/25000 loss=0.05336982011795044
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 2001/25000 loss=0.054097507148981094
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 2501/25000 loss=0.05088382959365845
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 3001/25000 loss=0.048203855752944946
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 3501/25000 loss=0.052086662501096725
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 4001/25000 loss=0.050044868141412735
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 4501/25000 loss=0.04775992035865784
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 5001/25000 loss=0.04878486320376396
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 5501/25000 loss=0.044491469860076904
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 6001/25000 loss=0.04425433278083801
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 6501/25000 loss=0.046645671129226685
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 7001/25000 loss=0.04486352205276489
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 7501/25000 loss=0.04155203700065613
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 8001/25000 loss=0.04065273702144623
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 8501/25000 loss=0.03938852995634079
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 9001/25000 loss=0.038133859634399414
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 9501/25000 loss=0.03952543064951897
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 10001/25000 loss=0.03561391681432724
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 10501/25000 loss=0.034612759947776794
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 11001/25000 loss=0.03415702283382416
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 11501/25000 loss=0.0338980108499527
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 12001/25000 loss=0.03177463635802269
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 12501/25000 loss=0.03311525657773018
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 13001/25000 loss=0.030259259045124054
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 13501/25000 loss=0.028219684958457947
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 14001/25000 loss=0.027468543499708176
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 14501/25000 loss=0.025393910706043243
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 15001/25000 loss=0.025304242968559265
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 15501/25000 loss=0.02388652041554451
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 16001/25000 loss=0.02390841767191887
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 16501/25000 loss=0.021687481552362442
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 17001/25000 loss=0.02127789333462715
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 17501/25000 loss=0.02078140527009964
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 18001/25000 loss=0.020815663039684296
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 18501/25000 loss=0.01620769128203392
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 19001/25000 loss=0.0165804885327816
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 19501/25000 loss=0.01657615229487419
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 20001/25000 loss=0.014268932864069939
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 20501/25000 loss=0.01389562338590622
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 21001/25000 loss=0.013496952131390572
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 21501/25000 loss=0.01303873397409916
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 22001/25000 loss=0.01285674050450325
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 22501/25000 loss=0.01273404061794281
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 23001/25000 loss=0.012659374624490738
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 23501/25000 loss=0.012614035978913307
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 24001/25000 loss=0.012590741738677025
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 24501/25000 loss=0.012579468078911304
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 1/3 Direct-FIA iter 25000/25000 loss=0.012576526030898094
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA start
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 1/25000 loss=194.686767578125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 501/25000 loss=186.1935272216797
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 1001/25000 loss=186.1885986328125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 1501/25000 loss=186.18849182128906
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 2001/25000 loss=186.1887969970703
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 2501/25000 loss=186.18865966796875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 3001/25000 loss=186.1885223388672
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 3501/25000 loss=186.18849182128906
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 4001/25000 loss=186.1885223388672
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 4501/25000 loss=186.1884002685547
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 5001/25000 loss=186.1886444091797
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 5501/25000 loss=186.18856811523438
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 6001/25000 loss=186.1882781982422
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 6501/25000 loss=186.1884765625
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 7001/25000 loss=186.1883544921875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 7501/25000 loss=186.18836975097656
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 8001/25000 loss=186.18829345703125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 8501/25000 loss=186.1884002685547
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 9001/25000 loss=186.18829345703125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 9501/25000 loss=186.188232421875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 10001/25000 loss=186.18795776367188
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 10501/25000 loss=186.1879119873047
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 11001/25000 loss=186.18812561035156
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 11501/25000 loss=186.18820190429688
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 12001/25000 loss=186.1881561279297
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 12501/25000 loss=186.1880340576172
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 13001/25000 loss=186.1881103515625
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 13501/25000 loss=186.18788146972656
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 14001/25000 loss=186.18801879882812
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 14501/25000 loss=186.18780517578125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 15001/25000 loss=186.18777465820312
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 15501/25000 loss=186.18792724609375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 16001/25000 loss=186.18783569335938
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 16501/25000 loss=186.18795776367188
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 17001/25000 loss=186.1877899169922
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 17501/25000 loss=186.18771362304688
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 18001/25000 loss=186.187744140625
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 18501/25000 loss=186.18768310546875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 19001/25000 loss=186.18780517578125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 19501/25000 loss=186.1875762939453
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 20001/25000 loss=186.1875457763672
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 20501/25000 loss=186.18763732910156
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 21001/25000 loss=186.18789672851562
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 21501/25000 loss=186.18740844726562
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 22001/25000 loss=186.18739318847656
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 22501/25000 loss=186.18739318847656
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 23001/25000 loss=186.18751525878906
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 23501/25000 loss=186.18734741210938
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 24001/25000 loss=186.18759155273438
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 24501/25000 loss=186.18746948242188
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 CPA iter 25000/25000 loss=186.1875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA start samples=8
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 1/25000 loss=1.130817174911499
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 501/25000 loss=0.06394486129283905
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 1001/25000 loss=0.053006745874881744
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 1501/25000 loss=0.04642128571867943
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 2001/25000 loss=0.04666505381464958
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 2501/25000 loss=0.04678703844547272
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 3001/25000 loss=0.04336395859718323
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 3501/25000 loss=0.04432913661003113
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 4001/25000 loss=0.0435948371887207
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 4501/25000 loss=0.039709191769361496
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 5001/25000 loss=0.04048876091837883
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 5501/25000 loss=0.04020357131958008
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 6001/25000 loss=0.0405907928943634
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 6501/25000 loss=0.03748869150876999
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 7001/25000 loss=0.03740992397069931
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 7501/25000 loss=0.03707149624824524
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 8001/25000 loss=0.03433319926261902
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 8501/25000 loss=0.03268604725599289
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 9001/25000 loss=0.034790366888046265
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 9501/25000 loss=0.040101468563079834
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 10001/25000 loss=0.03385024517774582
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 10501/25000 loss=0.03340901434421539
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 11001/25000 loss=0.030686767771840096
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 11501/25000 loss=0.03101011924445629
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 12001/25000 loss=0.02852415293455124
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 12501/25000 loss=0.027555255219340324
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 13001/25000 loss=0.025974392890930176
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 13501/25000 loss=0.02382550574839115
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 14001/25000 loss=0.02498423494398594
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 14501/25000 loss=0.02429524064064026
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 15001/25000 loss=0.02011774852871895
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 15501/25000 loss=0.021082814782857895
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 16001/25000 loss=0.017631711438298225
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 16501/25000 loss=0.017345841974020004
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 17001/25000 loss=0.016094882041215897
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 17501/25000 loss=0.014277661219239235
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 18001/25000 loss=0.014996546320617199
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 18501/25000 loss=0.013233363628387451
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 19001/25000 loss=0.011693431064486504
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 19501/25000 loss=0.012308437377214432
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 20001/25000 loss=0.010008636862039566
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 20501/25000 loss=0.011366373859345913
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 21001/25000 loss=0.009044225327670574
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 21501/25000 loss=0.008669828064739704
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 22001/25000 loss=0.008488643914461136
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 22501/25000 loss=0.008368534967303276
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 23001/25000 loss=0.00828678347170353
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 23501/25000 loss=0.00824578758329153
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 24001/25000 loss=0.00822419859468937
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 24501/25000 loss=0.008214371278882027
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 2/3 Direct-FIA iter 25000/25000 loss=0.008212019689381123
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA start
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 1/25000 loss=196.16647338867188
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 501/25000 loss=186.97085571289062
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 1001/25000 loss=186.8849639892578
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 1501/25000 loss=186.88510131835938
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 2001/25000 loss=186.88497924804688
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 2501/25000 loss=186.8850555419922
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 3001/25000 loss=186.88502502441406
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 3501/25000 loss=186.88490295410156
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 4001/25000 loss=186.88470458984375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 4501/25000 loss=186.8848114013672
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 5001/25000 loss=186.884521484375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 5501/25000 loss=186.8848114013672
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 6001/25000 loss=186.88458251953125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 6501/25000 loss=186.8847198486328
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 7001/25000 loss=186.88475036621094
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 7501/25000 loss=186.88449096679688
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 8001/25000 loss=186.8845672607422
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 8501/25000 loss=186.88461303710938
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 9001/25000 loss=186.88441467285156
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 9501/25000 loss=186.88406372070312
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 10001/25000 loss=186.8845672607422
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 10501/25000 loss=186.88438415527344
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 11001/25000 loss=186.884521484375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 11501/25000 loss=186.88424682617188
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 12001/25000 loss=186.8843994140625
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 12501/25000 loss=186.8843994140625
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 13001/25000 loss=186.88441467285156
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 13501/25000 loss=186.88430786132812
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 14001/25000 loss=186.88412475585938
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 14501/25000 loss=186.88414001464844
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 15001/25000 loss=186.8839569091797
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 15501/25000 loss=186.88389587402344
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 16001/25000 loss=186.88429260253906
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 16501/25000 loss=186.88389587402344
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 17001/25000 loss=186.8839111328125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 17501/25000 loss=186.88400268554688
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 18001/25000 loss=186.884033203125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 18501/25000 loss=186.88427734375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 19001/25000 loss=186.8839874267578
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 19501/25000 loss=186.88401794433594
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 20001/25000 loss=186.88385009765625
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 20501/25000 loss=186.88418579101562
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 21001/25000 loss=186.884033203125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 21501/25000 loss=186.88388061523438
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 22001/25000 loss=186.88372802734375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 22501/25000 loss=186.88381958007812
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 23001/25000 loss=186.88380432128906
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 23501/25000 loss=186.8838348388672
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 24001/25000 loss=186.88369750976562
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 24501/25000 loss=186.88365173339844
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 CPA iter 25000/25000 loss=186.8836669921875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA start samples=8
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 1/25000 loss=1.132150650024414
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 501/25000 loss=0.0728771835565567
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 1001/25000 loss=0.06348954141139984
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 1501/25000 loss=0.0603155642747879
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 2001/25000 loss=0.05369216203689575
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 2501/25000 loss=0.051461029797792435
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 3001/25000 loss=0.05314180627465248
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 3501/25000 loss=0.04927290230989456
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 4001/25000 loss=0.0483827218413353
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 4501/25000 loss=0.051118675619363785
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 5001/25000 loss=0.04949529841542244
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 5501/25000 loss=0.04741232842206955
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 6001/25000 loss=0.04562152177095413
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 6501/25000 loss=0.04553835093975067
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 7001/25000 loss=0.04876673221588135
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 7501/25000 loss=0.04220057278871536
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 8001/25000 loss=0.04387371987104416
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 8501/25000 loss=0.04100942239165306
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 9001/25000 loss=0.0412483736872673
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 9501/25000 loss=0.038993045687675476
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 10001/25000 loss=0.038388341665267944
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 10501/25000 loss=0.03692225366830826
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 11001/25000 loss=0.0337374173104763
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 11501/25000 loss=0.03748079016804695
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 12001/25000 loss=0.03321461379528046
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 12501/25000 loss=0.032052624970674515
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 13001/25000 loss=0.031842783093452454
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 13501/25000 loss=0.030957741662859917
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 14001/25000 loss=0.02981887385249138
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 14501/25000 loss=0.02968469075858593
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 15001/25000 loss=0.026514645665884018
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 15501/25000 loss=0.025832869112491608
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 16001/25000 loss=0.0272216796875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 16501/25000 loss=0.021737638860940933
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 17001/25000 loss=0.02156049758195877
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 17501/25000 loss=0.020845286548137665
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 18001/25000 loss=0.018011335283517838
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 18501/25000 loss=0.01710106059908867
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 19001/25000 loss=0.01629602536559105
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 19501/25000 loss=0.015074076130986214
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 20001/25000 loss=0.013993671163916588
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 20501/25000 loss=0.013619421049952507
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 21001/25000 loss=0.012809140607714653
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 21501/25000 loss=0.012512938119471073
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 22001/25000 loss=0.0123050631955266
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 22501/25000 loss=0.012164006009697914
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 23001/25000 loss=0.012063147500157356
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 23501/25000 loss=0.012007180601358414
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 24001/25000 loss=0.011978710070252419
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 24501/25000 loss=0.011965027078986168
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia batch 3/3 Direct-FIA iter 25000/25000 loss=0.011961786076426506
+[CoRA-member] keep=0.8 member 2/8 done: C:\Users\조상제\Desktop\CPA\sparsified_update_cpa\outputs_v1\author_runs\imagenet\vgg16\attack\cp_direct\nodef\cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m001_uia
+[CoRA-member] keep=0.8 member 3/8 desparse_seed=2001240 start
+[attack] start exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batches=3 cpa_iter=25000 fia_iter=25000
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA start
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 1/25000 loss=195.3571014404297
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 501/25000 loss=186.95521545410156
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 1001/25000 loss=186.7515869140625
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 1501/25000 loss=186.751953125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 2001/25000 loss=186.75146484375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 2501/25000 loss=186.75164794921875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 3001/25000 loss=186.7513427734375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 3501/25000 loss=186.75143432617188
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 4001/25000 loss=186.7516632080078
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 4501/25000 loss=186.7513885498047
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 5001/25000 loss=186.7511444091797
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 5501/25000 loss=186.75146484375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 6001/25000 loss=186.75146484375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 6501/25000 loss=186.7512664794922
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 7001/25000 loss=186.7511749267578
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 7501/25000 loss=186.7513885498047
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 8001/25000 loss=186.7510528564453
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 8501/25000 loss=186.75132751464844
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 9001/25000 loss=186.7513427734375
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 9501/25000 loss=186.75131225585938
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 10001/25000 loss=186.75096130371094
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 10501/25000 loss=186.7509765625
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 11001/25000 loss=186.75086975097656
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 11501/25000 loss=186.75083923339844
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 12001/25000 loss=186.75100708007812
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 12501/25000 loss=186.75082397460938
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 13001/25000 loss=186.75096130371094
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 13501/25000 loss=186.750732421875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 14001/25000 loss=186.75088500976562
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 14501/25000 loss=186.7507781982422
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 15001/25000 loss=186.75086975097656
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 15501/25000 loss=186.75070190429688
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 16001/25000 loss=186.7506866455078
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 16501/25000 loss=186.75064086914062
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 17001/25000 loss=186.75062561035156
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 17501/25000 loss=186.75059509277344
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 18001/25000 loss=186.7504119873047
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 18501/25000 loss=186.75047302246094
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 19001/25000 loss=186.750732421875
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 19501/25000 loss=186.75022888183594
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 20001/25000 loss=186.7504425048828
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 20501/25000 loss=186.75035095214844
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 21001/25000 loss=186.75045776367188
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 21501/25000 loss=186.75057983398438
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 22001/25000 loss=186.7504119873047
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 22501/25000 loss=186.75048828125
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 23001/25000 loss=186.75025939941406
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 23501/25000 loss=186.7505340576172
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 24001/25000 loss=186.75025939941406
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 24501/25000 loss=186.75021362304688
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 CPA iter 25000/25000 loss=186.75035095214844
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA start samples=8
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 1/25000 loss=1.1284089088439941
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 501/25000 loss=0.0677649974822998
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 1001/25000 loss=0.05946727097034454
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 1501/25000 loss=0.05439304932951927
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 2001/25000 loss=0.05319422110915184
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 2501/25000 loss=0.04950407147407532
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 3001/25000 loss=0.050861235707998276
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 3501/25000 loss=0.051283109933137894
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 4001/25000 loss=0.04677882045507431
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 4501/25000 loss=0.0485992506146431
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 5001/25000 loss=0.045944370329380035
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 5501/25000 loss=0.04491376876831055
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 6001/25000 loss=0.04522506892681122
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 6501/25000 loss=0.04316176474094391
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 7001/25000 loss=0.04192329943180084
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 7501/25000 loss=0.042060256004333496
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 8001/25000 loss=0.03902395814657211
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 8501/25000 loss=0.03820470720529556
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 9001/25000 loss=0.03864142298698425
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 9501/25000 loss=0.038837745785713196
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 10001/25000 loss=0.035792067646980286
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 10501/25000 loss=0.03426869213581085
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 11001/25000 loss=0.0322432667016983
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 11501/25000 loss=0.032205212861299515
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 12001/25000 loss=0.032291755080223083
+[attack] exp=cora_sparse_cpa_keep0p8_n64_steps10_trials3_fia8_R8_seed1234_m002_uia batch 1/3 Direct-FIA iter 12501/25000 loss=0.030399685725569725

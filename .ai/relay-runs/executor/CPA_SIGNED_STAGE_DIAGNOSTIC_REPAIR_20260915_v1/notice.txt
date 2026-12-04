@@ -1,0 +1,10 @@
+[CPA user-authorized diagnostic repair to the existing Luna Executor]
+SESSION_ROLE: CODEX_EXECUTOR
+Recipient thread: 01a09e4d-51f3-7121-84e2-03a7a9ac3039; PID: 18272; pinned start: /Date(1789362262182)/
+Workspace: C:\Users\조상제\Desktop\CPA
+TASK_ID: CPA_SIGNED_STAGE_DIAGNOSTIC_REPAIR_20260915
+PLAN_VERSION: 1
+Handoff: C:\Users\조상제\Desktop\CPA\.ai\EXECUTION_HANDOFF.md
+Snapshot SHA256: fc3ef0d5e2b8448b4d6b9e78dcc310e297391d36f0d6db2d8a221080e854812a
+Actual runtime verified: gpt-5.6-luna / xhigh in this exact existing CLI.
+The user said 'go ahead' after the roadmap; the Planner stated the immediate scope: repair S_hat versus target_z and mapping diagnostic defects, test, evaluate the same saved 32 images once, and specify a compatible latent-G design. Read AGENTS.md required docs and the FULL handoff. Verify identity, runtime, task/version, READY/unclaimed and snapshot before claiming RUNNING. Implement only the diagnostic repairs and required validation, run meaningful tests, then the exact corrected saved-result CLI once and write numerical results plus latent_g_design.md. Original CPA/FIA/eig/whitening and all scientific settings and historical results stay unchanged. No AP5/CPA/FIA rerun or new optimizer experiment. The original code overwrites loss_ne with zero; do not silently activate it in the proposed design. The full plan explains the authorized scope, output, tests, budgets and final single notification. Do not stop at preparing code or re-ask for this same authorization. Do not take planner relay turns, start another AI session, alter model/binding, or duplicate an already claimed task. Use the authorized model-free callback only if needed; no model polling. Send final result/failure once to the existing Planner as specified and end.

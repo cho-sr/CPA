@@ -1,0 +1,69 @@
+{
+    "task_id":  "CPA_PAPER_SPARSE_SAME80_K503020_R20_20260921",
+    "callback_stage":  "paper_sparse_sweep_v3_same16",
+    "callback_status_path":  ".ai/relay-runs/completions/CPA_PAPER_SPARSE_SAME80_K503020_R20_20260921/paper_sparse_sweep_v3_same16/status.json",
+    "reviewed_at_utc":  "2026-09-21T01:43:09.7196746Z",
+    "process":  {
+                    "wrapper_pid":  10180,
+                    "exit_code":  1,
+                    "stage_execution":  "quantization_aware_cpa/results/paper_sparse_same16_keep50_30_20_R8_20260921/stage_execution.json",
+                    "recorded_stage_status":  "FAILED",
+                    "current_stage":  "run_topk50",
+                    "failure_record":  "quantization_aware_cpa/results/paper_sparse_same16_keep50_30_20_R8_20260921/v3_failure_record.json",
+                    "callback_model_calls":  0,
+                    "superseded_by":  "v4 fresh16/R8",
+                    "restart":  "PROHIBITED"
+                },
+    "artifact_review":  {
+                            "completed_stages":  [
+                                                     "prepare_topk50",
+                                                     "prepare_topk30",
+                                                     "prepare_topk20",
+                                                     "migrate_topk50",
+                                                     "migrate_topk30",
+                                                     "migrate_topk20"
+                                                 ],
+                            "failed_stage":  "run_topk50",
+                            "failed_stage_exit_code":  1,
+                            "not_started_stages":  [
+                                                       "run_topk30",
+                                                       "run_topk20",
+                                                       "combined_report"
+                                                   ],
+                            "imported_candidate_ids":  [
+                                                           0,
+                                                           1,
+                                                           2
+                                                       ],
+                            "completed_screen_candidate_ids":  [
+                                                                   0,
+                                                                   1
+                                                               ],
+                            "partial_checkpoint_candidate_ids":  [
+                                                                     2
+                                                                 ],
+                            "unstarted_candidate_ids":  [
+                                                            3,
+                                                            4,
+                                                            5,
+                                                            6,
+                                                            7
+                                                        ],
+                            "artifacts_preserved":  true,
+                            "scientific_conditions_changed":  false
+                        },
+    "failure":  {
+                    "type":  "RuntimeError",
+                    "message":  "Upstream cache must remain within its private output directory",
+                    "cause":  "Imported v3 FIA manifest retained an old cache_root outside the private v3 candidate directory"
+                },
+    "remaining_v3_work":  "NONE; v3 was superseded by the authorized v4 fresh16 run",
+    "active_replacement":  {
+                               "plan_version":  "v4",
+                               "scope":  "fresh16/R8",
+                               "status":  "RUNNING",
+                               "handoff_path":  ".ai/EXECUTION_HANDOFF.md",
+                               "unchanged":  true
+                           },
+    "review_action":  "Report failure and preserved artifacts; do not relaunch or poll"
+}
